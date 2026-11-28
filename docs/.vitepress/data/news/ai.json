@@ -3,8 +3,17 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-11-27T05:30:59+08:00",
+  "updatedAt": "2026-11-29T05:38:40+08:00",
   "items": [
+    {
+      "id": "ai-20261126-gigachat-4-open-weights",
+      "title": "GigaChat 4 开放 708B-A41B 权重，原生支持百万 Token 上下文",
+      "summary": "官方技术报告称，模型采用混合 MoE 架构，总参数 708B、每 Token 激活 41B，并把 Gated DeltaNet、MLA 与 DeepSeek Sparse Attention 结合；团队同时开放模型权重。百万 Token 是官方训练与评测口径，性能结果仍需第三方复核。",
+      "publishedAt": "2026-11-26",
+      "source": "GigaChat 团队",
+      "url": "https://giga.chat/blog/en/posts/gigachat-4-tech-report",
+      "subCategory": "开源模型"
+    },
     {
       "id": "ai-20261125-inclusionai-ming-image-02-design",
       "title": "inclusionAI 开源 Ming-Image-0.2-Design，面向视觉设计图像生成",
@@ -1241,47 +1250,4 @@
     {
       "id": "ai-20260909-101",
       "title": "GPT-6 Astra需求空前，OpenAI称必要时会暂停Pro新增订阅",
-      "summary": "OpenAI Codex负责人表示GPT-6 Astra模型需求空前，公司已调动全部可用资源应对，若需求持续激增，必要时将暂停Pro新增订阅，优先保障现有用户体验而非扩张规模；自9月3日Astra上线以来，服务已出现容量瑜颈，额度消耗高于此前模型。",
-      "publishedAt": "2026-09-09T16:36:15+08:00",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/000/305.htm",
-      "subCategory": "大模型"
-    },
-    {
-      "id": "ai-20260909-102",
-      "title": "新研究将大语言模型视为\"认知病毒\"，持续动脑方可\"抵御感染\"",
-      "summary": "一支国际研究团队提出大语言模型如\"认知病毒\"般因实用性而在文化中传播，同时可能造成对外部工具的依赖；研究者认为人们可通过保持独立解决问题、信息核实、批判性思维及不依赖AI的技能来建立\"认知免疫力\"，强调模型应辅助而非取代人类认知。",
-      "publishedAt": "2026-09-09T16:03:30+08:00",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/000/279.htm",
-      "subCategory": "论文进展"
-    },
-    {
-      "id": "ai-20260909-007",
-      "title": "京东启动\"物理AI加速计划\"，五年拟采购超300万台机器人",
-      "summary": "京东集团宣布启动\"京东物理AI加速计划\"，计划两年内采集超千万小时具身数据、五年布局80个机器人产业基地，并采购超300万台机器人和100万台无人车。",
-      "publishedAt": "2026-09-09T13:13:10+08:00",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/000/163.htm",
-      "subCategory": "具身智能"
-    },
-    {
-      "id": "ai-20260909-005",
-      "title": "蚂蚁百灵发布金融增强模型，打通投研工作流程",
-      "summary": "蚂蚁集团百灵发布金融增强开放模型Ling-3.0-flash-Fin，具备信息检索、研究推理、估值建模和研报撰写四项能力，并同步推出FinFIRST金融评测基准。",
-      "publishedAt": "2026-09-09T13:02:30+08:00",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/486288.html",
-      "subCategory": "大模型"
-    },
-    {
-      "id": "ai-20260909-006",
-      "title": "汉朗科技联合X-Era Lab将具身机器人引入全球门店盘点",
-      "summary": "汉朗科技与X-Era Lab合作，基于电子价签网络与世界动作模型VWA，把具身智能机器人引入近七万家零售门店，目标将盘点频次从年度提升到周度甚至每日级。",
-      "publishedAt": "2026-09-09T12:52:12+08:00",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/486280.html",
-      "subCategory": "具身智能"
-    }
-  ]
-}
+      "summary"
