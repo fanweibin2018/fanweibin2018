@@ -3,8 +3,35 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-11-29T05:38:40+08:00",
+  "updatedAt": "2026-12-01T05:38:09+08:00",
   "items": [
+    {
+      "id": "ai-20261130-ai2-olmicro-open-model-suite",
+      "title": "Ai2 发布 Olmicro：五种小型混合架构模型开放完整训练过程",
+      "summary": "Ai2 公开 275M 至 2.7B 五个基础模型，以及训练数据、代码、评测和 1707 个中间检查点；全系采用 80% Gated DeltaNet 与 20% 全注意力层，并支持 64K 上下文。该套件重点是让研究者在较小算力下复现实验和追踪能力形成，性能与内存优势仍来自项目方评测。",
+      "publishedAt": "2026-11-30",
+      "source": "Ai2",
+      "url": "https://allenai.org/blog/olmicro",
+      "subCategory": "开源模型"
+    },
+    {
+      "id": "ai-20261130-mistral-clipstral-multimodal-embed",
+      "title": "Mistral 开放 Clipstral 权重与代码，统一检索图像、视频和多语言文本",
+      "summary": "Clipstral 是 1.24B 参数的多模态嵌入模型，把图像、16 帧视频和多语言文本映射到 1024 维共享空间，面向检索、分类、去重和数据清洗。Mistral 以 Apache 2.0 许可证开放权重、推理代码和技术报告；领先同规模模型的结论来自官方统一评测，仍待独立复核。",
+      "publishedAt": "2026-11-30",
+      "source": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "subCategory": "开源模型"
+    },
+    {
+      "id": "ai-20261130-metr-fixed-research-task-uplift",
+      "title": "METR 小样本试验显示 Fable 5 完成固定优化任务更快，但差异未达统计显著",
+      "summary": "METR 将 17 名开发者随机分配使用 Fable 5 或 Opus 4.6，最终分析每组 7 人完成同一项训练脚本优化任务。Fable 5 组估计以约 4.4 小时达到另一组 8 小时的表现，但置信区间跨过无差异点；研究仅覆盖单一任务且参与者不是机器学习专家，不能外推为普遍生产率提升。",
+      "publishedAt": "2026-11-30",
+      "source": "METR",
+      "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+      "subCategory": "AI 科研"
+    },
     {
       "id": "ai-20261126-gigachat-4-open-weights",
       "title": "GigaChat 4 开放 708B-A41B 权重，原生支持百万 Token 上下文",
