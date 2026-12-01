@@ -3,8 +3,17 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-11-29T05:38:40+08:00",
+  "updatedAt": "2026-12-02T05:35:08+08:00",
   "items": [
+    {
+      "id": "trade-20261130-china-legged-robot-export-controls",
+      "title": "中国将部分腿式机器人及专用软硬件纳入出口管制",
+      "summary": "商务部、海关总署公告把达到重量、环境适应、通信、速度等任一门槛的足式和轮足机器人，以及部分一体化关节、专用软件和技术列入两用物项管制，12 月 29 日实施。出口经营者须申请许可并在报关单标注管制编码；参数接近但不属管制范围的商品也须填报具体指标。",
+      "publishedAt": "2026-11-30",
+      "source": "商务部 / 海关总署",
+      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html",
+      "subCategory": "贸易合规"
+    },
     {
       "id": "trade-20261127-us-october-goods-trade-deficit",
       "title": "美国 10 月商品贸易逆差先行值扩大至 1495 亿美元",

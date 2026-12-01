@@ -3,8 +3,26 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-01T05:38:09+08:00",
+  "updatedAt": "2026-12-02T05:35:08+08:00",
   "items": [
+    {
+      "id": "finance-20261201-euro-area-november-inflation",
+      "title": "欧元区 11 月通胀初值降至 3.7%，能源涨幅仍居首",
+      "summary": "欧盟统计局初步估计，欧元区调和消费者价格同比涨幅从 10 月的 4.0% 降至 3.7%；能源价格同比上涨 18.1%，低于上月的 21.0%，服务价格涨幅也从 3.3% 回落至 3.1%。完整的 11 月数据定于 12 月 17 日发布。",
+      "publishedAt": "2026-12-01",
+      "source": "欧盟统计局",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "subCategory": "宏观经济"
+    },
+    {
+      "id": "finance-20261201-us-october-jolts",
+      "title": "美国 10 月职位空缺维持 770 万，较上年增加 56.9 万",
+      "summary": "美国劳工统计局称，10 月职位空缺率为 4.6%，职位空缺、招聘和离职总数环比均变化不大；招聘为 540 万、总离职为 520 万。职位空缺同比增加 56.9 万，但这批数据仍是初值，9 月数据已在本次发布中修订。",
+      "publishedAt": "2026-12-01",
+      "source": "美国劳工统计局",
+      "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
+      "subCategory": "宏观经济"
+    },
     {
       "id": "finance-20261130-china-november-pmi",
       "title": "中国 11 月制造业 PMI 升至 49.4%，生产恢复扩张但新订单仍低于临界点",

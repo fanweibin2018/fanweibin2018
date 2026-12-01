@@ -3,8 +3,17 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-01T05:38:09+08:00",
+  "updatedAt": "2026-12-02T05:35:08+08:00",
   "items": [
+    {
+      "id": "tech-20261201-vite-plus-security-advisories",
+      "title": "Vite+ 1.5.1 修复两项高危漏洞，受影响用户应升级",
+      "summary": "GitHub Advisory Database 于 12 月 1 日完成审查的两项漏洞可让恶意项目借仓库内的注册表配置触发代码执行：一项影响新装、升级或缓存缺失时的包管理器下载，另一项影响带 --no-install 的 vp env use。两项均由 11 月 9 日发布的 Vite+ 1.5.1 修复。",
+      "publishedAt": "2026-12-01",
+      "source": "Vite+ / GitHub Advisory Database",
+      "url": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.5.1",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261130-github-copilot-code-review-agents",
       "title": "GitHub 披露 Copilot 代码审查的多 Agent 分档，Max 使用 8 个独立审查 Agent",

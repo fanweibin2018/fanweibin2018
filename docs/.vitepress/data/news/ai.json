@@ -3,8 +3,26 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-01T05:38:09+08:00",
+  "updatedAt": "2026-12-02T05:35:08+08:00",
   "items": [
+    {
+      "id": "ai-20261201-amazon-ergo-1-open-weights",
+      "title": "Amazon 发布 Ergo-1.0 开放权重模型，面向编码与长时 Agent 任务",
+      "summary": "AWS 模型卡显示，Ergo-1.0 是总参数 1.1 万亿、每个 Token 激活 550 亿参数的 MoE，支持 100 万 Token 上下文和 12.8 万 Token 输出；权重可下载自托管，但适用 Amazon 自定义许可证。Bedrock 上超过每秒 400 个输出 Token 的速度为 AWS 披露，尚非独立评测。",
+      "publishedAt": "2026-12-01",
+      "source": "Amazon Web Services",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+      "subCategory": "开源模型"
+    },
+    {
+      "id": "ai-20261201-google-deepmind-cellgemma",
+      "title": "Google DeepMind 开源 CellGemma，用于预测细胞对候选处理的反应",
+      "summary": "CellGemma 基于 Gemma 4 E4B，以超过 5.64 亿个细胞状态训练，覆盖小分子药物、细胞因子、CRISPR 扰动和临床治疗数据，并以 Apache 2.0 开放权重。团队报告其筛出的候选药物在实验室中增强了耐受肿瘤细胞对 CAR-T 的敏感性；模型定位仍是临床前筛选，结果需要实验验证。",
+      "publishedAt": "2026-12-01",
+      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "subCategory": "AI 科研"
+    },
     {
       "id": "ai-20261130-ai2-olmicro-open-model-suite",
       "title": "Ai2 发布 Olmicro：五种小型混合架构模型开放完整训练过程",
