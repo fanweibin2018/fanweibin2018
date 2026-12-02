@@ -3,8 +3,26 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-02T05:35:08+08:00",
+  "updatedAt": "2026-12-03T05:38:03+08:00",
   "items": [
+    {
+      "id": "tech-20261202-django-security-releases",
+      "title": "Django 发布三条安全版本，修复两项高危及五项其他漏洞",
+      "summary": "Django 6.1.4、6.0.11 和 5.2.20 修复 7 项安全问题，其中 RasterField 缺陷可造成服务端文件写入、视驱动可能进一步执行代码，range 与 in 查询的特定用法可能导致 SQL 注入；其余问题涉及 XSS、缓存污染和后台信息泄露等。官方要求尽快升级，受缓存缺陷影响的部署还应清理可能受污染的缓存。",
+      "publishedAt": "2026-12-02",
+      "source": "Django",
+      "url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/",
+      "subCategory": "安全漏洞"
+    },
+    {
+      "id": "tech-20261202-github-actions-pull-request-target-enforcement",
+      "title": "GitHub Actions 开始默认阻止公开仓库的 pull_request_target",
+      "summary": "GitHub 自 12 月 2 日起在受影响的公开仓库强制执行默认策略：没有适用事件策略明确放行时，pull_request_target 工作流会被阻止。该事件可接触基础仓库的密钥；维护者应检查 Policy Insights，优先改用 pull_request，确需保留时仅精确放行已审查的工作流。私有和内部仓库不受影响。",
+      "publishedAt": "2026-12-02",
+      "source": "GitHub",
+      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+      "subCategory": "开发者平台"
+    },
     {
       "id": "tech-20261201-vite-plus-security-advisories",
       "title": "Vite+ 1.5.1 修复两项高危漏洞，受影响用户应升级",

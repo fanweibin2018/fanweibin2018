@@ -3,8 +3,26 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-02T05:35:08+08:00",
+  "updatedAt": "2026-12-03T05:38:03+08:00",
   "items": [
+    {
+      "id": "trade-20261201-china-asean-fta-3-effective",
+      "title": "中国—东盟自贸区 3.0 版进入生效阶段，重点转向数字与供应链规则",
+      "summary": "升级议定书自 12 月 1 日起对已完成国内程序的缔约方生效，未完成者将在后续通知后适用。3.0 版不直接新增市场准入优惠，主要加入数字经济、绿色经济、标准及合格评定、供应链和海关便利化安排；企业需按实际贸易对象核对生效状态与具体规则。",
+      "publishedAt": "2026-12-01",
+      "source": "商务部",
+      "url": "https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_6f60762e184145c4beda3aa4c692c260.html",
+      "subCategory": "贸易规则"
+    },
+    {
+      "id": "trade-20261201-eu-cbam-downstream-provisional-agreement",
+      "title": "欧盟就 CBAM 扩围达成临时协议，拟在 2028 年纳入 417 类下游产品",
+      "summary": "欧盟理事会与欧洲议会达成临时政治协议，拟自 2028 年 1 月 1 日将 417 个钢铝密集型下游产品税号纳入碳边境调节机制，并加强反规避规则。协议仍须两机构正式通过，完整产品清单也待技术定稿公布；对欧出口商应把它视为待落地的合规变化，而非现行法律。",
+      "publishedAt": "2026-12-01",
+      "source": "欧盟理事会",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
+      "subCategory": "贸易合规"
+    },
     {
       "id": "trade-20261130-china-legged-robot-export-controls",
       "title": "中国将部分腿式机器人及专用软硬件纳入出口管制",

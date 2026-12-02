@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-11-28T05:34:25+08:00",
+  "updatedAt": "2026-12-03T05:38:03+08:00",
   "items": [
+    {
+      "id": "policy-20261202-miit-ai-sme-national-program",
+      "title": "工信部启动“智赋万企”，提出到 2028 年服务至少 2 万家中小企业",
+      "summary": "全国行将围绕需求诊断、供需适配、场景指引、技能培训、数据供给和企业培育展开；工信部提出到 2028 年底举办不少于 1000 场对接活动、服务不少于 2 万家中小企业，并开发不少于 1000 个工业智能体、推广不少于 1000 个典型场景。这些是政策目标和服务安排，不等于已经形成应用成效。",
+      "publishedAt": "2026-12-02",
+      "source": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_0e15e841adaf44da8a6f8f9e43539d8b.html",
+      "subCategory": "产业政策"
+    },
     {
       "id": "policy-20261126-china-ai-training-data-rules-draft",
       "title": "国家数据局就 AI 训练用数规则征求意见，拟明确合法取得数据的使用边界",

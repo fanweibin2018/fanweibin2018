@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-02T05:35:08+08:00",
+  "updatedAt": "2026-12-03T05:38:03+08:00",
   "items": [
+    {
+      "id": "finance-20261201-eba-stablecoin-market-report",
+      "title": "EBA：全球稳定币市值超 3050 亿美元，欧盟可观察 EMT 高度集中",
+      "summary": "欧洲银行管理局报告称，全球稳定币市值从 2024 年底约 2000 亿美元增至 2026 年 9 月超过 3050 亿美元，约占加密资产市场 11%；欧盟已发行 45 种电子货币代币，USDC 占可观察市值逾 95%。这些数字由 EBA 汇总监管、公开和外部市场数据得出；报告也指出零售支付用途仍有限，并未引入新的监管要求。",
+      "publishedAt": "2026-12-01",
+      "source": "欧洲银行管理局（EBA）",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
+      "subCategory": "金融监管"
+    },
     {
       "id": "finance-20261201-euro-area-november-inflation",
       "title": "欧元区 11 月通胀初值降至 3.7%，能源涨幅仍居首",
