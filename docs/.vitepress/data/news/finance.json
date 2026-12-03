@@ -3,8 +3,26 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-03T05:38:03+08:00",
+  "updatedAt": "2026-12-04T05:43:59+08:00",
   "items": [
+    {
+      "id": "finance-20261203-pboc-800-billion-outright-reverse-repo",
+      "title": "央行预告 12 月 4 日开展 8000 亿元三个月期买断式逆回购",
+      "summary": "中国人民银行公告将以固定数量、利率招标、多重价位中标方式开展操作，期限 91 天，到期日为 2027 年 3 月 5 日。该公告未披露中标利率等结果，不能把 8000 亿元直接视为当日净投放或降息。",
+      "publishedAt": "2026-12-03",
+      "source": "中国人民银行",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026120316385662120/index.html",
+      "subCategory": "政策利率"
+    },
+    {
+      "id": "finance-20261203-euro-area-october-ppi",
+      "title": "欧元区 10 月工业生产者价格同比上涨 13.1%",
+      "summary": "欧盟统计局初估，欧元区国内市场工业生产者价格环比上涨 1.7%、同比上涨 13.1%；能源价格同比上涨 36.7%，剔除能源后工业价格同比上涨 3.9%。这是出厂端价格指标，不能直接等同于居民消费通胀，但对欧洲供应链成本判断有参考价值。",
+      "publishedAt": "2026-12-03",
+      "source": "欧盟统计局",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-03122026-ap",
+      "subCategory": "宏观经济"
+    },
     {
       "id": "finance-20261201-eba-stablecoin-market-report",
       "title": "EBA：全球稳定币市值超 3050 亿美元，欧盟可观察 EMT 高度集中",

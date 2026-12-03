@@ -3,8 +3,26 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-03T05:38:03+08:00",
+  "updatedAt": "2026-12-04T05:43:59+08:00",
   "items": [
+    {
+      "id": "tech-20261202-teamcity-cve-2026-136858",
+      "title": "TeamCity 关键漏洞可被用于冒充构建 Agent，自托管用户需立即升级",
+      "summary": "JetBrains 披露 CVE-2026-136858：无需认证、能通过 HTTP(S) 访问服务器的攻击者可能冒充已授权构建 Agent，进而接触构建机密、篡改结果或产物；所有 TeamCity On-Premises 版本受影响。修复版为 2026.1.7、2026.2.3 和 2026.3，无法升级的 2021.2 及以上版本可安装官方补丁插件；公告时未发现主动利用。",
+      "publishedAt": "2026-12-02",
+      "source": "JetBrains",
+      "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/",
+      "subCategory": "安全漏洞"
+    },
+    {
+      "id": "tech-20261202-kotlin-2-5-wasm-stable",
+      "title": "Kotlin 2.5 发布：Kotlin/Wasm 转为稳定，JVM 支持 Java 28",
+      "summary": "Kotlin 2.5.0 将 Kotlin/Wasm 提升为 Stable，并让 Kotlin/JVM 支持 Java 28；Kotlin/Native 的 Swift export 仍处于 Beta。对已有实验性 Wasm 项目而言，这是一项稳定性里程碑，但不代表所有跨平台能力都已稳定。",
+      "publishedAt": "2026-12-02",
+      "source": "Kotlin",
+      "url": "https://kotlinlang.org/docs/whatsnew25.html",
+      "subCategory": "开发工具"
+    },
     {
       "id": "tech-20261202-django-security-releases",
       "title": "Django 发布三条安全版本，修复两项高危及五项其他漏洞",

@@ -3,8 +3,17 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-01T05:38:09+08:00",
+  "updatedAt": "2026-12-04T05:43:59+08:00",
   "items": [
+    {
+      "id": "industry-20261203-dnp-tgv-glass-core-production-line",
+      "title": "DNP 投资 430 亿日元建设 TGV 玻璃芯基板量产线",
+      "summary": "大日本印刷计划在 2026—2028 财年投资 430 亿日元，改造埼玉久喜工厂约 1 万平方米设施，目标 2028 年内让制造线运行、2030 财年开始量产。项目面向芯粒封装所需的玻璃芯基板，但公告未披露客户订单或计划产量。",
+      "publishedAt": "2026-12-03",
+      "source": "大日本印刷（DNP）",
+      "url": "https://www.dnp.co.jp/news/detail/20178844_1587.html",
+      "subCategory": "半导体产业"
+    },
     {
       "id": "industry-20261130-apple-siri-news-partnerships",
       "title": "Apple 与多家新闻机构达成商业合作，把实时报道接入 Siri AI",

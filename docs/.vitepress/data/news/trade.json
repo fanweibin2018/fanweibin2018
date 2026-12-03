@@ -3,8 +3,17 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-03T05:38:03+08:00",
+  "updatedAt": "2026-12-04T05:43:59+08:00",
   "items": [
+    {
+      "id": "trade-20261201-china-customs-broker-review-duty",
+      "title": "海关明确报关企业六项合理审查要求，2027 年起施行",
+      "summary": "海关总署第 167 号公告要求报关企业核对品名、数量与规格，商品编号，价格，许可证及检验检疫单证，原产地，以及申报项目间逻辑关系，并保管、按要求提交审查证明材料；收发货人仍须提供真实情况。规则自 2027 年 1 月 1 日起实施，企业需在生效前梳理委托报关与留档流程。",
+      "publishedAt": "2026-12-01",
+      "source": "海关总署",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202612/t20261202_34116507.html",
+      "subCategory": "贸易合规"
+    },
     {
       "id": "trade-20261201-china-asean-fta-3-effective",
       "title": "中国—东盟自贸区 3.0 版进入生效阶段，重点转向数字与供应链规则",

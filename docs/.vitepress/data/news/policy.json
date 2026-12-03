@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-03T05:38:03+08:00",
+  "updatedAt": "2026-12-04T05:43:59+08:00",
   "items": [
+    {
+      "id": "policy-20261201-china-vat-return-forms-2027",
+      "title": "税务总局更新增值税申报表，2027 年税款所属期起启用",
+      "summary": "新表包含“业务信息表”，税务机关将据此提供简化定制和智能预填；纳税人首次报送时还需将上期期末余额按规定结转至本期对应栏次。规则适用于 2027 年 1 月 1 日以后的税款所属期，自然人除外，企业需据此核对申报流程与系统字段。",
+      "publishedAt": "2026-12-01",
+      "source": "国家税务总局",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5254020/content.html",
+      "subCategory": "税收政策"
+    },
     {
       "id": "policy-20261202-miit-ai-sme-national-program",
       "title": "工信部启动“智赋万企”，提出到 2028 年服务至少 2 万家中小企业",

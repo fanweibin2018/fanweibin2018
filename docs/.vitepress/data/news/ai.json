@@ -3,8 +3,26 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-03T05:38:03+08:00",
+  "updatedAt": "2026-12-04T05:43:59+08:00",
   "items": [
+    {
+      "id": "ai-20261203-google-medgemma-2",
+      "title": "Google 发布 MedGemma 2，开放医疗工具调用模型与端侧版本",
+      "summary": "MedGemma 2 基于 Gemma 4，加入结构化工具调用，提供每个 Token 激活 4B 参数的 26B MoE 和面向端侧的 E4B 两版；前者可在单张 80GB 以上 GPU 运行，后者全精度面向 24GB 设备并提供混合精度版本。Google 明确要求针对具体医疗场景适配和验证，模型输出不能直接用于诊断、治疗或患者管理。",
+      "publishedAt": "2026-12-03",
+      "source": "Google Research",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "subCategory": "行业应用"
+    },
+    {
+      "id": "ai-20261202-meta-ai-aegis-128l-cryptanalysis",
+      "title": "Meta 用 AI 推进简化版 AEGIS-128L 分析，完整十轮未发现攻击",
+      "summary": "Meta 的 AI 辅助密码分析在可观察密钥流上将轮数缩减版 AEGIS-128L 的公开结果从 2 轮推进到 4 轮，并发现 libaegis 使用后未清除内部秘密状态的加固缺口；研究同时说明完整 10 轮密码没有发现攻击，所有结果都假设攻击者可自选 nonce。完整论文及部分证明仍在准备，现阶段不应解读为 AEGIS 已被破解。",
+      "publishedAt": "2026-12-02",
+      "source": "Meta 工程团队",
+      "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+      "subCategory": "AI 安全"
+    },
     {
       "id": "ai-20261202-ai2-molmoweb-2-open-web-agent",
       "title": "Ai2 开放 MolmoWeb 2：4B—27B 视觉网页 Agent 连同训练栈发布",
