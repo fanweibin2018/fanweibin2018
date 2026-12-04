@@ -3,8 +3,35 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-04T05:43:59+08:00",
+  "updatedAt": "2026-12-05T05:40:34+08:00",
   "items": [
+    {
+      "id": "policy-20261204-miit-idc-ai-billing-governance",
+      "title": "工信部公开 IDC 计费规范，将大模型 Token 与智能体复合计费纳入治理",
+      "summary": "规范覆盖云主机、云存储、智能算力卡时或核时、大模型 Token 及云上智能体复合计费，要求提供明细、用量与费用提醒，并建立监测和违规处置机制。IDC 服务商需据此检查计量准确性、账单透明度和客户告知流程。",
+      "publishedAt": "2026-12-04",
+      "source": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_251a00b61a8e40b89aca16012e059fed.html",
+      "subCategory": "通信监管"
+    },
+    {
+      "id": "policy-20261204-china-grid-fair-access-regulation",
+      "title": "电网公平开放监管办法将于 2027 年施行，接入项目全流程需线上留痕",
+      "summary": "国家发展改革委发布的新办法要求电网企业公开接入信息、在线办理并留存全流程记录；对符合条件的接入工程，电网企业应在投产后两年内完成回购。办法自 2027 年 1 月 1 日起施行，并列明拒绝接入、拖延办理等违规情形。",
+      "publishedAt": "2026-12-04",
+      "source": "国家发展改革委",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202612/t20261204_1409265.html",
+      "subCategory": "产业政策"
+    },
+    {
+      "id": "policy-20261202-eu-ai-nudification-ban",
+      "title": "欧盟 AI“脱衣”应用禁令开始适用，并向平台问询分发风险",
+      "summary": "自 12 月 2 日起，欧盟禁止在市场投放、投入使用或使用生成非自愿色情与私密内容及儿童性虐待材料的 AI 系统，违规最高可罚 3500 万欧元或全球年营业额的 7%。欧委会同时向主要应用商店、搜索和社交平台发出信息要求。",
+      "publishedAt": "2026-12-02",
+      "source": "欧盟委员会",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "subCategory": "AI监管"
+    },
     {
       "id": "policy-20261201-china-vat-return-forms-2027",
       "title": "税务总局更新增值税申报表，2027 年税款所属期起启用",

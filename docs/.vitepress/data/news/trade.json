@@ -3,8 +3,26 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-04T05:43:59+08:00",
+  "updatedAt": "2026-12-05T05:40:34+08:00",
   "items": [
+    {
+      "id": "trade-20261204-us-polysilicon-section-232-effective",
+      "title": "美国多晶硅 Section 232 附加关税与最低进口价开始实施",
+      "summary": "美国海关与边境保护局明确，相关多晶硅及衍生产品自 12 月 4 日起同时适用 10%—15% 的从价附加税和最低进口价机制。进口申报需同时填写两组税则行；符合认证且低于最低进口价时补缴差额，未提交认证则按相应最低进口价征收特定税。",
+      "publishedAt": "2026-12-04",
+      "source": "美国海关与边境保护局",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434f9d4",
+      "subCategory": "关税政策"
+    },
+    {
+      "id": "trade-20261204-eu-china-lightweight-thermal-paper-final-duties",
+      "title": "欧盟对中国轻量热敏纸确定最终反补贴税，税率最高 70.5%",
+      "summary": "欧盟将临时措施转为为期五年的最终反补贴税，列名企业税率为 28.8%，其他进口为 70.5%，并对自 5 月 10 日起登记的进口追溯征收。欧委会称调查认定相关产品获得补贴；出口企业和进口商需按生产商及 TARIC 代码重算到岸成本。",
+      "publishedAt": "2026-12-04",
+      "source": "欧盟委员会",
+      "url": "https://policy.trade.ec.europa.eu/news/commission-imposes-duties-unfairly-subsidised-imports-lightweight-thermal-paper-2026-12-04_en",
+      "subCategory": "贸易限制"
+    },
     {
       "id": "trade-20261201-china-customs-broker-review-duty",
       "title": "海关明确报关企业六项合理审查要求，2027 年起施行",

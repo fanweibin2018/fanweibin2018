@@ -3,8 +3,26 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-04T05:43:59+08:00",
+  "updatedAt": "2026-12-05T05:40:34+08:00",
   "items": [
+    {
+      "id": "industry-20261204-tsmc-arizona-phase-five-groundbreaking",
+      "title": "TSMC 凤凰城园区第五阶段开工，整体美国计划达 2650 亿美元",
+      "summary": "据美联社报道，TSMC 已为亚利桑那州凤凰城园区第五阶段举行开工仪式，这是相对先前投资计划的新建设动作。2650 亿美元是公司整体美国投资计划，并非第五阶段单项金额；本次也未披露该阶段的制程、产能或投产日期。",
+      "publishedAt": "2026-12-04",
+      "source": "美联社",
+      "url": "https://apnews.com/article/66ca03be56e2b6c5606e1bb82b4d3b06",
+      "subCategory": "半导体产业"
+    },
+    {
+      "id": "industry-20261203-semi-q3-equipment-billings",
+      "title": "SEMI：三季度全球半导体设备销售额达 488.4 亿美元，连续三季创新高",
+      "summary": "SEMI 汇总其与日本半导体制造装置协会会员数据称，2026 年第三季度全球半导体设备销售额同比增长 45%、环比增长 21%，连续第三个季度创纪录。该指标反映设备厂商实际账单规模，而非芯片销售额或未来订单预测。",
+      "publishedAt": "2026-12-03",
+      "source": "SEMI",
+      "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-billings-increased-45-percent-year-over-year-in-q3-2026-semi-reports",
+      "subCategory": "半导体产业"
+    },
     {
       "id": "industry-20261203-dnp-tgv-glass-core-production-line",
       "title": "DNP 投资 430 亿日元建设 TGV 玻璃芯基板量产线",

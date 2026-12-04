@@ -3,8 +3,35 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-04T05:43:59+08:00",
+  "updatedAt": "2026-12-05T05:40:34+08:00",
   "items": [
+    {
+      "id": "tech-20261203-azure-apim-cve-2026-139934",
+      "title": "微软确认 Azure API Management 漏洞已遭利用，暴露实例须轮换凭据",
+      "summary": "CVE-2026-139934 影响 APIM Classic 的 Developer、Basic、Standard 与 Premium 层级；微软已在 11 月 19 日修复平台问题，但不会自动撤销此前暴露的凭据。收到暴露通知的客户仍须轮换 APIM 及其引用的 Key Vault 密钥并排查异常活动，v2 和 Consumption 不受影响。",
+      "publishedAt": "2026-12-03",
+      "source": "Microsoft",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+      "subCategory": "安全漏洞"
+    },
+    {
+      "id": "tech-20261203-github-sha256-repositories-preview",
+      "title": "GitHub 开放 SHA-256 仓库公测，工具链需兼容 64 字符对象 ID",
+      "summary": "GitHub.com 和带数据驻留的 Enterprise Cloud 现可在新建仓库时选择 SHA-256；算法创建后不能更改，现有仓库仍使用 SHA-1。SHA-256 对象 ID 由 64 个十六进制字符组成，而 SHA-1 为 40 个，读取 API、Webhook 或对象 ID 的工具与脚本应兼容两种长度。",
+      "publishedAt": "2026-12-03",
+      "source": "GitHub",
+      "url": "https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+      "subCategory": "开发者平台"
+    },
+    {
+      "id": "tech-20261202-mitel-micollab-mivb-svi-active-exploitation",
+      "title": "Mitel 确认 MiCollab 与 MiVB SVI 漏洞遭利用，安全更新仍在开发",
+      "summary": "Mitel 称 MiCollab 10.3.0.18 及更早版本、MiVB SVI R2.1.0.9-2 及更早版本的漏洞正被主动利用。正式安全更新尚未发布，尤其是暴露于不可信网络的部署应立即应用官方加固措施，并评估这些缓解措施对服务功能的影响。",
+      "publishedAt": "2026-12-02",
+      "source": "Mitel",
+      "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261202-teamcity-cve-2026-136858",
       "title": "TeamCity 关键漏洞可被用于冒充构建 Agent，自托管用户需立即升级",
