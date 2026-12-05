@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-05T05:40:34+08:00",
+  "updatedAt": "2026-12-06T05:36:41+08:00",
   "items": [
+    {
+      "id": "finance-20261204-oecd-economic-outlook",
+      "title": "OECD 将 2026 年全球增速预测上调至 3.2%",
+      "summary": "OECD 最新经济展望将 2026 年全球增长预测较 6 月上调 0.4 个百分点至 3.2%，并预计 2027、2028 年均增长 3.3%；同时预计 G20 通胀率由 2025 年的 3.4% 升至 2026 年的 3.9%。报告认为能源价格、长期利率和 AI 投资融资风险正在削弱经济应对下一次冲击的缓冲。",
+      "publishedAt": "2026-12-04",
+      "source": "经济合作与发展组织（OECD）",
+      "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
+      "subCategory": "宏观经济"
+    },
     {
       "id": "finance-20261204-us-november-employment",
       "title": "美国 11 月非农就业减少 6000，前两月合计再下修 7.8 万",

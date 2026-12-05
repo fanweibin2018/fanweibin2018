@@ -3,8 +3,26 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-05T05:40:34+08:00",
+  "updatedAt": "2026-12-06T05:36:41+08:00",
   "items": [
+    {
+      "id": "industry-20261204-nvidia-late-10q-material-weaknesses",
+      "title": "NVIDIA 延迟提交季度报告，披露财务报告内控存在重大缺陷",
+      "summary": "NVIDIA 在提交给美国证券交易委员会的延期通知中称，董事会调查及相关审查使截至 10 月 25 日季度的 10-Q 无法按期提交；公司识别出高管关系申报、信息传递与举报升级机制方面的重大缺陷，先前对部分内控有效性的结论及相关审计报告不应再被依赖。公司同时称，这些缺陷未造成已发布历史合并财务报表错报。",
+      "publishedAt": "2026-12-04",
+      "source": "NVIDIA（SEC 文件）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "subCategory": "公司治理"
+    },
+    {
+      "id": "industry-20261204-global-chip-sales-october-wsts-forecast",
+      "title": "10 月全球芯片销售额增至 1827 亿美元，WSTS 预计 2027 年超 2.6 万亿美元",
+      "summary": "美国半导体行业协会公布的 WSTS 数据显示，10 月全球芯片销售额为 1827 亿美元，环比增长 5.9%；月度数据采用三个月移动平均。WSTS 秋季预测称，2026 年全球销售额将达到 1.8 万亿美元，2027 年将超过 2.6 万亿美元，这两项属于行业预测而非已实现收入。",
+      "publishedAt": "2026-12-04",
+      "source": "SIA / WSTS",
+      "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-5-9-month-to-month-in-october/",
+      "subCategory": "半导体产业"
+    },
     {
       "id": "industry-20261204-tsmc-arizona-phase-five-groundbreaking",
       "title": "TSMC 凤凰城园区第五阶段开工，整体美国计划达 2650 亿美元",

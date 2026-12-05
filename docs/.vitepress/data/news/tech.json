@@ -3,8 +3,26 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-05T05:40:34+08:00",
+  "updatedAt": "2026-12-06T05:36:41+08:00",
   "items": [
+    {
+      "id": "tech-20261204-github-apps-expiring-user-tokens",
+      "title": "GitHub 新注册 App 将强制使用八小时用户令牌",
+      "summary": "GitHub 宣布，自 2027 年 1 月 5 日起，新注册的 GitHub App 与 OAuth App 不再能关闭用户令牌过期；用户访问令牌有效期为八小时，应用需用刷新令牌续期。此前已签发的令牌不受影响，计划在该日期后注册应用的开发者应先完成刷新流程兼容。",
+      "publishedAt": "2026-12-04",
+      "source": "GitHub",
+      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+      "subCategory": "开发者平台"
+    },
+    {
+      "id": "tech-20261203-kiro-crew-local-store-permissions",
+      "title": "Kiro Crew 0.9.0 修复本地数据权限漏洞，共享主机用户宜检查并考虑轮换旧凭据",
+      "summary": "AWS 公告称，Kiro Crew 0.9.0 之前的 macOS 与 Linux 版本会以其他本地用户可读的权限创建会话、记忆库、日志和配置目录，可能暴露其中的源码或凭据，Windows 不受影响。升级后需启动一次以收紧既有目录权限；共享主机或自定义数据目录用户还应检查权限，并考虑轮换早期会话使用过的凭据。",
+      "publishedAt": "2026-12-03",
+      "source": "AWS",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-209-aws/",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261203-azure-apim-cve-2026-139934",
       "title": "微软确认 Azure API Management 漏洞已遭利用，暴露实例须轮换凭据",

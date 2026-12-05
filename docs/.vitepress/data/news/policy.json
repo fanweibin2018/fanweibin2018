@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-05T05:40:34+08:00",
+  "updatedAt": "2026-12-06T05:36:41+08:00",
   "items": [
+    {
+      "id": "policy-20261204-miit-vehicle-innovation-conditional-admission",
+      "title": "工信部为汽车创新技术建立附条件准入，2027 年起施行",
+      "summary": "新办法面向因现行国家标准不适用或未明确规定而难以按传统流程准入的汽车产品，建立资料审查、调研论证和试验验证程序；通过审查的产品可附带限制性措施准入。企业还须履行告知、使用跟踪、安全和售后保障义务，办法自 2027 年 1 月 1 日起施行。",
+      "publishedAt": "2026-12-04",
+      "source": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5adc87567b0d45458cb8c0e59b3fe903.html",
+      "subCategory": "产业政策"
+    },
     {
       "id": "policy-20261204-miit-idc-ai-billing-governance",
       "title": "工信部公开 IDC 计费规范，将大模型 Token 与智能体复合计费纳入治理",

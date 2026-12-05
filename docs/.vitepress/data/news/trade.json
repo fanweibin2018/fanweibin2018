@@ -3,8 +3,26 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-05T05:40:34+08:00",
+  "updatedAt": "2026-12-06T05:36:41+08:00",
   "items": [
+    {
+      "id": "trade-20261204-china-2027-fuel-oil-import-allowance",
+      "title": "商务部确定 2027 年燃料油非国营贸易进口允许量为 2000 万吨",
+      "summary": "商务部公布 2027 年燃料油非国营贸易进口安排：全国非国营贸易进口允许量为 2000 万吨，继续按“先来先领”分配；符合条件的新企业起始量为 5 万吨，单家起始量最高 30 万吨。各发证机构自 2026 年 12 月 31 日起受理申请并发放 2027 年自动进口许可证。",
+      "publishedAt": "2026-12-04",
+      "source": "商务部",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_52e80b5a38b1447eb7e4da50b22d261e.html",
+      "subCategory": "贸易规则"
+    },
+    {
+      "id": "trade-20261204-eu-china-vehicle-tyres-countervailing-duty",
+      "title": "欧盟对中国部分车用轮胎征收 23.89%—24.01% 最终反补贴税",
+      "summary": "欧盟实施条例 (EU) 2026/2650 自 12 月 5 日起，对原产中国、载重指数不超过 121 的乘用车、客车或货车新充气橡胶轮胎征收 23.89%—24.01% 的最终反补贴税，并调整既有反倾销税率。企业适用单独税率时须向海关提交载明生产商及 TARIC 附加码的合规商业发票，否则按其他企业 24.01% 税率执行。",
+      "publishedAt": "2026-12-04",
+      "source": "欧盟官方公报（EUR-Lex）",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2650/oj/eng",
+      "subCategory": "贸易限制"
+    },
     {
       "id": "trade-20261204-us-polysilicon-section-232-effective",
       "title": "美国多晶硅 Section 232 附加关税与最低进口价开始实施",
