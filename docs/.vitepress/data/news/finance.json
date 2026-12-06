@@ -3,8 +3,26 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-06T05:36:41+08:00",
+  "updatedAt": "2026-12-07T05:41:00+08:00",
   "items": [
+    {
+      "id": "finance-20261204-cftc-event-contract-final-rule",
+      "title": "CFTC 为事件合约建立分类审查框架，最终规则待联邦公报后生效",
+      "summary": "最终规则修订 Regulation 40.11 并新增 Appendix F，为涉及恐怖主义、暗杀、战争、博彩或联邦及州违法行为的事件合约建立结构化审查；被认定违背公共利益的合约不得由 CFTC 注册实体挂牌或清算。这不是对全部体育或预测市场合约的全面禁令，规则将在联邦公报刊登 60 日后生效。",
+      "publishedAt": "2026-12-04",
+      "source": "美国商品期货交易委员会（CFTC）",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
+      "subCategory": "金融监管"
+    },
+    {
+      "id": "finance-20261204-csrc-insider-trading-penalty-draft",
+      "title": "证监会拟细化内幕交易处罚规则，意见征集至 2027 年 1 月 4 日",
+      "summary": "36 条征求意见稿细化内幕信息、交易主体与行为、成交金额和违法所得以及裁量阶次；可能影响证券价格的重大自愿披露事项、宏观政策调整和行政审批可被认定为内幕信息，被动获知者则须有证据证明其明知。草案尚未生效，也没有改变上位法规定的法定罚款幅度。",
+      "publishedAt": "2026-12-04",
+      "source": "中国证券监督管理委员会",
+      "url": "https://www.csrc.gov.cn/csrc/c101981/c7675133/content.shtml",
+      "subCategory": "金融监管"
+    },
     {
       "id": "finance-20261204-oecd-economic-outlook",
       "title": "OECD 将 2026 年全球增速预测上调至 3.2%",

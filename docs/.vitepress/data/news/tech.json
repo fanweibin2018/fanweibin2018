@@ -3,8 +3,17 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-06T05:36:41+08:00",
+  "updatedAt": "2026-12-07T05:41:00+08:00",
   "items": [
+    {
+      "id": "tech-20261205-apache-solr-read-permission-write-access",
+      "title": "Apache Solr 修复权限映射错误，部分只读角色可触达写操作端点",
+      "summary": "CVE-2026-48963 影响 Solr 6.0.0 至 9.10.1 以及 10.0.0；只有在部署使用 RuleBasedAuthorizationPlugin、依赖预定义 read 权限，且存在仅有 read 而没有更高权限的角色时才受影响。官方建议升级至 9.11.0、10.1.0 或更新版本，也可临时收紧权限列表。",
+      "publishedAt": "2026-12-05",
+      "source": "Apache Solr",
+      "url": "https://solr.apache.org/security-news.html",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261204-github-apps-expiring-user-tokens",
       "title": "GitHub 新注册 App 将强制使用八小时用户令牌",
@@ -13,6 +22,15 @@
       "source": "GitHub",
       "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
       "subCategory": "开发者平台"
+    },
+    {
+      "id": "tech-20261203-xz-utils-5-8-5-data-corruption-fixes",
+      "title": "XZ Utils 5.8.5 修复跨稳定版本的数据损坏与内存问题",
+      "summary": "上游称前三项新公告均影响 XZ Utils 5.8.4 及更早版本：LZMA2 编码器可能损坏数据并在小字典下发生无效内存读，x86 BCJ 过滤器处理超过 4 GiB 的缓冲区时可能损坏数据或死锁，多线程编码器重新初始化还可能触发缓冲区溢出。修复已进入 5.8.5 及 v5.8、v5.6、v5.4、v5.2 分支。",
+      "publishedAt": "2026-12-03",
+      "source": "XZ Utils",
+      "url": "https://tukaani.org/xz/",
+      "subCategory": "安全漏洞"
     },
     {
       "id": "tech-20261203-kiro-crew-local-store-permissions",

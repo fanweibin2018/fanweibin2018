@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-06T05:36:41+08:00",
+  "updatedAt": "2026-12-07T05:41:00+08:00",
   "items": [
+    {
+      "id": "policy-20261206-cnsa-reusable-launch-vehicle-standards",
+      "title": "国家航天局发布重复使用运载火箭标准体系，覆盖研制到复用全链条",
+      "summary": "1.0 版以设计分析、试验验证、生产制造、发射与测控、回收、复用 6 个任务板块为主线，并设置安全与监管、基础共性、设备设施、数据 4 个支撑板块，共 10 个一级板块、65 个二级分支。文件是标准体系框架，不等于 65 项具体技术标准已经全部发布。",
+      "publishedAt": "2026-12-06",
+      "source": "国家航天局",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758839/c10819396/content.html",
+      "subCategory": "产业政策"
+    },
     {
       "id": "policy-20261204-miit-vehicle-innovation-conditional-admission",
       "title": "工信部为汽车创新技术建立附条件准入，2027 年起施行",

@@ -3,7 +3,7 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-06T05:36:41+08:00",
+  "updatedAt": "2026-12-07T05:41:00+08:00",
   "items": [
     {
       "id": "trade-20261204-china-2027-fuel-oil-import-allowance",
@@ -40,6 +40,15 @@
       "source": "欧盟委员会",
       "url": "https://policy.trade.ec.europa.eu/news/commission-imposes-duties-unfairly-subsidised-imports-lightweight-thermal-paper-2026-12-04_en",
       "subCategory": "贸易限制"
+    },
+    {
+      "id": "trade-20261203-amazon-tic-multi-provider-quotes",
+      "title": "亚马逊 TIC 验证新增多机构比价，第三方报告验证费设上限",
+      "summary": "需要第三方测试、检验或认证验证的品类，现在可从 Account Health 向多家授权 TIC 机构发起同一需求，并比较总价、周期和组合折扣。报价最迟 7 日返回且至少 30 日有效，第三方测试报告验证最高收费 200 美元；资料齐全时，文件验证应在 5 个工作日内完成。",
+      "publishedAt": "2026-12-03",
+      "source": "Amazon Seller Central",
+      "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/2493877b-8dc0-470a-baf8-4de56f46ec96",
+      "subCategory": "贸易合规"
     },
     {
       "id": "trade-20261201-china-customs-broker-review-duty",

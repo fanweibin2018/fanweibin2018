@@ -3,8 +3,17 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-06T05:36:41+08:00",
+  "updatedAt": "2026-12-07T05:41:00+08:00",
   "items": [
+    {
+      "id": "industry-20261205-uk-proqure-quantum-computing-support",
+      "title": "英国宣布逾 1.4 亿英镑量子计算支持，11 家企业合同待最终敲定",
+      "summary": "ProQure 第一阶段计划与 11 家英国企业签约，推进下一代量子计算机所需的技术、设计和制造流程，并建立供独立评估的原型测试平台；所有支持仍以最终合同签订为条件。该阶段将为 2030 年后的大规模公共采购收集证据，不代表系统已经交付或达到商业可用性能。",
+      "publishedAt": "2026-12-05",
+      "source": "英国商业、创新、科学和贸易部",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "subCategory": "产业合作"
+    },
     {
       "id": "industry-20261204-nvidia-late-10q-material-weaknesses",
       "title": "NVIDIA 延迟提交季度报告，披露财务报告内控存在重大缺陷",

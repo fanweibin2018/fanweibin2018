@@ -3,8 +3,17 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-06T05:36:41+08:00",
+  "updatedAt": "2026-12-07T05:41:00+08:00",
   "items": [
+    {
+      "id": "ai-20261206-qwen-code-0-29-5-agent-controls",
+      "title": "Qwen Code 0.29.5 为托管 Agent 增加受限 Shell 与 MCP 信任门禁",
+      "summary": "Hosted Agent 新增可选受限 Shell，命令运行在只读镜像中，使用私有临时存储且不能联网；Managed Agent 扩展可逐个声明 MCP 服务器信任，并由默认拒绝的运维策略控制，子代理审批模式和 Skill 工具白名单也可纳入控制面。版本还加入同一会话共享 QuickJS 运行时的 JavaScript REPL。",
+      "publishedAt": "2026-12-06",
+      "source": "Qwen Code（GitHub Release）",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+      "subCategory": "AI 编程"
+    },
     {
       "id": "ai-20261205-openai-anthropic-cryptography-weaknesses",
       "title": "OpenAI 与 Anthropic 称未发布模型发现互联网密码学弱点",
