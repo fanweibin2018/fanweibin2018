@@ -30,3 +30,7 @@ pnpm docs:build
 ```
 
 正文保存在 `docs/life/chapter-*.md`，构建和阅读不依赖实时访问 GitHub。
+
+### AI 资源库
+
+`/ai/` 按任务分类展示可复制的提示词。每条提示词保存在 `docs/ai/prompts/` 的独立 Markdown 页面中，使用 `title`、`group`、`description`、`aliases` 描述用途和检索词，目录在构建时生成。新增条目可沿用现有页面的格式，选用 `docs/ai/prompts.data.ts` 已定义的分类。

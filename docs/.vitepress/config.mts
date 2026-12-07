@@ -320,6 +320,7 @@ export default defineConfig({
           { text: '投资与财经', link: '/news/finance' }
         ]
       }] : []),
+      { text: 'AI 资源库', link: '/ai/', activeMatch: '^/ai/' },
       { text: '关于', link: '/pages/about' },
       { text: '高性价比人生', link: '/life/', activeMatch: '/life/' },
       { text: 'Indie', link: 'https://indie.fanweibin.cn/', target: '_blank' },
