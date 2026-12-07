@@ -3,8 +3,26 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-07T05:41:00+08:00",
+  "updatedAt": "2026-12-08T05:42:00+08:00",
   "items": [
+    {
+      "id": "tech-20261207-teamviewer-cve-2026-125690",
+      "title": "TeamViewer 修复远程代码执行链，桌面客户端需升至 15.84.7",
+      "summary": "CVE-2026-125690 可使未认证攻击者通过网络在受影响的 TeamViewer 客户端执行代码，TeamViewer 给出的 CVSS 3.1 评分为 10.0；厂商称尚未发现被利用。Windows、Linux 与 macOS 的 Full Client、Host、QuickSupport 等桌面客户端需升级至 15.84.7，服务器端限制新连接方的临时措施不能替代更新。",
+      "publishedAt": "2026-12-07",
+      "source": "TeamViewer",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "subCategory": "安全漏洞"
+    },
+    {
+      "id": "tech-20261206-exchange-owa-cve-2026-145693",
+      "title": "Exchange OWA 零日漏洞已遭利用，永久补丁尚未发布",
+      "summary": "CVE-2026-145693 影响所有本地 Exchange Server Subscription Edition；攻击者可投递特制邮件，在用户通过 OWA 打开并满足特定交互条件时于其浏览器会话执行脚本。微软已检测到利用，Exchange Online 不受影响，永久安全更新尚未发布；管理员应确认 Emergency Mitigation 已实际生效，并避免以 IE 或 Edge IE 模式访问 OWA。",
+      "publishedAt": "2026-12-06",
+      "source": "Microsoft Exchange Team",
+      "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261205-apache-solr-read-permission-write-access",
       "title": "Apache Solr 修复权限映射错误，部分只读角色可触达写操作端点",

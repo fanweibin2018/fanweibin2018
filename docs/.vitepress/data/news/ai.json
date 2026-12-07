@@ -3,8 +3,44 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-07T05:41:00+08:00",
+  "updatedAt": "2026-12-08T05:42:00+08:00",
   "items": [
+    {
+      "id": "ai-20261207-anthropic-social-science-rct",
+      "title": "随机试验：Claude Code 让社科研究者多启动 14% 实证项目，但半年内未增论文产出",
+      "summary": "Anthropic 发布一项预注册随机试验：在 960 名此前未使用编码 Agent 的定量社科研究者中，400 人获两个月 Claude Max、560 人作为对照。六个月后，处理组启动的实证项目多 14%，但公开或提交论文数量未显著增加，自动评分的论文质量也与对照组相当；编码提效尚未突破数据获取和写作等主要瓶颈。",
+      "publishedAt": "2026-12-07",
+      "source": "Anthropic Research",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "subCategory": "AI研究"
+    },
+    {
+      "id": "ai-20261207-cohere-transcribe-2-open-weights",
+      "title": "Cohere 开放 Transcribe 2 与 450M Nano，支持逐词时间戳和 14 种语言",
+      "summary": "Cohere 发布 2B 参数 Transcribe 2 和 450M 参数 Nano，加入自动语言检测、逐词时间戳及原文和清洁转写模式，并以 Apache 2.0 开放权重，同步提供 API 与 vLLM 路径。Cohere 报告的准确率和吞吐优势来自其在 H100、H200 等指定环境的评测，实际音频与端侧表现仍需自行验证。",
+      "publishedAt": "2026-12-07",
+      "source": "Cohere",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "subCategory": "AI音频"
+    },
+    {
+      "id": "ai-20261207-ai2-vernier-weather-downscaling",
+      "title": "Ai2 开放 Vernier，把 NOAA 两日预报降尺度至 100 米网格",
+      "summary": "Vernier 用天气站观测、卫星地表表征与物理降尺度器，把 NOAA 未来两日预报细化 30 倍，输出美国本土及邻近加拿大、墨西哥地区 100 米网格的风、温度、露点和不确定性；代码、权重与数据同步开放。项目仍属早期研究，天气站只覆盖不到 0.02% 的网格，站点之间的真实性仍需独立验证。",
+      "publishedAt": "2026-12-07",
+      "source": "Ai2",
+      "url": "https://allenai.org/blog/weather-downscaling",
+      "subCategory": "AI 科研"
+    },
+    {
+      "id": "ai-20261207-goodfire-kimi-k3-1-safety-monitors",
+      "title": "Goodfire 为 Kimi K3.1 Pro 发布激活探针监控器，外部红队未再找到通用越狱",
+      "summary": "Goodfire 发布覆盖模型滥用、越权操作、提示注入和奖励作弊的激活探针与级联监控系统。FAR.AI 以 1500 种攻击变体和 360 个有害提示做外部红队后，通用越狱数由 138 降至 0；Goodfire 称完整级联仅增加 1.2% 计算开销，但探针与评审提示只向实际部署 Kimi K3.1 Pro 的机构开放。",
+      "publishedAt": "2026-12-07",
+      "source": "Goodfire / FAR.AI",
+      "url": "https://www.goodfire.com/research/kimi-k3-1-monitors",
+      "subCategory": "AI 安全"
+    },
     {
       "id": "ai-20261206-qwen-code-0-29-5-agent-controls",
       "title": "Qwen Code 0.29.5 为托管 Agent 增加受限 Shell 与 MCP 信任门禁",

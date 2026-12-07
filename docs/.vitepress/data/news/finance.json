@@ -3,8 +3,35 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-07T05:41:00+08:00",
+  "updatedAt": "2026-12-08T05:42:00+08:00",
   "items": [
+    {
+      "id": "finance-20261207-us-exchanges-overnight-trading",
+      "title": "美国五家全国性交易所启动美股隔夜交易，交易时段扩至 23×5",
+      "summary": "美国 SEC 主席声明称，五家全国性证券交易所已于 12 月 6 日晚首次开设美股隔夜时段，东部时间 21:00 至次日 4:00 运行，使交易所交易覆盖每周五天、每天 23 小时；隔夜综合行情同步上线，并配套调整波动控制、清算和公司行动处理。此前已有另类交易系统提供夜盘，本次变化在于注册交易所与公开综合行情正式加入。",
+      "publishedAt": "2026-12-07",
+      "source": "美国证券交易委员会（SEC）",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-commencement-overnight-trading-120726-statement-commencement-overnight-trading-us-exchanges",
+      "subCategory": "美股"
+    },
+    {
+      "id": "finance-20261207-hkma-offshore-rmb-liquidity-tender",
+      "title": "香港金管局推出 100 亿元离岸人民币 7 天流动性投标机制",
+      "summary": "香港金管局宣布推出离岸人民币 7 天流动性投标机制，初始总额度 100 亿元人民币；自 12 月 23 日起每周竞争性投标，中标认可机构通过 CMU 三方回购服务获得 7 天期资金。资金来自金管局与中国人民银行的常设安排，参与机构还需加入人民币业务资金安排并完成 CMU 三方回购接入。",
+      "publishedAt": "2026-12-07",
+      "source": "香港金融管理局",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/",
+      "subCategory": "银行业"
+    },
+    {
+      "id": "finance-20261207-china-social-security-fund-investment-rules",
+      "title": "全国社保基金境内投资新规将于 2027 年施行，REITs 等纳入范围",
+      "summary": "新办法将全国社保基金境内外投资比例按成本全口径管理：存款和利率类产品不得低于 40%，信用固收、二级市场股票和直接股权类分别不得高于 20%、40% 和 30%；投资范围新增同业存单、基础设施 REITs、存托凭证等品种，并扩大直接股权投资范围。办法自 2027 年 1 月 1 日起施行，同时废止 2001 年暂行办法。",
+      "publishedAt": "2026-12-07",
+      "source": "财政部 / 人力资源社会保障部",
+      "url": "https://tfs.mof.gov.cn/caizhengbuling/202612/t20261207_4006050.htm",
+      "subCategory": "金融监管"
+    },
     {
       "id": "finance-20261204-cftc-event-contract-final-rule",
       "title": "CFTC 为事件合约建立分类审查框架，最终规则待联邦公报后生效",

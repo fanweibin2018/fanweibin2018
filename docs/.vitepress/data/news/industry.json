@@ -3,8 +3,35 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-07T05:41:00+08:00",
+  "updatedAt": "2026-12-08T05:42:00+08:00",
   "items": [
+    {
+      "id": "industry-20261207-us-manufacturing-q3-profits",
+      "title": "美国制造企业三季度税后利润升至 4554 亿美元",
+      "summary": "美国人口普查局季度财务报告显示，经季调的制造企业第三季度税后利润为 4554 亿美元，较第二季度增加 996 亿美元、较 2025 年同期增加 2161 亿美元；同期销售额为 2.4391 万亿美元，环比增加 892 亿美元。这是符合 QFR 调查范围企业的汇总财务结果，不等同于制造业产出。",
+      "publishedAt": "2026-12-07",
+      "source": "美国人口普查局",
+      "url": "https://www.census.gov/econ/qfr/mmws/current/index.html",
+      "subCategory": "工业经济"
+    },
+    {
+      "id": "industry-20261207-uk-ai-hardware-contracts",
+      "title": "英国以 1.468 亿英镑合同采购三家本土公司的 AI 硬件",
+      "summary": "英国政府通过 Advanced Market Commitment 与 Fractile、OLIX、Lumai 签订总值 1.468 亿英镑的合同，以早期客户身份支持其 AI 硬件开发，并计划把相关产品纳入 AI Research Resource。公告所称新增 450 个岗位是政府预期，合同也不构成对三家公司性能主张的独立验证。",
+      "publishedAt": "2026-12-07",
+      "source": "英国商业、创新、科学和贸易部",
+      "url": "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future",
+      "subCategory": "AI 基础设施"
+    },
+    {
+      "id": "industry-20261205-mercedes-germany-plant-labor-deal",
+      "title": "奔驰承诺德国工厂投资逾 70 亿欧元，员工每周无薪多工作 2.5 小时",
+      "summary": "Mercedes-Benz、总职工委员会、IG Metall 与 Südwestmetall 就德国生产基地达成关键条款：公司保留所有德国整车和零部件工厂并承诺投资逾 70 亿欧元，员工每周无额外报酬增加 2.5 小时；相关工资补充安排自 2027 年调整，条款最长执行到 2031 年末。协议仍须劳资双方主管机构批准。",
+      "publishedAt": "2026-12-05",
+      "source": "Mercedes-Benz / IG Metall",
+      "url": "https://media.mercedes-benz.com/en/article/60bb540f-35c5-4ce1-9e84-b194aa1b812f",
+      "subCategory": "汽车产业"
+    },
     {
       "id": "industry-20261205-uk-proqure-quantum-computing-support",
       "title": "英国宣布逾 1.4 亿英镑量子计算支持，11 家企业合同待最终敲定",

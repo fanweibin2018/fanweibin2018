@@ -3,8 +3,26 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-07T05:41:00+08:00",
+  "updatedAt": "2026-12-08T05:42:00+08:00",
   "items": [
+    {
+      "id": "policy-20261207-miit-ai-industry-standards",
+      "title": "工信部批准模型管理、大模型评估等行业标准，2027 年 4 月实施",
+      "summary": "工信部公告批准 213 项行业标准和 151 项行业计量技术规范；其中 YD/T 7858—2026 覆盖模型从开发、训练、发布、部署、服务到下线的全生命周期，另有大模型应用成熟度、多模态理解能力和计算资源调度平台标准，均于 2027 年 4 月 1 日实施。它们是行业标准，公告未表述为新增强制监管义务。",
+      "publishedAt": "2026-12-07",
+      "source": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_f3f361a601554e13be796be52955460a.html",
+      "subCategory": "产业政策"
+    },
+    {
+      "id": "policy-20261207-isccc-ai-agent-security-certification",
+      "title": "网数中心启动智能体产品安全认证，覆盖记忆、决策与执行环节",
+      "summary": "中国网络安全审查认证和市场监管大数据中心依据 GB/T 18336-2024 和 CCRC-TR-157-2026 开展智能体及搭载 AI 能力信息技术产品认证，技术规范覆盖感知与识别、记忆与存储、规划与决策、调度与执行及自身安全，适用于智能体应用、开发平台和集成智能体功能的信息技术产品。通知未将其表述为强制认证。",
+      "publishedAt": "2026-12-07",
+      "source": "中国网络安全审查认证和市场监管大数据中心",
+      "url": "https://www.isccc.gov.cn/xxgk1/zxgg/202612/t20261207_12095.htm",
+      "subCategory": "AI监管"
+    },
     {
       "id": "policy-20261206-cnsa-reusable-launch-vehicle-standards",
       "title": "国家航天局发布重复使用运载火箭标准体系，覆盖研制到复用全链条",

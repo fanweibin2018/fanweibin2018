@@ -3,8 +3,35 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-07T05:41:00+08:00",
+  "updatedAt": "2026-12-08T05:42:00+08:00",
   "items": [
+    {
+      "id": "trade-20261207-oecd-critical-minerals-concentration-restrictions",
+      "title": "OECD：关键矿产出口限制是 15 年前的 5 倍，供应集中度仍高",
+      "summary": "OECD 报告称，全球关键矿产贸易面临的出口限制数量已是 15 年前的 5 倍，2022—2024 年约 16% 的相关贸易受到至少一项限制；新增或收紧限制的年份，矿产价格比没有相关政策变化的年份高 17%。这一统计关联不等同于独立因果验证，但提示依赖相关原料的企业应把来源集中度和出口限制纳入供应风险评估。",
+      "publishedAt": "2026-12-07",
+      "source": "经济合作与发展组织（OECD）",
+      "url": "https://www.oecd.org/en/publications/critical-minerals-international-trade-and-economic-security_78f969ed-en/full-report/executive-summary_3eaa80d4.html",
+      "subCategory": "供应链安全"
+    },
+    {
+      "id": "trade-20261207-uk-switzerland-modernised-fta-signed",
+      "title": "英国与瑞士签署升级版自贸协定，仍待两国国内批准生效",
+      "summary": "英国与瑞士签署现代化自贸协定，在保留现有货物贸易优惠的基础上，扩展到服务、投资、专业人员流动、数字贸易、金融服务、电信和政府采购等领域。协定仍须两国完成国内批准程序后才会生效；相关企业现阶段仍应按现行规则办理业务，并跟踪正式生效日期。",
+      "publishedAt": "2026-12-07",
+      "source": "瑞士联邦经济事务秘书处（SECO）",
+      "url": "https://www.seco.admin.ch/en/newnsb/f0Q2nPqUTCfN",
+      "subCategory": "贸易政策"
+    },
+    {
+      "id": "trade-20261207-china-import-drugs-one-declaration-multiple-checks",
+      "title": "进口药品“一单多核”试点扩至六个海关，12 月 10 日实施",
+      "summary": "海关总署把进口药品通关“一单多核”联网核查试点扩至广州、深圳、汕头、黄埔、江门和湛江海关；一份进口报关单最多可录入 20 份《进口药品通关单》，并明确商品项号对应关系的填报方式。公告自 2026 年 12 月 10 日起实施，相关进口企业和报关服务商需在实施前调整随附单证录入流程。",
+      "publishedAt": "2026-12-07",
+      "source": "海关总署",
+      "url": "https://fec.mofcom.gov.cn/article/ggfw/zcfg/zcfgdwmy/zcfgdwmyxx/202612/9809.html",
+      "subCategory": "贸易合规"
+    },
     {
       "id": "trade-20261204-china-2027-fuel-oil-import-allowance",
       "title": "商务部确定 2027 年燃料油非国营贸易进口允许量为 2000 万吨",
