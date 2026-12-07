@@ -4,64 +4,15 @@ description: "根据产品规模设计可扩展系统并写最小实现"
 sidebar: false
 aside: false
 comments: false
-group: "development"
-order: 30
-aliases: ["Claude 编程 - 系统设计与实现"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/software-architecture-and-prototypes#development-1661055c28"
 ---
 
 # 按规模设计系统架构并写最小实现
 
+这条提示词已归入「软件架构与原型设计」。
+
+[打开完整提示词](/ai/prompts/software-architecture-and-prototypes#development-1661055c28)
+
 [返回 AI 资源库](/ai/)
-
-根据产品规模设计可扩展系统并写最小实现。
-
-## 使用前
-
-- **准备材料**　产品、目标规模及技术栈。
-- **预期交付**　架构/组件/数据流、API、数据库、缓存及代码。
-
-## 完整提示词
-
-下方为两个独立版本，选择需要的版本后点对应的复制按钮。
-
-### 2026-09-02 · 8 条版
-
-```text:no-line-numbers
-请以资深系统架构师的视角，为这个产品设计一个可扩展的系统，然后实现一个达到生产要求的最小版本。
-
-请提供：
-- 系统架构
-- 组件结构
-- 数据流
-- API 设计
-- 数据库模式
-- 缓存策略
-- 实现代码
-```
-
-### 2026-04-25 · 10 条版
-
-```text:no-line-numbers
-请担任资深系统架构师。为下面的产品设计一个可扩展的系统，然后开发一个能在生产环境运行的最小版本。
-
-- 产品 [描述产品]
-- 用户规模 [填写用户数量或规模]
-- 技术栈 [填写技术栈]
-
-请提供以下内容。
-
-- 系统架构
-- 组件结构
-- 数据流
-- API 设计
-- 数据库模式
-- 缓存策略
-- 实现代码
-```
-
-## 来源与版本
-
-- [Claude 编程提示词 8 条](https://x.com/PaulYoungX/status/2095063658565157079)（X，作者 Paul Young，归档所记发布日期 2026-09-02，第 4 条「系统设计与实现」）。
-- [Claude 编程提示词 10 条](https://x.com/PaulYoungX/status/2047909233421627475)（X，作者 Paul Young，归档所记发布日期 2026-04-25，第 5 条「系统设计与实现」）。
-
-正文采用归档中的完整中文译文。

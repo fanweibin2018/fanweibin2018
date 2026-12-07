@@ -4,41 +4,15 @@ description: "调用一次朱雀接口，查看稿件判定比例及逐段命中
 sidebar: false
 aside: false
 comments: false
-group: "writing"
-order: 65
-aliases: ["朱雀降 AI 味 - 单次检测报告"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/chinese-editing-and-detection#writing-129fe407be"
 ---
 
 # 用朱雀生成一次文稿检测报告
 
+这条提示词已归入「中文文稿改写与检测提示词」。
+
+[打开完整提示词](/ai/prompts/chinese-editing-and-detection#writing-129fe407be)
+
 [返回 AI 资源库](/ai/)
-
-调用一次朱雀接口，查看稿件判定比例及逐段命中。
-
-## 使用前
-
-- **准备材料**　原稿路径和能调用朱雀检测的环境。
-- **预期交付**　JSON 检测报告及判定比例、逐段清单与本次消耗。正文不改写。
-
-- **工具条件**　依赖 detect.py 与可访问的朱雀接口，正文未附脚本。
-
-## 完整提示词
-
-```text:no-line-numbers
-用朱雀接口检测这份稿子的 AI 率，输出报告，不要改写任何内容。
-
-    python3 WORKDIR/detect.py 原稿路径 --json --out 报告.json
-
-然后告诉我：
-- 全文 AI 率（ratio_confidence）和档位：
-  ≥0.6 高度疑似AI ｜ 0.3–0.6 AI味明显 ｜ 0.1–0.3 轻度痕迹 ｜ 0.1 以下 基本人工
-- 人工 / AI / 疑似AI 三类占比
-- 逐段命中清单：段号、置信度、正文还是元数据、段落全文
-- 本次消耗多少 token
-
-命中段如果集中在少数段落，重点说明是哪些——AI 味往往不在全文平均分布上。
-```
-
-## 来源与版本
-
-- 《朱雀降 AI 味提示词（免费）》（抖音，归档所记发布日期 2026-11-01，归档编号 031，块二 · 单次检测提示词（只看报告，不改））。

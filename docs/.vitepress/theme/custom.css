@@ -217,3 +217,7 @@
 .VPDoc .main > .content .vp-doc > h1:first-child { margin-top: 0; }
 
 /* 响应式规则已迁移到 BlogHome.vue scoped 样式中。 */
+
+.ai-prompt-topic .vp-doc div[class*='language-'] pre {
+  max-height: min(36rem, 62vh);
+}

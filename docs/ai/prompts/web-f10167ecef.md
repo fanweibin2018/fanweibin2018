@@ -4,32 +4,15 @@ description: "修复现有网站手机端的布局、触控和加载问题"
 sidebar: false
 aside: false
 comments: false
-group: "web"
-order: 39
-aliases: ["Claude 建站 - 优化移动端体验"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/website-structure-and-layout#web-f10167ecef"
 ---
 
 # 优化网站手机端布局、按钮和加载
 
+这条提示词已归入「网站结构与页面布局」。
+
+[打开完整提示词](/ai/prompts/website-structure-and-layout#web-f10167ecef)
+
 [返回 AI 资源库](/ai/)
-
-修复现有网站手机端的布局、触控和加载问题。
-
-## 使用前
-
-- **准备材料**　现有网站及移动端问题；正文没有硬编码框架。
-- **预期交付**　调整布局、按钮目标和加载表现的改进。
-
-## 完整提示词
-
-```text:no-line-numbers
-请担任网站移动端优化专家。我的网站在手机上的体验很差，正在因此流失客户。
-
-请全面修复这些问题。重新调整页面布局，让手机端也有高质量的浏览体验；调整按钮尺寸，让访客用手指就能轻松点击；优化加载速度，避免访客因为等待而离开网站。
-```
-
-## 来源与版本
-
-- [Claude 建站提示词 8 条](https://x.com/PaulYoungX/status/2073285683607974333)（X，作者 Paul Young，归档所记发布日期 2026-07-04，第 7 条「优化移动端体验」）。
-
-正文采用归档中的完整中文译文。

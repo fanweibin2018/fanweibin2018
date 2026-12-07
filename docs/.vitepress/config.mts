@@ -232,13 +232,21 @@ export default defineConfig({
     const relPath = pageData.relativePath || ''
     const isPost = relPath.startsWith('posts/') && relPath !== 'posts/index.md'
     const isPage = relPath.startsWith('pages/')
-    const url = SITE_URL + '/' + relPath.replace(/\.md$/, '').replace(/\/index$/, '/')
+    const redirect = relPath.startsWith('ai/prompts/') && typeof fm.redirectTo === 'string' &&
+      /^\/ai\/prompts\/[a-z0-9-]+#[a-z0-9-]+$/.test(fm.redirectTo) ? fm.redirectTo : ''
+    const route = redirect ? redirect.split('#')[0] : '/' + relPath.replace(/\.md$/, '').replace(/\/index$/, '/')
+    const url = SITE_URL + route
 
     const title = fm.title || SITE_TITLE
     const desc = (fm.description || SITE_DESC).toString().slice(0, 300)
     const image = SITE_URL + (fm.image || OG_IMAGE)
 
     const head = pageData.frontmatter.head || []
+
+    if (redirect) {
+      head.push(['meta', { 'http-equiv': 'refresh', content: `0;url=${redirect}` }])
+      head.push(['meta', { name: 'robots', content: 'noindex' }])
+    }
 
     // 覆盖站点级的 og:title / og:description / og:url（后出现覆盖先出现）
     head.push(['meta', { property: 'og:title', content: title }])

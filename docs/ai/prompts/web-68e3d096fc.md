@@ -4,32 +4,15 @@ description: "为企业网站编写多个页面和板块的文案"
 sidebar: false
 aside: false
 comments: false
-group: "web"
-order: 45
-aliases: ["Claude 建站 - 撰写整站文案"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/business-website-copy#web-68e3d096fc"
 ---
 
 # 撰写首页、服务和常见问题等整站文案
 
+这条提示词已归入「企业网站文案」。
+
+[打开完整提示词](/ai/prompts/business-website-copy#web-68e3d096fc)
+
 [返回 AI 资源库](/ai/)
-
-为企业网站编写多个页面和板块的文案。
-
-## 使用前
-
-- **准备材料**　企业类型及业务信息。
-- **预期交付**　首页标题、企业介绍、服务、评价建议、FAQ 和页脚 CTA。
-
-## 完整提示词
-
-```text:no-line-numbers
-请担任网站文案专家，为我的[企业类型]网站撰写整站文案，包括首页标题、「关于我们」页面、服务板块、客户评价内容建议、常见问题（FAQ），以及页脚的行动号召（CTA）。
-
-请让每个词都真正发挥作用。
-```
-
-## 来源与版本
-
-- [Claude 建站提示词 8 条](https://x.com/PaulYoungX/status/2073285683607974333)（X，作者 Paul Young，归档所记发布日期 2026-07-04，第 8 条「撰写整站文案」）。
-
-正文采用归档中的完整中文译文。

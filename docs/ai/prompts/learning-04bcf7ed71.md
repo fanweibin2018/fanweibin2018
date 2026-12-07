@@ -4,30 +4,15 @@ description: "从材料中筛出启示、假设和可立即尝试的做法"
 sidebar: false
 aside: false
 comments: false
-group: "learning"
-order: 22
-aliases: ["ChatGPT - 知识提炼者"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/extract-and-structure-knowledge#learning-04bcf7ed71"
 ---
 
 # 从材料提炼启示、假设与应用
 
+这条提示词已归入「资料提炼与课程整理」。
+
+[打开完整提示词](/ai/prompts/extract-and-structure-knowledge#learning-04bcf7ed71)
+
 [返回 AI 资源库](/ai/)
-
-从材料中筛出启示、假设和可立即尝试的做法。
-
-## 使用前
-
-- **准备材料**　文章、书籍、转录稿或文档。
-- **预期交付**　概要、价值启示、隐含假设、应用场景、反直觉经验与即时点子。
-
-## 完整提示词
-
-```text:no-line-numbers
-我会给你一份[文章、书籍、转录稿或文档]。请在概括内容之外，提炼其中最有价值的启示、隐含的假设、实际应用场景、反直觉的经验，以及我可以马上用起来的想法。
-```
-
-## 来源与版本
-
-- [ChatGPT 通用提示词 10 条](https://x.com/PaulYoungX/status/2121474498364915967)（X，作者 Paul Young，归档所记发布日期 2026-11-14，第 9 条「知识提炼者」）。
-
-正文采用归档中的完整中文译文。

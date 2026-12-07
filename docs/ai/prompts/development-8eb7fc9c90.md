@@ -4,57 +4,15 @@ description: "将同一软件任务模拟为四角色协作"
 sidebar: false
 aside: false
 comments: false
-group: "development"
-order: 32
-aliases: ["Claude 编程 - 用 Claude 模拟多智能体协作"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/software-architecture-and-prototypes#development-8eb7fc9c90"
 ---
 
 # 模拟四个角色设计、开发和审阅软件
 
+这条提示词已归入「软件架构与原型设计」。
+
+[打开完整提示词](/ai/prompts/software-architecture-and-prototypes#development-8eb7fc9c90)
+
 [返回 AI 资源库](/ai/)
-
-将同一软件任务模拟为四角色协作。
-
-## 使用前
-
-- **准备材料**　要完成的软件任务及相应项目上下文。
-- **预期交付**　架构、实现、审阅和优化后版本。
-
-## 完整提示词
-
-下方为两个独立版本，选择需要的版本后点对应的复制按钮。
-
-### 2026-09-02 · 8 条版
-
-```text:no-line-numbers
-请模拟四个智能体协作完成任务，分别担任以下角色：
-
-- 架构师：设计系统。
-- 工程师：完成开发。
-- 审阅者：检查实现质量。
-- 优化者：改进性能。
-
-请交付系统架构、代码实现、审阅反馈，以及优化后的最终版本。
-```
-
-### 2026-04-25 · 10 条版
-
-```text:no-line-numbers
-请模拟四个智能体一起完成任务。
-
-- 架构师负责设计系统。
-- 开发工程师负责实现系统。
-- 审阅者负责检查实现质量。
-- 优化者负责改进性能。
-
-[描述要完成的任务]
-
-请提供系统架构、代码实现、审阅反馈和优化后的最终版本。
-```
-
-## 来源与版本
-
-- [Claude 编程提示词 8 条](https://x.com/PaulYoungX/status/2095063658565157079)（X，作者 Paul Young，归档所记发布日期 2026-09-02，第 7 条「用 Claude 模拟多智能体协作」）。
-- [Claude 编程提示词 10 条](https://x.com/PaulYoungX/status/2047909233421627475)（X，作者 Paul Young，归档所记发布日期 2026-04-25，第 8 条「Claude 多智能体协作流程」）。
-
-正文采用归档中的完整中文译文。

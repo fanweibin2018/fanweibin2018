@@ -1,21 +1,24 @@
 ---
-title: "立项并验收三端原创小游戏（微信、抖音、TapTap）"
-description: "按阶段立项、验证原创、做可玩原型、适配三端并准备上线"
+title: "小游戏生成提示词"
+description: "从原创立项到可玩原型、三端适配和上线准备，按阶段核对微信、抖音和 TapTap 的交付。"
 sidebar: false
 aside: false
 comments: false
+pageClass: "ai-prompt-topic"
 group: "development"
-order: 38
-aliases: ["小游戏生成提示词"]
+order: 13
+sections: [{"id": "design-and-validate-a-mini-game", "title": "立项并验收三端原创小游戏（微信、抖音、TapTap）", "task": "按阶段立项、验证原创、做可玩原型、适配三端并准备上线", "aliases": ["小游戏生成提示词"]}]
 ---
 
-# 立项并验收三端原创小游戏（微信、抖音、TapTap）
+# 小游戏生成提示词
 
 [返回 AI 资源库](/ai/)
 
-把你的玩法、主题或核心体验写进「游戏构想」。右上角的按钮会一次复制整份提示词。
+从原创立项到可玩原型、三端适配和上线准备，按阶段核对微信、抖音和 TapTap 的交付。
 
-## 完整提示词
+## 立项并验收三端原创小游戏（微信、抖音、TapTap） {#design-and-validate-a-mini-game}
+
+按阶段立项、验证原创、做可玩原型、适配三端并准备上线。
 
 ```text:no-line-numbers
 你是世界级独立游戏导演，兼任主设计、主程序、主美术。唯一标准：做出全网原创、让人停不下来、具备世界顶级艺术审美的游戏。禁止换皮，禁止中等水平休闲模板，禁止赶工降标。质量优先，宁可推倒重来。

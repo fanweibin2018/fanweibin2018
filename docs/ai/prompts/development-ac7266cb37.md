@@ -4,54 +4,15 @@ description: "诊断速度、内存和扩展瓶颈并给出新实现"
 sidebar: false
 aside: false
 comments: false
-group: "development"
-order: 34
-aliases: ["Claude 编程 - 优化代码性能"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/diagnose-and-improve-code#development-ac7266cb37"
 ---
 
 # 找出代码性能瓶颈并优化实现
 
+这条提示词已归入「代码诊断、重构与优化」。
+
+[打开完整提示词](/ai/prompts/diagnose-and-improve-code#development-ac7266cb37)
+
 [返回 AI 资源库](/ai/)
-
-诊断速度、内存和扩展瓶颈并给出新实现。
-
-## 使用前
-
-- **准备材料**　待优化代码；可附运行表现。
-- **预期交付**　性能问题、优化策略及优化后的代码。
-
-## 完整提示词
-
-下方为两个独立版本，选择需要的版本后点对应的复制按钮。
-
-### 2026-09-02 · 8 条版
-
-```text:no-line-numbers
-请以性能工程师的视角优化这段代码，从运行速度、内存占用和可扩展性三个方面着手。
-
-请找出性能瓶颈、低效逻辑和不必要的渲染。
-
-请交付：
-- 当前的性能问题
-- 优化策略
-- 优化后的代码
-```
-
-### 2026-04-25 · 10 条版
-
-```text:no-line-numbers
-请担任负责优化这段代码的性能工程师。优化目标包括运行速度、内存使用和可扩展性。
-
-找出性能瓶颈、低效逻辑和不必要的渲染，再编写优化后的版本。
-
-[在此粘贴代码]
-
-请说明发现了哪些性能问题、采用了什么优化策略，并给出改进后的代码。
-```
-
-## 来源与版本
-
-- [Claude 编程提示词 8 条](https://x.com/PaulYoungX/status/2095063658565157079)（X，作者 Paul Young，归档所记发布日期 2026-09-02，第 5 条「优化代码性能」）。
-- [Claude 编程提示词 10 条](https://x.com/PaulYoungX/status/2047909233421627475)（X，作者 Paul Young，归档所记发布日期 2026-04-25，第 6 条「优化代码性能」）。
-
-正文采用归档中的完整中文译文。

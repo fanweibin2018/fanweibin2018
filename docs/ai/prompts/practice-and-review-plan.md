@@ -4,30 +4,15 @@ description: "用练习、回忆、复习、项目设计技能学习体系"
 sidebar: false
 aside: false
 comments: false
-group: "learning"
-order: 16
-aliases: ["ChatGPT - 学习加速器", "学习计划", "刻意练习", "间隔复习", "实战项目"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/plan-and-review-learning#practice-and-review-plan"
 ---
 
 # 设计技能练习、复习与实战计划
 
+这条提示词已归入「学习路线与复习计划」。
+
+[打开完整提示词](/ai/prompts/plan-and-review-learning#practice-and-review-plan)
+
 [返回 AI 资源库](/ai/)
-
-用练习、回忆、复习、项目设计技能学习体系。
-
-## 使用前
-
-- **准备材料**　希望掌握的技能。
-- **预期交付**　技能学习体系，包括刻意练习、主动回忆、间隔复习和实战项目。
-
-## 完整提示词
-
-```text:no-line-numbers
-我想尽可能高效地掌握[技能]。请用刻意练习、主动回忆、间隔复习和实战项目，为我设计一套学习体系。把重点放在最能带来实际优势的知识上。
-```
-
-## 来源与版本
-
-- [ChatGPT 通用提示词 10 条](https://x.com/PaulYoungX/status/2121474498364915967)（X，作者 Paul Young，归档所记发布日期 2026-11-14，第 7 条「学习加速器」）。
-
-正文采用归档中的完整中文译文。

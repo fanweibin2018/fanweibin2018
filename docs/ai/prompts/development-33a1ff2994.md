@@ -4,49 +4,15 @@ description: "完成现有产品中一项可扩展功能的设计与实现"
 sidebar: false
 aside: false
 comments: false
-group: "development"
-order: 33
-aliases: ["Claude 编程 - 开发生产级功能"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/implement-software-features#development-33a1ff2994"
 ---
 
 # 设计并实现一项可扩展的软件功能
 
+这条提示词已归入「软件功能、API 与组件实现」。
+
+[打开完整提示词](/ai/prompts/implement-software-features#development-33a1ff2994)
+
 [返回 AI 资源库](/ai/)
-
-完成现有产品中一项可扩展功能的设计与实现。
-
-## 使用前
-
-- **准备材料**　功能、用户、技术栈及性能、依赖等约束。
-- **预期交付**　架构、目录、数据流、完整实现、边界/异常/性能处理。
-
-## 完整提示词
-
-```text:no-line-numbers
-请担任负责开发生产级功能的资深软件工程师。你的目标是采用清晰的架构，设计并开发一个可扩展、能够长期演进的功能。
-
-动手写代码前，先分析需求、识别边界情况、确定架构并制定实现计划，然后按步骤开发。
-
-- 功能需求 [描述功能]
-- 目标用户 [填写目标用户]
-- 技术栈 [填写技术栈]
-- 约束 [性能、服务端渲染（SSR）、尽量少用依赖等]
-
-请提供以下内容。
-
-- 架构概览
-- 目录结构
-- 数据流
-- 完整实现
-- 边界情况处理
-- 错误处理
-- 性能方面的考虑
-
-请编写清晰、可扩展、易维护且达到生产环境质量要求的代码。
-```
-
-## 来源与版本
-
-- [Claude 编程提示词 10 条](https://x.com/PaulYoungX/status/2047909233421627475)（X，作者 Paul Young，归档所记发布日期 2026-04-25，第 1 条「开发生产级功能」）。
-
-正文采用归档中的完整中文译文。

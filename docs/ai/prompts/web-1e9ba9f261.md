@@ -4,32 +4,15 @@ description: "给指定企业类型规划网站结构和视觉表达"
 sidebar: false
 aside: false
 comments: false
-group: "web"
-order: 40
-aliases: ["Claude 建站 - 高端网站设计师"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/website-structure-and-layout#web-1e9ba9f261"
 ---
 
 # 规划企业网站的板块、视觉和行动入口
 
+这条提示词已归入「网站结构与页面布局」。
+
+[打开完整提示词](/ai/prompts/website-structure-and-layout#web-1e9ba9f261)
+
 [返回 AI 资源库](/ai/)
-
-给指定企业类型规划网站结构和视觉表达。
-
-## 使用前
-
-- **准备材料**　企业类型及网站目标。
-- **预期交付**　网站板块、设计元素与行动文案建议。
-
-## 完整提示词
-
-```text:no-line-numbers
-请担任擅长打造高端网站的专家。我想在 30 分钟内为[企业类型]做出一个令人印象深刻的交互式网站。
-
-请明确列出网站需要哪些板块、哪些设计元素能让访客觉得这个网站花了 10,000 美元打造，以及什么样的文案能促使他们立即采取行动。
-```
-
-## 来源与版本
-
-- [Claude 建站提示词 8 条](https://x.com/PaulYoungX/status/2073285683607974333)（X，作者 Paul Young，归档所记发布日期 2026-07-04，第 1 条「高端网站设计师」）。
-
-正文采用归档中的完整中文译文。

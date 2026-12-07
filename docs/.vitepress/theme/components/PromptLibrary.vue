@@ -11,28 +11,37 @@ const query = ref('')
 const selectedGroup = ref('')
 const searchInput = ref<HTMLInputElement | null>(null)
 const terms = computed(() => normalize(query.value).trim().split(/\s+/).filter(Boolean))
-const groupTitles = new Map(catalog.groups.map(group => [group.id, group.title]))
-const entryById = new Map(catalog.entries.map(entry => [entry.id, entry]))
-const searchText = new Map(catalog.entries.map(entry => [entry.id, normalize([
-  entry.title, entry.task, groupTitles.get(entry.group) ?? '', ...entry.aliases
-].join(' '))]))
-
-const favorites = catalog.favorites.flatMap(({ id, label }) => {
-  const entry = entryById.get(id)
-  return entry ? [{ id, label, title: entry.title, href: entry.href }] : []
+const indexedEntries = catalog.entries.map(entry => {
+  const topic = normalize([entry.title, entry.task].join(' '))
+  const aliases = normalize(entry.aliases.join(' '))
+  const sections = entry.sections.map(section => ({
+    section,
+    text: normalize([section.title, section.task, ...section.aliases].join(' '))
+  }))
+  return { entry, topic, aliases, sections }
 })
 
-const matches = computed(() => catalog.entries.filter(entry =>
-  (!selectedGroup.value || entry.group === selectedGroup.value)
-  && terms.value.every(term => searchText.get(entry.id)?.includes(term))
-))
+const matches = computed(() => {
+  const keywords = terms.value
+  return indexedEntries.flatMap(({ entry, topic, aliases, sections }) => {
+    if (selectedGroup.value && entry.group !== selectedGroup.value) return []
+
+    const matchingSections = keywords.length ? sections.filter(({ text }) =>
+      keywords.every(term => text.includes(term) || topic.includes(term))
+      && keywords.some(term => text.includes(term))
+    ).map(({ section }) => section) : []
+    const topicMatches = keywords.every(term => topic.includes(term) || aliases.includes(term))
+
+    return topicMatches || matchingSections.length ? [{ ...entry, matchingSections }] : []
+  })
+})
 
 const visibleGroups = computed(() => catalog.groups
   .map(group => ({ ...group, entries: matches.value.filter(entry => entry.group === group.id) }))
   .filter(group => group.entries.length)
 )
 
-const showFavorites = computed(() => !terms.value.length && !selectedGroup.value && favorites.length > 0)
+const showFavorites = computed(() => !terms.value.length && !selectedGroup.value && catalog.favorites.length > 0)
 
 function clearSearch() {
   query.value = ''
@@ -49,7 +58,7 @@ function resetFilters() {
   <div class="prompt-library">
     <header class="library-header">
       <h1>AI 资源库</h1>
-      <p>按任务找到合适的提示词，打开就能复制。</p>
+      <p>按专题浏览，打开后选择要复制的提示词。</p>
     </header>
 
     <div class="search-row" role="search" aria-label="提示词搜索">
@@ -85,7 +94,7 @@ function resetFilters() {
         <nav v-if="showFavorites" class="favorites" aria-labelledby="prompt-library-favorites">
           <h2 id="prompt-library-favorites">常用提示词</h2>
           <ul>
-            <li v-for="entry in favorites" :key="entry.id">
+            <li v-for="entry in catalog.favorites" :key="entry.id">
               <a :href="withBase(entry.href)" :title="entry.title">
                 {{ entry.label }}<span aria-hidden="true">→</span>
               </a>
@@ -93,10 +102,10 @@ function resetFilters() {
           </ul>
         </nav>
 
-        <p class="result-count" role="status">找到 {{ matches.length }} 条提示词</p>
+        <p class="result-count" role="status">找到 {{ matches.length }} 个提示词专题</p>
 
         <div v-if="!matches.length" class="empty-results">
-          <p>没有符合条件的提示词。</p>
+          <p>没有符合条件的专题。</p>
           <button type="button" @click="resetFilters">重置筛选</button>
         </div>
 
@@ -104,8 +113,16 @@ function resetFilters() {
           <h2 :id="`prompt-group-${group.id}`">{{ group.title }}</h2>
           <ul class="prompt-list">
             <li v-for="entry in group.entries" :key="entry.id">
-              <a :href="withBase(entry.href)">{{ entry.title }}</a>
+              <div class="topic-entry-heading">
+                <a :href="withBase(entry.href)">{{ entry.title }}</a>
+                <small v-if="entry.sections.length > 1" class="topic-entry-count">{{ entry.sections.length }} 条</small>
+              </div>
               <p v-if="entry.task">{{ entry.task }}</p>
+              <ul v-if="entry.matchingSections.length" class="matching-prompts" aria-label="匹配的提示词">
+                <li v-for="section in entry.matchingSections" :key="section.id">
+                  <a :href="withBase(section.href)">{{ section.title }}</a>
+                </li>
+              </ul>
             </li>
           </ul>
         </section>
@@ -260,9 +277,21 @@ function resetFilters() {
   line-height: 1.5;
 }
 
-.prompt-list li {
+.prompt-list > li {
   padding: 8px 0 12px;
   border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.topic-entry-heading {
+  display: flex;
+  align-items: baseline;
+  column-gap: 8px;
+  flex-wrap: wrap;
+}
+
+.topic-entry-count {
+  color: var(--vp-c-text-2);
+  white-space: nowrap;
 }
 
 .prompt-list a {
@@ -275,11 +304,24 @@ function resetFilters() {
   overflow-wrap: anywhere;
 }
 
-.prompt-list li p {
+.prompt-list > li p {
   color: var(--vp-c-text-2);
   font-size: 14px;
   line-height: 1.6;
   overflow-wrap: anywhere;
+}
+
+.matching-prompts {
+  display: grid;
+  margin-top: 6px;
+  padding-inline-start: 12px;
+  border-inline-start: 2px solid var(--vp-c-divider);
+}
+
+.matching-prompts a {
+  min-height: 32px;
+  font-size: 14px;
+  font-weight: 550;
 }
 
 .prompt-library a:hover,

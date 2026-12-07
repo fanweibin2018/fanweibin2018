@@ -4,56 +4,15 @@ description: "设计和实现可复用、可访问的界面组件"
 sidebar: false
 aside: false
 comments: false
-group: "development"
-order: 31
-aliases: ["Claude 编程 - 构建生产级 UI 组件"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/implement-software-features#development-9fce7fe106"
 ---
 
 # 构建可访问的可复用 UI 组件
 
+这条提示词已归入「软件功能、API 与组件实现」。
+
+[打开完整提示词](/ai/prompts/implement-software-features#development-9fce7fe106)
+
 [返回 AI 资源库](/ai/)
-
-设计和实现可复用、可访问的界面组件。
-
-## 使用前
-
-- **准备材料**　组件需求及框架。
-- **预期交付**　组件架构、属性、实现代码与用例。
-
-## 完整提示词
-
-下方为两个独立版本，选择需要的版本后点对应的复制按钮。
-
-### 2026-09-02 · 8 条版
-
-```text:no-line-numbers
-请以资深前端工程师的视角，构建可复用、具备无障碍支持、可用于生产环境的 UI 组件。
-
-请考虑加载状态、边界情况、响应式设计和无障碍需求。
-
-请交付：
-- 组件架构
-- 组件属性（props）设计
-- 实现代码
-- 使用示例
-```
-
-### 2026-04-25 · 10 条版
-
-```text:no-line-numbers
-请担任资深前端工程师，构建可复用、具备无障碍支持、能够用于生产环境的 UI 组件。
-
-请考虑加载状态、边界情况、响应式布局和无障碍要求。
-
-- 组件 [描述组件]
-- 框架 [React、Vue 等]
-
-请提供组件架构、组件属性（props）设计、实现代码和使用示例。
-```
-
-## 来源与版本
-
-- [Claude 编程提示词 8 条](https://x.com/PaulYoungX/status/2095063658565157079)（X，作者 Paul Young，归档所记发布日期 2026-09-02，第 8 条「构建生产级 UI 组件」）。
-- [Claude 编程提示词 10 条](https://x.com/PaulYoungX/status/2047909233421627475)（X，作者 Paul Young，归档所记发布日期 2026-04-25，第 9 条「构建生产级 UI 组件」）。
-
-正文采用归档中的完整中文译文。

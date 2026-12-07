@@ -4,30 +4,15 @@ description: "为掌握一项技能分解学习步骤、里程碑和检查点"
 sidebar: false
 aside: false
 comments: false
-group: "learning"
-order: 14
-aliases: ["Gemini - 加速学习路线图", "学习计划", "学习路线", "进度检查"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/plan-and-review-learning#learning-roadmap"
 ---
 
 # 制定带里程碑的技能学习路线图
 
+这条提示词已归入「学习路线与复习计划」。
+
+[打开完整提示词](/ai/prompts/plan-and-review-learning#learning-roadmap)
+
 [返回 AI 资源库](/ai/)
-
-为掌握一项技能分解学习步骤、里程碑和检查点。
-
-## 使用前
-
-- **准备材料**　目标技能。
-- **预期交付**　带步骤、里程碑和检查点的路线图。
-
-## 完整提示词
-
-```text:no-line-numbers
-请为我制定一份掌握[技能]的学习路线图，包含具体步骤、里程碑和检查点。让我始终知道下一步该学什么，避免浪费时间。
-```
-
-## 来源与版本
-
-- [Gemini 学习提示词 7 条](https://x.com/PaulYoungX/status/2054449073332408589)（X，作者 Paul Young，归档所记发布日期 2026-05-13，第 6 条「加速学习路线图」）。
-
-正文采用归档中的完整中文译文。

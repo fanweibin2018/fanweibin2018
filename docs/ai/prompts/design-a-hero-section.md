@@ -4,32 +4,15 @@ description: "设计首屏视觉区的三项信息"
 sidebar: false
 aside: false
 comments: false
-group: "web"
-order: 42
-aliases: ["Claude 建站 - 设计网站的第一印象", "首屏", "Hero", "CTA"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/website-hero-and-homepage-copy#design-a-hero-section"
 ---
 
 # 设计网站首屏的标题、副标题和按钮
 
+这条提示词已归入「网站首屏与首页文案」。
+
+[打开完整提示词](/ai/prompts/website-hero-and-homepage-copy#design-a-hero-section)
+
 [返回 AI 资源库](/ai/)
-
-设计首屏视觉区的三项信息。
-
-## 使用前
-
-- **准备材料**　现有网站或品牌/目标访客背景。
-- **预期交付**　首屏主标题、副标题、行动按钮。
-
-## 完整提示词
-
-```text:no-line-numbers
-请担任擅长塑造网站第一印象的专家。我的网站必须在不到 3 秒内吸引访客。
-
-请设计我的首屏主视觉区（Hero），包括一个能立刻抓住注意力的主标题、一个让访客想继续向下滚动的副标题，以及一个让人一眼看懂该点哪里、也很想点的行动按钮（CTA）。
-```
-
-## 来源与版本
-
-- [Claude 建站提示词 8 条](https://x.com/PaulYoungX/status/2073285683607974333)（X，作者 Paul Young，归档所记发布日期 2026-07-04，第 2 条「设计网站的第一印象」）。
-
-正文采用归档中的完整中文译文。

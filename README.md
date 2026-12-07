@@ -33,4 +33,4 @@ pnpm docs:build
 
 ### AI 资源库
 
-`/ai/` 按任务分类展示可复制的提示词。每条提示词保存在 `docs/ai/prompts/` 的独立 Markdown 页面中，使用 `title`、`group`、`description`、`aliases` 描述用途和检索词，目录在构建时生成。新增条目可沿用现有页面的格式，选用 `docs/ai/prompts.data.ts` 已定义的分类。
+`/ai/` 按任务展示提示词专题。每个专题在 `docs/ai/prompts/` 有一份 Markdown。新增提示词时，在相近专题下添加带固定锚点的段落，并在 `sections` 中登记标题、用途和检索词。每个完整版本使用自己的代码块。新专题可使用 `docs/ai/prompts.data.ts` 中已有的分类。旧的单条地址通过 `redirectTo` 跳到对应段落。

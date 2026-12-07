@@ -4,30 +4,15 @@ description: "从指定行业、技能或业务中发现十个被忽略的机会
 sidebar: false
 aside: false
 comments: false
-group: "decisions"
-order: 8
-aliases: ["ChatGPT - 机会猎手"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/compare-options-and-find-opportunities#decisions-f95be1557c"
 ---
 
 # 找出十个机会及潜在付费方
 
+这条提示词已归入「比较方案与寻找机会」。
+
+[打开完整提示词](/ai/prompts/compare-options-and-find-opportunities#decisions-f95be1557c)
+
 [返回 AI 资源库](/ai/)
-
-从指定行业、技能或业务中发现十个被忽略的机会。
-
-## 使用前
-
-- **准备材料**　行业、技能或业务。
-- **预期交付**　十个机会、成因、潜在付费方和切入建议。
-
-## 完整提示词
-
-```text:no-line-numbers
-请分析[行业、技能或业务]，找出十个大多数人都没有留意到的机会。对每个机会，说明它为什么存在、谁愿意为它付费，以及我具体可以怎样抓住它。
-```
-
-## 来源与版本
-
-- [ChatGPT 通用提示词 10 条](https://x.com/PaulYoungX/status/2121474498364915967)（X，作者 Paul Young，归档所记发布日期 2026-11-14，第 6 条「机会猎手」）。
-
-正文采用归档中的完整中文译文。

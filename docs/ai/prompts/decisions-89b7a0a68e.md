@@ -4,30 +4,15 @@ description: "模拟专家视角评价当前做法并示范分析"
 sidebar: false
 aside: false
 comments: false
-group: "decisions"
-order: 6
-aliases: ["ChatGPT - 模拟顶尖专家"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/check-reasoning-and-evidence#decisions-89b7a0a68e"
 ---
 
 # 用专家视角评估现有做法
 
+这条提示词已归入「判断前提与核查证据」。
+
+[打开完整提示词](/ai/prompts/check-reasoning-and-evidence#decisions-89b7a0a68e)
+
 [返回 AI 资源库](/ai/)
-
-模拟专家视角评价当前做法并示范分析。
-
-## 使用前
-
-- **准备材料**　领域、已有做法与待分析问题。
-- **预期交付**　常见误解、熟手与新手的做法差异、分析示范。
-
-## 完整提示词
-
-```text:no-line-numbers
-请以[领域]前 1% 的专家视角，评估我目前的做法。指出初学者通常会误解什么，解释经验丰富的专业人士在做法上有何不同，并示范他们会怎样分析这个问题。
-```
-
-## 来源与版本
-
-- [ChatGPT 通用提示词 10 条](https://x.com/PaulYoungX/status/2121474498364915967)（X，作者 Paul Young，归档所记发布日期 2026-11-14，第 4 条「模拟顶尖专家」）。
-
-正文采用归档中的完整中文译文。

@@ -4,30 +4,15 @@ description: "为目标建立可反复运行的日常执行机制"
 sidebar: false
 aside: false
 comments: false
-group: "decisions"
-order: 10
-aliases: ["ChatGPT - 系统搭建者"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/turn-goals-into-action#decisions-22cd2dbf90"
 ---
 
 # 把目标变成可重复执行的日常流程
 
+这条提示词已归入「目标拆解与行动计划」。
+
+[打开完整提示词](/ai/prompts/turn-goals-into-action#decisions-22cd2dbf90)
+
 [返回 AI 资源库](/ai/)
-
-为目标建立可反复运行的日常执行机制。
-
-## 使用前
-
-- **准备材料**　需持续实现的目标。
-- **预期交付**　每日动作、触发条件、检查点、反馈和进度指标。
-
-## 完整提示词
-
-```text:no-line-numbers
-请帮我持续实现[目标]。跳过打气的话和零散的建议，为我设计一套可以反复执行的系统，包含每天要做的事、触发条件、检查点、反馈机制，以及衡量进展的方法。
-```
-
-## 来源与版本
-
-- [ChatGPT 通用提示词 10 条](https://x.com/PaulYoungX/status/2121474498364915967)（X，作者 Paul Young，归档所记发布日期 2026-11-14，第 8 条「系统搭建者」）。
-
-正文采用归档中的完整中文译文。

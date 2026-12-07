@@ -4,36 +4,15 @@ description: "检查需求前提、证据和遗漏，反馈可能的替代解释
 sidebar: false
 aside: false
 comments: false
-group: "decisions"
-order: 4
-aliases: ["独立审查需求与前提", "担心自己想错了", "怕它只会附和"]
-favorite: "担心 AI 只会附和"
-favoriteOrder: 2
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/check-reasoning-and-evidence#challenge-assumptions"
 ---
 
 # 审查需求前提并核实关键证据
 
+这条提示词已归入「判断前提与核查证据」。
+
+[打开完整提示词](/ai/prompts/check-reasoning-and-evidence#challenge-assumptions)
+
 [返回 AI 资源库](/ai/)
-
-检查需求前提、证据和遗漏，反馈可能的替代解释。
-
-## 使用前
-
-- **准备材料**　待审查的需求、推论及关键数字、人物或结论。
-- **预期交付**　区分事实、推测、观点，给证据核实结论、风险、其他解释及遗漏项。
-
-## 可复制提示词
-
-**博主提供版**
-
-```text:no-line-numbers
-请先检查我的需求有没有错误前提、逻辑跳跃或信息缺失。
-不要一味迎合我，请独立判断，区分事实、推测和主观观点。
-关键数字、人物和结论尽量核实来源；无法核实就明确说明。
-如果不同意，请直接指出，说明依据、风险和其他解释。
-同时提醒我可能忽略的变量、成本和偏差。
-```
-
-## 版本说明
-
-博主提供的在用版本。

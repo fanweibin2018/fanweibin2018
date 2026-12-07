@@ -4,32 +4,15 @@ description: "设计能展示项目并促进联系的职业作品集"
 sidebar: false
 aside: false
 comments: false
-group: "web"
-order: 41
-aliases: ["Claude 建站 - 打造作品集网站"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/website-structure-and-layout#web-bee5dc059f"
 ---
 
 # 设计作品集网站的案例展示与联系入口
 
+这条提示词已归入「网站结构与页面布局」。
+
+[打开完整提示词](/ai/prompts/website-structure-and-layout#web-bee5dc059f)
+
 [返回 AI 资源库](/ai/)
-
-设计能展示项目并促进联系的职业作品集。
-
-## 使用前
-
-- **准备材料**　职业、案例和个人定位。
-- **预期交付**　作品展示、个人介绍、联系入口。
-
-## 完整提示词
-
-```text:no-line-numbers
-请担任作品集网站设计专家。我想为[职业]打造一个作品集，让客户看完就想联系我。
-
-请设计项目展示，体现我的工作所代表的高端服务水平。再设计一个能迅速建立信任的个人介绍区，以及一个联系按钮（CTA），让客户觉得聘请我既简单又自然。
-```
-
-## 来源与版本
-
-- [Claude 建站提示词 8 条](https://x.com/PaulYoungX/status/2073285683607974333)（X，作者 Paul Young，归档所记发布日期 2026-07-04，第 4 条「打造作品集网站」）。
-
-正文采用归档中的完整中文译文。

@@ -4,32 +4,15 @@ description: "为特定产品和人群写完整首页文案"
 sidebar: false
 aside: false
 comments: false
-group: "web"
-order: 43
-aliases: ["Claude 建站 - 撰写促进转化的首页"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/website-hero-and-homepage-copy#web-1d7e3e6a51"
 ---
 
 # 写带卖点、证据和行动号召的首页文案
 
+这条提示词已归入「网站首屏与首页文案」。
+
+[打开完整提示词](/ai/prompts/website-hero-and-homepage-copy#web-1d7e3e6a51)
+
 [返回 AI 资源库](/ai/)
-
-为特定产品和人群写完整首页文案。
-
-## 使用前
-
-- **准备材料**　产品或服务、目标受众；证据有助支撑。
-- **预期交付**　开场、痛点、解决方案、证据及行动号召。
-
-## 完整提示词
-
-```text:no-line-numbers
-请担任转化率优化专家。为面向[目标受众]的[产品或服务]撰写完整的首页文案。
-
-请写出吸引人的开场、点明问题的板块、揭示解决方案的板块、能支撑说法的证据，以及一个行动号召（CTA），让访客觉得现在购买是他们今天能做的最明智的决定。
-```
-
-## 来源与版本
-
-- [Claude 建站提示词 8 条](https://x.com/PaulYoungX/status/2073285683607974333)（X，作者 Paul Young，归档所记发布日期 2026-07-04，第 3 条「撰写促进转化的首页」）。
-
-正文采用归档中的完整中文译文。

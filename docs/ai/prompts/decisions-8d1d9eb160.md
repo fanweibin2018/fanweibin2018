@@ -4,30 +4,15 @@ description: "结合背景和目标找影响最大的行动和停止项"
 sidebar: false
 aside: false
 comments: false
-group: "decisions"
-order: 11
-aliases: ["ChatGPT - 战略顾问"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/turn-goals-into-action#decisions-8d1d9eb160"
 ---
 
 # 确定最值得做的三项行动
 
+这条提示词已归入「目标拆解与行动计划」。
+
+[打开完整提示词](/ai/prompts/turn-goals-into-action#decisions-8d1d9eb160)
+
 [返回 AI 资源库](/ai/)
-
-结合背景和目标找影响最大的行动和停止项。
-
-## 使用前
-
-- **准备材料**　当前背景、目标。
-- **预期交付**　关键撬动因素、高影响动作、停止项和下一步三件事。
-
-## 完整提示词
-
-```text:no-line-numbers
-请担任我的战略顾问。我目前的情况是[背景]，我想实现的是[目标]。请找出最能撬动结果的因素、影响最大的行动、我应该停止做的事，以及接下来最能推动我前进的三个行动。
-```
-
-## 来源与版本
-
-- [ChatGPT 通用提示词 10 条](https://x.com/PaulYoungX/status/2121474498364915967)（X，作者 Paul Young，归档所记发布日期 2026-11-14，第 10 条「战略顾问」）。
-
-正文采用归档中的完整中文译文。

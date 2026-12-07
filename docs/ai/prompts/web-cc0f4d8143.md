@@ -4,32 +4,15 @@ description: "写围绕特定服务和价格的完整单页"
 sidebar: false
 aside: false
 comments: false
-group: "web"
-order: 44
-aliases: ["Claude 建站 - 撰写服务页面"]
+lastUpdated: false
+search: false
+redirectTo: "/ai/prompts/business-website-copy#web-cc0f4d8143"
 ---
 
 # 写服务价值与预约入口文案
 
+这条提示词已归入「企业网站文案」。
+
+[打开完整提示词](/ai/prompts/business-website-copy#web-cc0f4d8143)
+
 [返回 AI 资源库](/ai/)
-
-写围绕特定服务和价格的完整单页。
-
-## 使用前
-
-- **准备材料**　服务及价格。
-- **预期交付**　服务标题、价值描述、预约按钮。
-
-## 完整提示词
-
-```text:no-line-numbers
-请担任服务页面文案专家。为我定价为[X 美元]的[服务]撰写完整页面。
-
-请写一个让客户立刻觉得找到了理想解决方案的标题、一段清楚说明这项服务价值的描述，以及一个预约按钮（CTA），让客户觉得预约是自然而然的下一步。
-```
-
-## 来源与版本
-
-- [Claude 建站提示词 8 条](https://x.com/PaulYoungX/status/2073285683607974333)（X，作者 Paul Young，归档所记发布日期 2026-07-04，第 5 条「撰写服务页面」）。
-
-正文采用归档中的完整中文译文。
