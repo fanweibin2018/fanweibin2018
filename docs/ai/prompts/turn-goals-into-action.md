@@ -1,8 +1,6 @@
 ---
 title: "目标拆解与行动计划"
 description: "从目标倒推里程碑，排出最值得做的三件事，再把它们变成可重复执行的日常流程。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "decisions"
@@ -15,10 +13,6 @@ sections: [{"id": "decisions-5e532d4fff", "title": "从目标倒推步骤与里�
 [返回 AI 资源库](/ai/)
 
 从目标倒推里程碑，排出最值得做的三件事，再把它们变成可重复执行的日常流程。
-
-- [从目标倒推步骤与里程碑](#decisions-5e532d4fff)
-- [确定最值得做的三项行动](#decisions-8d1d9eb160)
-- [把目标变成可重复执行的日常流程](#decisions-22cd2dbf90)
 
 ## 从目标倒推步骤与里程碑 {#decisions-5e532d4fff}
 

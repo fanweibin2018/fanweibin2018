@@ -1,8 +1,6 @@
 ---
 title: "企业网站文案"
 description: "统一整站文案，再根据需要写细服务预约页和企业介绍页。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "web"
@@ -15,10 +13,6 @@ sections: [{"id": "web-68e3d096fc", "title": "撰写首页、服务和常见问�
 [返回 AI 资源库](/ai/)
 
 统一整站文案，再根据需要写细服务预约页和企业介绍页。
-
-- [撰写首页、服务和常见问题等整站文案](#web-68e3d096fc)
-- [写服务价值与预约入口文案](#web-cc0f4d8143)
-- [用真实经历写企业介绍页](#web-391972be00)
 
 ## 撰写首页、服务和常见问题等整站文案 {#web-68e3d096fc}
 

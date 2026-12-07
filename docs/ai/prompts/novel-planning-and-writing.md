@@ -1,8 +1,6 @@
 ---
 title: "小说创作提示词"
 description: "从一句梗概立项、逐章写作，也可按长篇需求管理分卷、人物和伏笔。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "writing"
@@ -15,9 +13,6 @@ sections: [{"id": "writing-561bb6e4df", "title": "从一句梗概规划小说并
 [返回 AI 资源库](/ai/)
 
 从一句梗概立项、逐章写作，也可按长篇需求管理分卷、人物和伏笔。
-
-- [从一句梗概规划小说并逐章写作](#writing-561bb6e4df)
-- [策划长篇小说并跟踪分卷与伏笔](#writing-2c8071184b)
 
 ## 从一句梗概规划小说并逐章写作 {#writing-561bb6e4df}
 

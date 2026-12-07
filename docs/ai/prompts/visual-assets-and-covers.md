@@ -1,8 +1,6 @@
 ---
 title: "人物、场景和封面设计提示词"
 description: "从剧情提取生图资产、保持多机位场景一致，或生成不同封面方案。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "media"
@@ -15,10 +13,6 @@ sections: [{"id": "media-b122bca1a1", "title": "从小说或剧本提取人物�
 [返回 AI 资源库](/ai/)
 
 从剧情提取生图资产、保持多机位场景一致，或生成不同封面方案。
-
-- [从小说或剧本提取人物、场景和道具生图资产](#media-b122bca1a1)
-- [固定同一场景的布局与多机位画面](#media-92ee0027f8)
-- [从剧情生成三套封面图提示词](#media-e10406c1d4)
 
 ## 从小说或剧本提取人物、场景和道具生图资产 {#media-b122bca1a1}
 

@@ -1,8 +1,6 @@
 ---
 title: "欧美短剧本土化提示词"
 description: "将国内短剧按集转为欧美设定和台词，另有扩展质检版。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "writing"
@@ -15,9 +13,6 @@ sections: [{"id": "writing-7459171070", "title": "把国内短剧按集改编成
 [返回 AI 资源库](/ai/)
 
 将国内短剧按集转为欧美设定和台词，另有扩展质检版。
-
-- [把国内短剧按集改编成欧美剧本](#writing-7459171070)
-- [把国内短剧改编成欧美剧本（扩展质检版）](#writing-7f7e5a22e3)
 
 ## 把国内短剧按集改编成欧美剧本 {#writing-7459171070}
 

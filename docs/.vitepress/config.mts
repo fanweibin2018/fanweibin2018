@@ -4,6 +4,7 @@ import { defineConfig, type HeadConfig } from 'vitepress'
 import fs from 'node:fs'
 import path from 'node:path'
 import { publishNews } from './news-publishing.mts'
+import { loadPromptSidebar } from './prompt-catalog.mts'
 
 const SITE_URL = 'https://fanweibin.cn'
 const SITE_TITLE = '学习资料'
@@ -123,6 +124,7 @@ ${items}
 }
 
 const posts = loadPosts()
+const promptSidebar = loadPromptSidebar(path.resolve(__dirname, '../ai/prompts'))
 const lifeGuide = JSON.parse(fs.readFileSync(path.resolve(__dirname, 'data/life-guide.json'), 'utf-8'))
 
 // --------------------------- news RSS (buildEnd) ---------------------------
@@ -336,6 +338,7 @@ export default defineConfig({
     ],
 
     sidebar: {
+      '/ai/prompts/': promptSidebar,
       '/life/': [
         { text: '高性价比人生', items: [
           { text: '指南目录', link: '/life/' },

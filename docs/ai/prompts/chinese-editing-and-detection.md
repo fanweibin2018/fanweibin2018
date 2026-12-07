@@ -1,8 +1,6 @@
 ---
 title: "中文文稿改写与检测提示词"
 description: "按保真规则修订指定段落，也可用本地指标或朱雀做检测和复检。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "writing"
@@ -15,11 +13,6 @@ sections: [{"id": "writing-5af436e4b6", "title": "按保真规则改写已标出
 [返回 AI 资源库](/ai/)
 
 按保真规则修订指定段落，也可用本地指标或朱雀做检测和复检。
-
-- [按保真规则改写已标出的中文段落](#writing-5af436e4b6)
-- [用本地指标定位并改写中文文稿](#writing-32358766e5)
-- [用朱雀生成一次文稿检测报告](#writing-129fe407be)
-- [用朱雀循环检测、改写并复检文稿](#writing-568806d79c)
 
 ## 按保真规则改写已标出的中文段落 {#writing-5af436e4b6}
 

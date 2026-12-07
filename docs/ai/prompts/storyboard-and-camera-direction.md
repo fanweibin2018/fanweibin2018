@@ -1,8 +1,6 @@
 ---
 title: "分镜与运镜提示词"
 description: "从故事设计逐镜漫剧，或针对运镜和虚构打斗场景规划镜头。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "media"
@@ -15,11 +13,6 @@ sections: [{"id": "media-d8d1e0f2fb", "title": "把剧本转成逐镜漫剧提�
 [返回 AI 资源库](/ai/)
 
 从故事设计逐镜漫剧，或针对运镜和虚构打斗场景规划镜头。
-
-- [把剧本转成逐镜漫剧提示词（完整工作流）](#media-d8d1e0f2fb)
-- [把剧本转成逐镜漫剧提示词（精简版）](#media-ce58ba45a3)
-- [设计短剧运镜并写生成提示词](#media-83c5c5f390)
-- [编排武打戏的连续动作分镜](#media-99a89b6c37)
 
 ## 把剧本转成逐镜漫剧提示词（完整工作流） {#media-d8d1e0f2fb}
 

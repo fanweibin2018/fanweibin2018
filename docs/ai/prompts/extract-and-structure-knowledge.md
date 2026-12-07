@@ -1,8 +1,6 @@
 ---
 title: "资料提炼与课程整理"
 description: "从资料中提炼概念、问题和可行动的启示，也可整理成框架或课程大纲。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "learning"
@@ -15,12 +13,6 @@ sections: [{"id": "learning-3b2ec997e4", "title": "从材料提炼概念、关�
 [返回 AI 资源库](/ai/)
 
 从资料中提炼概念、问题和可行动的启示，也可整理成框架或课程大纲。
-
-- [从材料提炼概念、关系与应用](#learning-3b2ec997e4)
-- [从材料提炼启示、假设与应用](#learning-04bcf7ed71)
-- [用五个问题覆盖整套资料的主旨](#learning-758875c74f)
-- [用框架和思维模型总结主题](#learning-7a1a5999ee)
-- [把章节整理成 30 分钟课程大纲](#learning-4cc2140d45)
 
 ## 从材料提炼概念、关系与应用 {#learning-3b2ec997e4}
 

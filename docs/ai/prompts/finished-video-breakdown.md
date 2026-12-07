@@ -1,8 +1,6 @@
 ---
 title: "成片拆解提示词"
 description: "从已完成的影片复原单集或多集剧本，也可生成带时间码的实拍分镜表。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "media"
@@ -15,10 +13,6 @@ sections: [{"id": "video-to-scene-script", "title": "把成片还原为连续场
 [返回 AI 资源库](/ai/)
 
 从已完成的影片复原单集或多集剧本，也可生成带时间码的实拍分镜表。
-
-- [把成片还原为连续场次剧本](#video-to-scene-script)
-- [把多集成片还原为带集号的剧本](#video-to-episode-script)
-- [把成片拆成带时间码的实拍分镜表](#media-1ad57c8e94)
 
 ## 把成片还原为连续场次剧本 {#video-to-scene-script}
 

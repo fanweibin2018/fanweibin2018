@@ -1,8 +1,6 @@
 ---
 title: "网站结构与页面布局"
 description: "规划企业网站或作品集的板块和入口，并优化手机端布局、点击与加载体验。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "web"
@@ -15,10 +13,6 @@ sections: [{"id": "web-1e9ba9f261", "title": "规划企业网站的板块、视�
 [返回 AI 资源库](/ai/)
 
 规划企业网站或作品集的板块和入口，并优化手机端布局、点击与加载体验。
-
-- [规划企业网站的板块、视觉和行动入口](#web-1e9ba9f261)
-- [设计作品集网站的案例展示与联系入口](#web-bee5dc059f)
-- [优化网站手机端布局、按钮和加载](#web-f10167ecef)
 
 ## 规划企业网站的板块、视觉和行动入口 {#web-1e9ba9f261}
 

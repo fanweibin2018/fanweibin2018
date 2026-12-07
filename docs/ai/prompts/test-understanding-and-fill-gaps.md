@@ -1,8 +1,6 @@
 ---
 title: "学习测验与查漏补缺"
 description: "用复述、闭卷回忆或按资料出题检查理解，再针对薄弱点补学。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "learning"
@@ -15,11 +13,6 @@ sections: [{"id": "learning-a2334644d4", "title": "用复述检验对主题的�
 [返回 AI 资源库](/ai/)
 
 用复述、闭卷回忆或按资料出题检查理解，再针对薄弱点补学。
-
-- [用复述检验对主题的理解](#learning-a2334644d4)
-- [学完后做无笔记回忆测验](#learning-07ca0b85ba)
-- [按文档出题并补知识缺口](#learning-560fb19aad)
-- [用诊断问题找出学习薄弱点](#learning-41223bfb0f)
 
 ## 用复述检验对主题的理解 {#learning-a2334644d4}
 

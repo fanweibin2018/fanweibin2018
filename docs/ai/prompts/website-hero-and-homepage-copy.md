@@ -1,8 +1,6 @@
 ---
 title: "网站首屏与首页文案"
 description: "从首屏标题、副标题和按钮，到完整首页的卖点、证据和行动号召。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "web"
@@ -15,9 +13,6 @@ sections: [{"id": "design-a-hero-section", "title": "设计网站首屏的标题
 [返回 AI 资源库](/ai/)
 
 从首屏标题、副标题和按钮，到完整首页的卖点、证据和行动号召。
-
-- [设计网站首屏的标题、副标题和按钮](#design-a-hero-section)
-- [写带卖点、证据和行动号召的首页文案](#web-1d7e3e6a51)
 
 ## 设计网站首屏的标题、副标题和按钮 {#design-a-hero-section}
 

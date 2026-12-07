@@ -1,8 +1,6 @@
 ---
 title: "人物对白演绎提示词"
 description: "根据人物设定及场景演绎自然对白与动作，约束人物知道什么、会怎么回应。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "writing"

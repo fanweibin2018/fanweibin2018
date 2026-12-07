@@ -1,8 +1,6 @@
 ---
 title: "软件功能、API 与组件实现"
 description: "在现有产品中实现具体功能，并分别处理后端校验、错误路径和前端组件的可访问性。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "development"
@@ -15,10 +13,6 @@ sections: [{"id": "development-33a1ff2994", "title": "设计并实现一项可�
 [返回 AI 资源库](/ai/)
 
 在现有产品中实现具体功能，并分别处理后端校验、错误路径和前端组件的可访问性。
-
-- [设计并实现一项可扩展的软件功能](#development-33a1ff2994)
-- [实现带校验和错误处理的 API](#implement-an-api)
-- [构建可访问的可复用 UI 组件](#development-9fce7fe106)
 
 ## 设计并实现一项可扩展的软件功能 {#development-33a1ff2994}
 

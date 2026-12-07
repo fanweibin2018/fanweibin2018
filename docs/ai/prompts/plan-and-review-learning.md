@@ -1,8 +1,6 @@
 ---
 title: "学习路线与复习计划"
 description: "安排技能学习的步骤和检查点，把练习、实战项目和间隔复习放进计划。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "learning"
@@ -15,10 +13,6 @@ sections: [{"id": "learning-roadmap", "title": "制定带里程碑的技能学�
 [返回 AI 资源库](/ai/)
 
 安排技能学习的步骤和检查点，把练习、实战项目和间隔复习放进计划。
-
-- [制定带里程碑的技能学习路线图](#learning-roadmap)
-- [设计技能练习、复习与实战计划](#practice-and-review-plan)
-- [制定日周月间隔复习计划](#learning-112ed9d7ee)
 
 ## 制定带里程碑的技能学习路线图 {#learning-roadmap}
 

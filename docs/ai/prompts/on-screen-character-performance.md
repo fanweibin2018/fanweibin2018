@@ -1,8 +1,6 @@
 ---
 title: "镜头人物表演提示词"
 description: "设计镜头中的人物动作和写实表演，按情绪与强度选用微表情描述。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "media"
@@ -15,9 +13,6 @@ sections: [{"id": "media-5be90cbbe3", "title": "让短剧视频人物自然表�
 [返回 AI 资源库](/ai/)
 
 设计镜头中的人物动作和写实表演，按情绪与强度选用微表情描述。
-
-- [让短剧视频人物自然表演并统一外观](#media-5be90cbbe3)
-- [按情绪和强度选人物微表情](#media-6114e59d76)
 
 ## 让短剧视频人物自然表演并统一外观 {#media-5be90cbbe3}
 

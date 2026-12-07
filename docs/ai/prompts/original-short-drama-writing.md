@@ -1,8 +1,6 @@
 ---
 title: "短剧剧本创作提示词"
 description: "从原创构想、故事梗概或既定大纲出发，生成可拍摄的实拍、AI 视频或漫剧剧本。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "writing"
@@ -15,12 +13,6 @@ sections: [{"id": "writing-f2e124c11a", "title": "借欧美叙事手法设计中
 [返回 AI 资源库](/ai/)
 
 从原创构想、故事梗概或既定大纲出发，生成可拍摄的实拍、AI 视频或漫剧剧本。
-
-- [借欧美叙事手法设计中文剧集](#writing-f2e124c11a)
-- [从原创短剧构想到分集大纲与逐集剧本](#writing-1f52b496d2)
-- [从梗概写可拍剧本（实拍或 AI 视频）](#writing-2952daf70e)
-- [按已定参数规划短剧与漫剧并逐集写稿](#writing-3aa542a201)
-- [按分集大纲生成 60 集短剧 Word 剧本](#write-a-short-drama-from-outlines)
 
 ## 借欧美叙事手法设计中文剧集 {#writing-f2e124c11a}
 

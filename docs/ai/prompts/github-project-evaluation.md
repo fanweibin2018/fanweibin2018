@@ -1,8 +1,6 @@
 ---
 title: "GitHub 项目查找与评估"
 description: "先查找已有项目，再决定直接使用、改造还是自建。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "development"

@@ -1,8 +1,6 @@
 ---
 title: "需求澄清与提示词改写"
 description: "先确定目标和约束，再用一手资料和验收证据完善执行要求。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "decisions"
@@ -15,10 +13,6 @@ sections: [{"id": "clarify-requirements", "title": "一次问一个关键问题�
 [返回 AI 资源库](/ai/)
 
 先确定目标和约束，再用一手资料和验收证据完善执行要求。
-
-- [一次问一个关键问题，确认需求后实施](#clarify-requirements)
-- [用三个关键问题厘清目标](#three-clarifying-questions)
-- [按一手材料和验收证据改写需求提示词](#deepen-scope)
 
 ## 一次问一个关键问题，确认需求后实施 {#clarify-requirements}
 

@@ -1,8 +1,6 @@
 ---
 title: "小说与短剧改编提示词"
 description: "从小说或已有剧集出发，改编为新短剧设定，或继续写成分集剧本。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "writing"
@@ -15,10 +13,6 @@ sections: [{"id": "writing-83a69bdad8", "title": "把小说原文改编成 AI �
 [返回 AI 资源库](/ai/)
 
 从小说或已有剧集出发，改编为新短剧设定，或继续写成分集剧本。
-
-- [把小说原文改编成 AI 短剧分集剧本](#writing-83a69bdad8)
-- [从原剧结构改编出新短剧设定](#writing-5e2a77afe9)
-- [从原剧改编短剧设定并写分集剧本（Word）](#writing-c039df387b)
 
 ## 把小说原文改编成 AI 短剧分集剧本 {#writing-83a69bdad8}
 

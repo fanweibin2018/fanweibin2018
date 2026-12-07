@@ -1,8 +1,6 @@
 ---
 title: "判断前提与核查证据"
 description: "核查需求所依赖的前提，找出想法的薄弱点，也可以用专家视角审视当前做法。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "decisions"
@@ -15,10 +13,6 @@ sections: [{"id": "challenge-assumptions", "title": "审查需求前提并核实
 [返回 AI 资源库](/ai/)
 
 核查需求所依赖的前提，找出想法的薄弱点，也可以用专家视角审视当前做法。
-
-- [审查需求前提并核实关键证据](#challenge-assumptions)
-- [找出想法的五个薄弱点](#decisions-ec064c16fc)
-- [用专家视角评估现有做法](#decisions-89b7a0a68e)
 
 ## 审查需求前提并核实关键证据 {#challenge-assumptions}
 

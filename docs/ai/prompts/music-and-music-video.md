@@ -1,8 +1,6 @@
 ---
 title: "配乐与 MV 制作提示词"
 description: "用 Suno 为剧情写配乐设定，或按已有歌曲时间轴制作 MV 分镜。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "media"
@@ -15,9 +13,6 @@ sections: [{"id": "suno-soundtrack-fields", "title": "为剧情编写 Suno 的�
 [返回 AI 资源库](/ai/)
 
 用 Suno 为剧情写配乐设定，或按已有歌曲时间轴制作 MV 分镜。
-
-- [为剧情编写 Suno 的三个配乐字段](#suno-soundtrack-fields)
-- [按歌曲时间轴编写 MV 分镜与生成提示词](#media-67ab460826)
 
 ## 为剧情编写 Suno 的三个配乐字段 {#suno-soundtrack-fields}
 

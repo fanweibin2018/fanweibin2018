@@ -1,8 +1,6 @@
 ---
 title: "软件架构与原型设计"
 description: "从产品构想设计可扩展架构和最小实现，或模拟不同角色完成设计、开发和审阅。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "development"
@@ -15,10 +13,6 @@ sections: [{"id": "development-1661055c28", "title": "按规模设计系统架�
 [返回 AI 资源库](/ai/)
 
 从产品构想设计可扩展架构和最小实现，或模拟不同角色完成设计、开发和审阅。
-
-- [按规模设计系统架构并写最小实现](#development-1661055c28)
-- [从构想开发可扩展的全栈应用原型](#build-an-app-prototype)
-- [模拟四个角色设计、开发和审阅软件](#development-8eb7fc9c90)
 
 ## 按规模设计系统架构并写最小实现 {#development-1661055c28}
 

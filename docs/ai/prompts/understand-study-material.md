@@ -1,8 +1,6 @@
 ---
 title: "概念讲解与互动辅导"
 description: "从原理或实例入门，按概念边讲边问，并根据回答换用更好懂的类比。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "learning"
@@ -15,10 +13,6 @@ sections: [{"id": "learning-055e603dde", "title": "从基本原理拆解一个�
 [返回 AI 资源库](/ai/)
 
 从原理或实例入门，按概念边讲边问，并根据回答换用更好懂的类比。
-
-- [从基本原理拆解一个主题](#learning-055e603dde)
-- [用实例从零讲解给定材料](#learning-c0a2187b9d)
-- [逐概念讲解、提问并用类比纠错](#learning-ff453e2a81)
 
 ## 从基本原理拆解一个主题 {#learning-055e603dde}
 

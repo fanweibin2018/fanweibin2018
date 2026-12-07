@@ -1,8 +1,6 @@
 ---
 title: "比较方案与寻找机会"
 description: "比较两个方案的成本和风险，或从现有行业和技能中发现有人愿意付费的机会。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "decisions"
@@ -15,9 +13,6 @@ sections: [{"id": "decisions-61a2a77c2d", "title": "对照两个选项的成本�
 [返回 AI 资源库](/ai/)
 
 比较两个方案的成本和风险，或从现有行业和技能中发现有人愿意付费的机会。
-
-- [对照两个选项的成本与风险](#decisions-61a2a77c2d)
-- [找出十个机会及潜在付费方](#decisions-f95be1557c)
 
 ## 对照两个选项的成本与风险 {#decisions-61a2a77c2d}
 

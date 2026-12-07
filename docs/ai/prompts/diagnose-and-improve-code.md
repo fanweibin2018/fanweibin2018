@@ -1,8 +1,6 @@
 ---
 title: "代码诊断、重构与优化"
 description: "梳理陌生代码库、定位生产故障，再按需要做架构重构或性能优化。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "development"
@@ -15,11 +13,6 @@ sections: [{"id": "development-eef16423a2", "title": "梳理陌生代码库并�
 [返回 AI 资源库](/ai/)
 
 梳理陌生代码库、定位生产故障，再按需要做架构重构或性能优化。
-
-- [梳理陌生代码库并重构问题区域](#development-eef16423a2)
-- [排查生产代码故障并给出修复](#development-f5441db108)
-- [按整洁架构重构代码并保留行为](#development-aefa84f003)
-- [找出代码性能瓶颈并优化实现](#development-ac7266cb37)
 
 ## 梳理陌生代码库并重构问题区域 {#development-eef16423a2}
 

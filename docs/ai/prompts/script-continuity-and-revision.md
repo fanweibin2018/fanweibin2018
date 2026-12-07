@@ -1,8 +1,6 @@
 ---
 title: "剧本审查与改写提示词"
 description: "按集场定位设定、格式和连续性问题，或诊断冲突并重写场景。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "writing"
@@ -15,9 +13,6 @@ sections: [{"id": "writing-d08738a68d", "title": "审查短剧连续性并定位
 [返回 AI 资源库](/ai/)
 
 按集场定位设定、格式和连续性问题，或诊断冲突并重写场景。
-
-- [审查短剧连续性并定位到集与场](#writing-d08738a68d)
-- [诊断戏剧冲突并重写场景（麦基法）](#writing-dd016504c6)
 
 ## 审查短剧连续性并定位到集与场 {#writing-d08738a68d}
 

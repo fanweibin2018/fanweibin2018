@@ -1,8 +1,6 @@
 ---
 title: "电商带货视频提示词"
 description: "为指定商品规划卖点、连续画面和逐镜 Seedance 生成提示词。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "media"

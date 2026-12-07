@@ -1,8 +1,6 @@
 ---
 title: "小游戏生成提示词"
 description: "从原创立项到可玩原型、三端适配和上线准备，按阶段核对微信、抖音和 TapTap 的交付。"
-sidebar: false
-aside: false
 comments: false
 pageClass: "ai-prompt-topic"
 group: "development"
