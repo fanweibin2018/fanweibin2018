@@ -3,8 +3,35 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-08T05:42:00+08:00",
+  "updatedAt": "2026-12-09T05:46:00+08:00",
   "items": [
+    {
+      "id": "policy-20261209-eu-product-liability-software-ai",
+      "title": "欧盟新版产品责任规则进入适用节点，软件与 AI 明确纳入“产品”",
+      "summary": "欧盟成员国应自 12 月 9 日起适用新版产品责任规则，范围覆盖软件、操作系统和人工智能系统；产品投放后缺少保持安全所需的更新或升级，也可纳入缺陷判断。规则适用于 12 月 8 日后投放市场或投入使用的产品，非商业活动中开发或提供的自由开源软件被排除在外。",
+      "publishedAt": "2026-12-09",
+      "source": "欧盟官方公报（EUR-Lex）",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024L2853-20241118",
+      "subCategory": "海外政策"
+    },
+    {
+      "id": "policy-20261208-eu-cloud-dma-gatekeepers",
+      "title": "欧盟首次将云服务纳入 DMA“守门人”，AWS 与 Azure 六个月内须合规",
+      "summary": "欧盟委员会首次依据《数字市场法》把云计算服务指定为核心平台服务“守门人”，对象为亚马逊 AWS 和微软 Azure。委员会称两项服务长期占据领先位置，专有技术特征带来较高转换成本；两家公司有六个月时间落实相关 DMA 义务，委员会另行开展的云市场规则适配调查仍在继续。",
+      "publishedAt": "2026-12-08",
+      "source": "欧盟委员会",
+      "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+      "subCategory": "数字监管"
+    },
+    {
+      "id": "policy-20261208-china-consumer-standards-upgrade-plan",
+      "title": "中国提出三年制修订 400 项以上重点消费品国家标准",
+      "summary": "国家标准委发布 2026—2028 年消费品国家标准升级方案，目标包括制修订重点消费品国家标准 400 项以上、新修订升级比例超过 30%，并让主要消费品标准与国际标准一致性程度保持在 95% 以上。任务覆盖智能家居、可穿戴设备、兴趣消费、产品碳足迹和强制性安全标准，相关企业可据任务清单跟踪产品要求变化。",
+      "publishedAt": "2026-12-08",
+      "source": "国家标准委",
+      "url": "https://www.samr.gov.cn/bzjss/tzgg/art/2026/art_54e0d07e573c4d078db97e4f5bc7e6ae.html",
+      "subCategory": "产业政策"
+    },
     {
       "id": "policy-20261207-miit-ai-industry-standards",
       "title": "工信部批准模型管理、大模型评估等行业标准，2027 年 4 月实施",

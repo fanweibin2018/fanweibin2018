@@ -3,8 +3,26 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-08T05:42:00+08:00",
+  "updatedAt": "2026-12-09T05:46:00+08:00",
   "items": [
+    {
+      "id": "industry-20261208-us-miso-data-center-grid-investment",
+      "title": "美国数据中心负荷向中西部迁移，MISO 2030 年峰值预测升至 20.5 吉瓦",
+      "summary": "据路透调查，MISO 区域数据中心峰值负荷预测将从 2026 年的 1.2 吉瓦增至 2030 年的 20.5 吉瓦；已获批输电项目可支持约 26 吉瓦新增负荷，高于 2025 年的 9.7 吉瓦。预测中的项目仍可能取消或延期，但土地、审批速度与电力接入正在把部分建设需求从传统枢纽引向美国中西部。",
+      "publishedAt": "2026-12-08",
+      "source": "路透社",
+      "url": "https://www.reuters.com/business/energy/us-data-center-builders-lured-by-midwest-land-speed-power--reeii-2026-12-08/",
+      "subCategory": "数据中心"
+    },
+    {
+      "id": "industry-20261207-eutelsat-oneweb-renewal-launch",
+      "title": "Eutelsat 发射首批 32 颗 OneWeb 更新卫星",
+      "summary": "Eutelsat 成功发射 32 颗 OneWeb 低轨卫星并确认全部取得信号，这是更新现有 669 颗卫星星座的首批任务。卫星由 Airbus 在图卢兹生产，更新计划关系到现有宽带网络的持续容量与寿命；本次信号确认说明卫星已进入早期在轨阶段，不等于全部完成入网测试。",
+      "publishedAt": "2026-12-07",
+      "source": "Eutelsat",
+      "url": "https://www.eutelsat.com/media-press/media-centre/news/eutelsat-successfully-launches-32-new-satellites-opening-a-new",
+      "subCategory": "卫星通信"
+    },
     {
       "id": "industry-20261207-us-manufacturing-q3-profits",
       "title": "美国制造企业三季度税后利润升至 4554 亿美元",

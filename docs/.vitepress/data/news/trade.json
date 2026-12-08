@@ -3,8 +3,44 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-08T05:42:00+08:00",
+  "updatedAt": "2026-12-09T05:46:00+08:00",
   "items": [
+    {
+      "id": "trade-20261208-china-goods-trade-first-11-months",
+      "title": "中国前 11 个月货物贸易进出口 49.8 万亿元，同比增长 20.8%",
+      "summary": "海关总署数据显示，2026 年前 11 个月中国货物贸易进出口总值为 49.8 万亿元，同比增长 20.8%；其中出口 28.87 万亿元、增长 18.1%，进口 20.93 万亿元、增长 24.6%。进口增速高于出口，相关企业可据此观察内需与供应链流量变化，但累计金额不直接代表企业订单或利润同步增长。",
+      "publishedAt": "2026-12-08",
+      "source": "海关总署 / 新华社",
+      "url": "https://www.xinhuanet.com/fortune/20261208/261367518e7048bd88002a4ef59ffcdb/c.html",
+      "subCategory": "贸易数据"
+    },
+    {
+      "id": "trade-20261208-us-itar-license-review-50-days",
+      "title": "美国将多数 ITAR 商业出口许可审查目标缩短至 50 天",
+      "summary": "美国国务院把多数商业国防出口许可申请的处理目标从 60 天缩短到 50 天，自 12 月 8 日起执行；国会通知、政府保证、最终用途核查、国防部国家安全复核、限制豁免和外交政策复核六类案件不受该目标约束。这是内部审查目标而非批准保证，出口商仍需预留复杂案件和跨部门核查时间。",
+      "publishedAt": "2026-12-08",
+      "source": "美国联邦公报",
+      "url": "https://www.federalregister.gov/d/2026-24867",
+      "subCategory": "出口管制"
+    },
+    {
+      "id": "trade-20261208-eu-critical-raw-materials-projects",
+      "title": "欧盟新增 19 个境外关键原材料战略项目",
+      "summary": "欧盟委员会依据《关键原材料法》认定第二批 19 个欧盟以外战略项目，覆盖 9 种战略原材料，其中 12 个服务电池和电动出行价值链、4 个涉及稀土。战略项目可获得许可与融资协调支持，但认定本身不等于已取得欧盟资金，相关采购方仍需分别评估项目进度、环境与地缘风险。",
+      "publishedAt": "2026-12-08",
+      "source": "欧盟委员会",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2712",
+      "subCategory": "供应链"
+    },
+    {
+      "id": "trade-20261208-switzerland-ukraine-sanctions-list",
+      "title": "瑞士扩大涉乌制裁名单，新增 743 名个人和 826 个实体",
+      "summary": "瑞士联邦经济事务、教育与研究部更新涉乌制裁附件，新增 743 名个人和 826 个组织，并调整 223 项既有列名，变更自 12 月 8 日 23 时起生效。与瑞士存在支付、物流、保险或贸易往来的企业需要重新筛查交易对手和受益所有人，避免仅依赖更新前名单。",
+      "publishedAt": "2026-12-08",
+      "source": "瑞士联邦经济事务秘书处（SECO）",
+      "url": "https://www.seco.admin.ch/en/newnsb/mL8dun2haSqf",
+      "subCategory": "贸易合规"
+    },
     {
       "id": "trade-20261207-oecd-critical-minerals-concentration-restrictions",
       "title": "OECD：关键矿产出口限制是 15 年前的 5 倍，供应集中度仍高",

@@ -3,8 +3,26 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-08T05:42:00+08:00",
+  "updatedAt": "2026-12-09T05:46:00+08:00",
   "items": [
+    {
+      "id": "ai-20261208-google-nano-banana-3-layer-editing",
+      "title": "Google 发布 Nano Banana 3，把生成图片拆成可编辑图层与 SVG",
+      "summary": "Nano Banana 3 可按对象、背景和文字拆分平面图，支持指定十六进制颜色与字体、透明背景，以及在 API 和 Google Flow 中输出带可编辑文字和场景效果的 SVG。模型已开始向 Gemini、Flow 和付费 Gemini API 等入口推出；图层补全与多轮一致性仍属于 Google 对模型能力的说明，复杂素材需在实际工作流中验证。",
+      "publishedAt": "2026-12-08",
+      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "subCategory": "多模态模型"
+    },
+    {
+      "id": "ai-20261207-huggingface-harness-adapters",
+      "title": "Hugging Face 发布 Harness Adapter 训练方案，让开源模型适配具体 Agent 工具链",
+      "summary": "该方案保持基础模型权重冻结，用 LoRA 学习特定 Agent harness 的提示、工具和任务循环；训练时由 harness 在沙箱执行任务、验证器检查结果，再用异步 GRPO 根据成功率和工具调用效率更新适配器。Hugging Face 公布了面向六种 harness 的配方和权重，改进取决于训练任务、推理预算与目标工具链，不能直接外推到其他环境。",
+      "publishedAt": "2026-12-07",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "subCategory": "Agent 工程"
+    },
     {
       "id": "ai-20261207-anthropic-social-science-rct",
       "title": "随机试验：Claude Code 让社科研究者多启动 14% 实证项目，但半年内未增论文产出",

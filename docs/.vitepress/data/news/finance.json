@@ -3,8 +3,35 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-08T05:42:00+08:00",
+  "updatedAt": "2026-12-09T05:46:00+08:00",
   "items": [
+    {
+      "id": "finance-20261208-sec-crypto-broker-financial-responsibility",
+      "title": "美国 SEC 拟为持有加密资产的证券经纪商建立资本与客户保护框架",
+      "summary": "SEC 提案拟把代币化证券和部分非证券加密资产纳入经纪交易商的净资本、客户资产保管和记录要求，并建议对符合条件的支付型稳定币采用 2% 的资本折扣。文件仍处于征求意见阶段，不是已生效规则；经纪商和托管服务商需要重点评估资产分类、资本占用与客户资产隔离的潜在变化。",
+      "publishedAt": "2026-12-08",
+      "source": "美国证券交易委员会（SEC）",
+      "url": "https://www.sec.gov/rules-regulations/2026/12/s7-2026-41",
+      "subCategory": "金融监管"
+    },
+    {
+      "id": "finance-20261208-basel-liquidity-principles-review",
+      "title": "巴塞尔委员会拟强化银行应对短期急性流动性冲击的准备",
+      "summary": "巴塞尔委员会就流动性风险管理原则的定向修订征求意见，重点包括更短、更急的压力情景，提前完成中央银行工具接入与操作准备，以及确认高流动性资产能在压力下真正变现。意见征集截至 2027 年 3 月 8 日，文本尚未定稿，但银行可先检查抵押品、融资渠道和应急流程是否能实际执行。",
+      "publishedAt": "2026-12-08",
+      "source": "国际清算银行（BIS）",
+      "url": "https://www.bis.org/publications/202611-consultation-liquidity-targeted-review-principles-sound-liquidity-risk-management-and-supervision",
+      "subCategory": "银行业"
+    },
+    {
+      "id": "finance-20261208-us-q3-productivity-revision",
+      "title": "美国三季度非农生产率年化增幅上修至 4.9%",
+      "summary": "美国劳工统计局将第三季度非农商业部门劳动生产率的季调年化增幅从初值 3.6% 上修至 4.9%，单位劳动力成本年化下降 2.0%；制造业同期生产率下降 0.5%，单位劳动力成本上升 4.1%。修订显示总体效率改善强于初值，但制造业走势相反，不能据总量数据推断各行业成本同步下降。",
+      "publishedAt": "2026-12-08",
+      "source": "美国劳工统计局（BLS）",
+      "url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "subCategory": "宏观经济"
+    },
     {
       "id": "finance-20261207-us-exchanges-overnight-trading",
       "title": "美国五家全国性交易所启动美股隔夜交易，交易时段扩至 23×5",

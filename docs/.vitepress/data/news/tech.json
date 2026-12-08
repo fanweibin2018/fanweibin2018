@@ -3,8 +3,53 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-08T05:42:00+08:00",
+  "updatedAt": "2026-12-09T05:46:00+08:00",
   "items": [
+    {
+      "id": "tech-20261208-go-standard-library-security-release",
+      "title": "Go 1.27.5 与 1.26.12 修复六项标准库安全问题",
+      "summary": "两个受支持分支共修复六项标准库安全问题，其中 HTTPS 代理连接池在特定条件下可能把请求内容暴露给代理，其余问题涉及 IDNA、JSON、multipart、媒体类型和 ReverseProxy 的 CPU 或内存耗尽。Go 项目未称这些问题已遭在野利用，使用受影响版本构建网络服务的团队应升级并重新发布二进制文件。",
+      "publishedAt": "2026-12-08",
+      "source": "Go 项目",
+      "url": "https://go.dev/doc/devel/release#go1.27.5",
+      "subCategory": "安全漏洞"
+    },
+    {
+      "id": "tech-20261208-docker-content-trust-notary-v1-shutdown",
+      "title": "Docker Content Trust 的 Notary v1 服务正式关闭，旧签名流程需迁移",
+      "summary": "Docker 已在 12 月 8 日完全关闭 notary.docker.io；启用 DOCKER_CONTENT_TRUST 或使用 docker trust 的镜像签名和验证流程会受影响。Docker 建议迁移到 Sigstore/Cosign 或 Notation，仍依赖旧服务的流水线需要同时更新签名、策略验证与密钥管理，而不能只更换命令名称。",
+      "publishedAt": "2026-12-08",
+      "source": "Docker",
+      "url": "https://docs.docker.com/retired/#docker-content-trust-dct",
+      "subCategory": "供应链安全"
+    },
+    {
+      "id": "tech-20261208-sap-cloud-sdk-openapi-code-injection",
+      "title": "SAP Cloud SDK JavaScript OpenAPI 生成器曝代码注入，4.9.2 已修复",
+      "summary": "项目公告称，恶意 OpenAPI 文档可借 operation.pathPattern 把代码写入生成的 JavaScript，进而读取环境变量与凭据、修改文件或执行系统命令。受影响版本为 1.41.0 及以上、4.9.2 以下，暂无绕过方案；项目给出 CVSS 9.6，但未报告已知利用，处理不受信任规范文件的团队应直接升级。",
+      "publishedAt": "2026-12-08",
+      "source": "SAP Cloud SDK",
+      "url": "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx",
+      "subCategory": "开发者工具"
+    },
+    {
+      "id": "tech-20261207-hashicorp-ci-systems-investigation",
+      "title": "HashiCorp 调查 CI 系统潜在未授权访问，建议暂缓自动升级",
+      "summary": "HashiCorp 在 12 月 5 日发现 CI 系统潜在恶意活动，正在调查构建、签名和分发凭据是否被未授权访问，并已限制新版本发布和轮换凭据。公司称目前没有发现已发布的社区版或企业版被篡改；用户应固定 Terraform 依赖、只从官方渠道获取制品、暂缓自动升级并按公告检查入侵指标。",
+      "publishedAt": "2026-12-07",
+      "source": "HashiCorp",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "subCategory": "供应链安全"
+    },
+    {
+      "id": "tech-20261207-helm-security-releases-433-3222",
+      "title": "Helm 4.3.3 与 3.22.2 集中修复缓存投毒、SSRF 等安全问题",
+      "summary": "Helm 4.3.3 修复七项、Helm 3.22.2 修复其中六项安全问题，涉及内容缓存投毒、外部 schema 引用触发盲 SSRF 或内存耗尽、超大下载与归档解压耗尽资源、缺少 provenance 仍通过验证，以及 OCI 依赖凭据跨主机发送。官方建议升级；使用不受信任依赖的团队还需视场景轮换仓库凭据，Helm 4 用户应清理旧缓存。",
+      "publishedAt": "2026-12-07",
+      "source": "Helm",
+      "url": "https://helm.sh/blog/security-release-v4.3.3-v3.22.2/",
+      "subCategory": "云原生"
+    },
     {
       "id": "tech-20261207-teamviewer-cve-2026-125690",
       "title": "TeamViewer 修复远程代码执行链，桌面客户端需升至 15.84.7",
