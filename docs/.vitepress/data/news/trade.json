@@ -3,8 +3,26 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-09T05:46:00+08:00",
+  "updatedAt": "2026-12-10T05:36:00+08:00",
   "items": [
+    {
+      "id": "trade-20261209-eu-black-mass-export-ban",
+      "title": "欧盟禁止向非 OECD 国家出口电池“黑粉”",
+      "summary": "欧盟将电池回收中间产物“黑粉”列为危险废物的新分类于 12 月 9 日生效，出口至非 OECD 国家由此被禁止；出口至 OECD 国家仍可进行，但须履行事先书面通知和同意程序。涉及从欧盟采购黑粉或安排相关转运的电池回收企业需调整目的地、合同与合规流程。",
+      "publishedAt": "2026-12-09",
+      "source": "欧盟委员会",
+      "url": "https://environment.ec.europa.eu/news/eu-bans-battery-black-mass-exports-non-oecd-countries-2026-12-09_en",
+      "subCategory": "贸易合规"
+    },
+    {
+      "id": "trade-20261209-china-digital-trade-guidance-catalogue",
+      "title": "八部门发布数字贸易重点领域目录，AI 智能体与词元服务被纳入",
+      "summary": "商务部等八部门发布数字贸易重点领域指导目录，将跨境大模型与智能体服务、词元服务、跨境支付和国际数据加工等纳入 29 个重点领域。目录明确仅供部门工作和企业识别业态参考，不具强制约束力；相关企业可据此判断数字服务出口所属范围，但不能将其视为市场准入或数据出境许可。",
+      "publishedAt": "2026-12-09",
+      "source": "商务部等八部门",
+      "url": "https://www.mofcom.gov.cn/zcfb/fwmy/art/2026/art_2f6a22f191e34d8a97883fc9e656ceb8.html",
+      "subCategory": "数字贸易"
+    },
     {
       "id": "trade-20261208-china-goods-trade-first-11-months",
       "title": "中国前 11 个月货物贸易进出口 49.8 万亿元，同比增长 20.8%",

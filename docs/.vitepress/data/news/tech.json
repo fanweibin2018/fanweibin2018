@@ -3,8 +3,26 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-09T05:46:00+08:00",
+  "updatedAt": "2026-12-10T05:36:00+08:00",
   "items": [
+    {
+      "id": "tech-20261209-nodejs-december-security-releases",
+      "title": "Node.js 三条受支持分支修复 17 项安全问题",
+      "summary": "Node.js 为 22.x、24.x 和 26.x 发布协调安全版本，共修复 17 项问题，包括可由未认证客户端触发的 HTTP/2 进程崩溃、TLS 认证状态错误及多项 mTLS/SNI 绕过。公告未称这些问题已遭利用；相关团队应升级至 22.24.0、24.24.0、26.15.0 并重新构建制品，已停止支持的版本也被项目视为受影响。",
+      "publishedAt": "2026-12-09",
+      "source": "Node.js 项目",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "subCategory": "安全漏洞"
+    },
+    {
+      "id": "tech-20261209-f5-big-ip-apm-cve-2026-145717",
+      "title": "F5 确认 BIG-IP APM 远程代码执行漏洞已遭利用",
+      "summary": "F5 披露 CVE-2026-145717：启用 APM 且配置 VDI profile 的 BIG-IP 可被未认证远程请求利用，使 TMM 执行攻击者代码；厂商已观察到利用，影响数据平面而非控制平面。相关部署应按公告安装对应工程热修复并核对入侵指标；无匹配修复分支时需升级，临时 iRule 缓解须联系 F5 Support。",
+      "publishedAt": "2026-12-09",
+      "source": "F5",
+      "url": "https://my.f5.com/manage/s/article/K000163963",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261208-go-standard-library-security-release",
       "title": "Go 1.27.5 与 1.26.12 修复六项标准库安全问题",

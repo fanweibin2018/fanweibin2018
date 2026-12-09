@@ -3,8 +3,26 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-09T05:46:00+08:00",
+  "updatedAt": "2026-12-10T05:36:00+08:00",
   "items": [
+    {
+      "id": "finance-20261209-fed-rate-hike",
+      "title": "美联储加息 25 个基点至 4.00%—4.25%",
+      "summary": "美联储以 12 比 0 的表决将联邦基金利率目标区间上调 25 个基点至 4.00%—4.25%。委员会称经济活动保持强劲、通胀仍然偏高，并将此次行动定位为支持通胀及时回到 2% 目标；一致表决只反映本次决定，不能据此推断未来利率路径。",
+      "publishedAt": "2026-12-09",
+      "source": "美国联邦储备委员会",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "subCategory": "政策利率"
+    },
+    {
+      "id": "finance-20261209-china-november-cpi-ppi",
+      "title": "中国 11 月 CPI 同比上涨 0.6%，PPI 同比涨幅回落至 5.3%",
+      "summary": "国家统计局数据显示，11 月 CPI 同比上涨 0.6%、环比下降 0.2%，扣除食品和能源的核心 CPI 同比上涨 0.8%；PPI 同比上涨 5.3%，涨幅较上月回落 0.4 个百分点，环比由上涨 0.7% 转为下降 0.3%。消费价格保持温和，而工业品价格的环比变化显示上游涨价动能有所减弱。",
+      "publishedAt": "2026-12-09",
+      "source": "国家统计局",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html",
+      "subCategory": "宏观经济"
+    },
     {
       "id": "finance-20261208-sec-crypto-broker-financial-responsibility",
       "title": "美国 SEC 拟为持有加密资产的证券经纪商建立资本与客户保护框架",

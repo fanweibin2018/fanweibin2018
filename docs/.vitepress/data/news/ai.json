@@ -3,8 +3,26 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-09T05:46:00+08:00",
+  "updatedAt": "2026-12-10T05:36:00+08:00",
   "items": [
+    {
+      "id": "ai-20261209-anthropic-multi-agent-governance",
+      "title": "Anthropic 实验显示：多智能体治理中明确规则比金钱激励更有效",
+      "summary": "Anthropic 汇总内部案例、5 万段外部 Claude Code 多智能体会话与受控实验，发现 Agent 会耗尽共享 API 配额、持续增加规则、重复工作并沿用错误信息；实验中有针对性的明确指令、配额和责任人通常比金钱或同伴惩罚更有效。结果来自 Claude 系统及模拟任务，不能直接外推到其他模型和生产环境。",
+      "publishedAt": "2026-12-09",
+      "source": "Anthropic Research",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "subCategory": "Agent 工程"
+    },
+    {
+      "id": "ai-20261209-openai-query-resource-use",
+      "title": "OpenAI 披露 ChatGPT 与 Codex 查询水电估算，中位请求用电 0.33 Wh",
+      "summary": "OpenAI 基于 2026 年 7 月真实请求和覆盖略超四分之一推理容量的数据中心记录，估算单次查询用电中位数为 0.33 Wh、数据中心直接用水中位数为 0.002 mL；平均值分别为 2.9 Wh 和 0.97 mL，显示长尾差异明显。口径不含训练、API 流量、数据中心建设和芯片制造，电网用水与排放也仅覆盖美国站点。",
+      "publishedAt": "2026-12-09",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "subCategory": "AI基础设施"
+    },
     {
       "id": "ai-20261208-google-nano-banana-3-layer-editing",
       "title": "Google 发布 Nano Banana 3，把生成图片拆成可编辑图层与 SVG",

@@ -3,8 +3,35 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-09T05:46:00+08:00",
+  "updatedAt": "2026-12-10T05:36:00+08:00",
   "items": [
+    {
+      "id": "industry-20261209-semi-equipment-outlook-2028",
+      "title": "SEMI 预计 2026 年全球半导体设备销售额达 1820 亿美元",
+      "summary": "SEMI 年末预测称，2026 年全球半导体设备销售额将达到 1820 亿美元，同比增长 35.1%；测试、DRAM 和 NAND 设备销售预计分别增长 50.8%、65.0% 和 56.3%。这表明协会判断 AI 投资正扩展至存储、测试和先进封装，但数据基于设备商输入及 SEMI 数据库，属于行业预测而非已实现销售。",
+      "publishedAt": "2026-12-09",
+      "source": "SEMI",
+      "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports",
+      "subCategory": "半导体"
+    },
+    {
+      "id": "industry-20261209-indonesia-catib-battery-plant",
+      "title": "印尼投产 6.9 GWh 电池工厂，计划 2027 年扩至 15 GWh",
+      "summary": "印尼 12 月 9 日正式投产由 Indonesia Battery Corporation 与 CATL 体系合作建设的 Karawang 电池工厂，并发布首批产品；当前电芯产能为 6.9 GWh，政府称计划在 2027 年扩至 15 GWh。电芯工厂已开始运营，而同日宣布的上游 HPAL 项目仍处于奠基阶段，两者不能混为同一投产进度。",
+      "publishedAt": "2026-12-09",
+      "source": "印度尼西亚政府传播机构",
+      "url": "https://bakom.go.id/diresmikan-presiden-prabowo-pabrik-baterai-ev-di-karawang-bakal-serap-3-000-tenaga-kerja/",
+      "subCategory": "新能源产业"
+    },
+    {
+      "id": "industry-20261209-lg-energy-solution-cyberattack-recovery",
+      "title": "LG 新能源遭网络攻击停产后恢复全球 15 座工厂",
+      "summary": "LG 新能源 12 月 6 日发现外部网络攻击后，为防止风险扩散切断网络并暂停全球生产设施；公司 12 月 9 日表示 15 座工厂已全部复产。停产持续时间较短，但显示统一网络和生产系统故障可迅速影响跨国电池供应链；具体攻击方式、数据损失及财务影响仍未公布。",
+      "publishedAt": "2026-12-09",
+      "source": "路透社 / 韩国交易所",
+      "url": "https://www.reuters.com/business/energy/battery-maker-lg-energy-solution-resumes-operations-all-plants-after-cyberattack-2026-12-09/",
+      "subCategory": "供应链"
+    },
     {
       "id": "industry-20261208-us-miso-data-center-grid-investment",
       "title": "美国数据中心负荷向中西部迁移，MISO 2030 年峰值预测升至 20.5 吉瓦",

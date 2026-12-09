@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-09T05:46:00+08:00",
+  "updatedAt": "2026-12-10T05:36:00+08:00",
   "items": [
+    {
+      "id": "policy-20261209-eu-diversifyeu-economic-security",
+      "title": "欧盟提出 DiversifyEU，拟建立供应链多元化与快速经济应对工具",
+      "summary": "欧盟委员会提出 DiversifyEU 经济安全组合方案，拟设供应链多元化工具、将反倾销和反补贴临时措施最多提前两个月，并以 ReadyEU 和成员国团结机制应对外国经济干预。方案仍需欧盟理事会和欧洲议会推进，尚未生效；对欧出口企业当前应跟踪立法与高风险依赖品类，而不能将其视为已经新增的税率或禁令。",
+      "publishedAt": "2026-12-09",
+      "source": "欧盟委员会",
+      "url": "https://policy.trade.ec.europa.eu/economic-security_en",
+      "subCategory": "海外政策"
+    },
     {
       "id": "policy-20261209-eu-product-liability-software-ai",
       "title": "欧盟新版产品责任规则进入适用节点，软件与 AI 明确纳入“产品”",
