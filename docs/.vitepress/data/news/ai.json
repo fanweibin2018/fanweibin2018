@@ -3,8 +3,26 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-10T05:36:00+08:00",
+  "updatedAt": "2026-12-11T05:39:00+08:00",
   "items": [
+    {
+      "id": "ai-20261210-claude-duet-general-availability",
+      "title": "Claude Duet 结束研究预览：取消候补名单，并扩至 150 多个国家",
+      "summary": "Anthropic 将 Claude Duet 移出研究预览，无需候补名单即可供 150 多个国家的 Pro、Max、Ultra 和 Team 订阅使用；EEA、英国和瑞士暂未覆盖。相较 10 月预览版，新版本可让用户观看并接管云端浏览器、集中查看任务，官方称处理邮件、日历和文档前请求批准的次数约少三分之一；付款、删除等高风险动作仍需批准，复杂任务会消耗更多共享额度。",
+      "publishedAt": "2026-12-10",
+      "source": "Anthropic",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "subCategory": "AI Agent"
+    },
+    {
+      "id": "ai-20261209-meta-universal-brain-model",
+      "title": "Meta 开放 Universal Brain Model：一个编码器覆盖五类脑活动记录",
+      "summary": "Meta FAIR 发布 Universal Brain Model，使用 11.3 万小时、526 项研究、超过 3.5 万人的 EEG、MEG、iEEG、fMRI 和 fNIRS 记录预训练，并开放代码、权重与 74 项任务的 NeuralBench。项目称该模型在自建基准的五类设备上均排名第一，这仍是团队自测；当前开放检查点只用完整预训练研究的子集，308M 参数 Large 版本尚未发布，权重限非商业使用。",
+      "publishedAt": "2026-12-09",
+      "source": "Meta FAIR",
+      "url": "https://aidemos.atmeta.com/universal-brain/blog/",
+      "subCategory": "AI 科研"
+    },
     {
       "id": "ai-20261209-anthropic-multi-agent-governance",
       "title": "Anthropic 实验显示：多智能体治理中明确规则比金钱激励更有效",

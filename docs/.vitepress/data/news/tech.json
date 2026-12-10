@@ -3,8 +3,17 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-10T05:36:00+08:00",
+  "updatedAt": "2026-12-11T05:39:00+08:00",
   "items": [
+    {
+      "id": "tech-20261210-iis-cve-2026-105519-oob-update",
+      "title": "微软带外修补遭利用 IIS 漏洞，暴露服务器需优先更新",
+      "summary": "微软为受支持的 Windows 与 Windows Server 带外修补 CVE-2026-105519，并确认漏洞已被主动利用。未认证攻击者可绕过部分应用访问限制；具体后果取决于配置，可能包括敏感信息泄露、拒绝服务或远程代码执行。微软建议先更新公网 IIS 和承载敏感应用的服务器；WAF 等边界控制只能临时降低风险，不能替代补丁。",
+      "publishedAt": "2026-12-10",
+      "source": "Microsoft MSRC",
+      "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261209-nodejs-december-security-releases",
       "title": "Node.js 三条受支持分支修复 17 项安全问题",

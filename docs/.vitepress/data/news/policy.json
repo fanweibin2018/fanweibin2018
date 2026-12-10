@@ -3,8 +3,26 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-10T05:36:00+08:00",
+  "updatedAt": "2026-12-11T05:39:00+08:00",
   "items": [
+    {
+      "id": "policy-20261210-eu-european-product-act-proposal",
+      "title": "欧盟提出《欧洲产品法》，拟统一产品合规并强化电商平台责任",
+      "summary": "欧盟委员会提出《欧洲产品法》草案，拟把制造商、进口商和分销商的通用义务合并到一套规则，并要求在单一市场销售的每件产品都有欧盟境内责任经营者；草案还为线上市场设置追溯和移除不安全商品义务、引入电商市场监管费，并建立数字产品护照通用框架。该提案仍待欧洲议会和理事会审议，当前尚未生效。",
+      "publishedAt": "2026-12-10",
+      "source": "欧盟委员会",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-product-act_en",
+      "subCategory": "海外政策"
+    },
+    {
+      "id": "policy-20261209-china-electricity-retailer-management",
+      "title": "售电公司新规 2027 年施行：最低 200 万元履约保障，零售合同须上平台",
+      "summary": "国家发展改革委、国家能源局和市场监管总局修订《售电公司管理办法》，2027 年 1 月 1 日起施行，要求注册资本不低于 2000 万元、至少 10 名全职专业人员，履约保障最低 200 万元；电力交易机构按日监测保障余额与风险敞口，额度不足时暂停交易并要求 3 个工作日内补足。零售合同须在交易平台签订，规则有效期 5 年。",
+      "publishedAt": "2026-12-09",
+      "source": "国家发展改革委",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/202612/t20261208_1410482.html",
+      "subCategory": "产业政策"
+    },
     {
       "id": "policy-20261209-eu-diversifyeu-economic-security",
       "title": "欧盟提出 DiversifyEU，拟建立供应链多元化与快速经济应对工具",

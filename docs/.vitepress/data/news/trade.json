@@ -3,8 +3,17 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-10T05:36:00+08:00",
+  "updatedAt": "2026-12-11T05:39:00+08:00",
   "items": [
+    {
+      "id": "trade-20261209-eu-india-fta-signing-authorized",
+      "title": "欧盟理事会批准签署欧印自贸协定，协议尚未签署生效",
+      "summary": "欧盟理事会授权签署并在条件满足后临时适用欧盟—印度自由贸易协定；协定计划 12 月 16 日签署，之后仍须欧洲议会同意等程序。文本拟让印度对当前自欧进口贸易额的 96.6% 完全或部分自由化，欧盟侧覆盖接近 99%；企业暂不能按新税率办理进口，应继续等待签署和内部程序完成。",
+      "publishedAt": "2026-12-09",
+      "source": "欧盟理事会",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
+      "subCategory": "贸易政策"
+    },
     {
       "id": "trade-20261209-eu-black-mass-export-ban",
       "title": "欧盟禁止向非 OECD 国家出口电池“黑粉”",
@@ -22,6 +31,15 @@
       "source": "商务部等八部门",
       "url": "https://www.mofcom.gov.cn/zcfb/fwmy/art/2026/art_2f6a22f191e34d8a97883fc9e656ceb8.html",
       "subCategory": "数字贸易"
+    },
+    {
+      "id": "trade-20261208-us-syria-ear-country-group",
+      "title": "美国放宽对叙利亚 EAR 出口管制，EAR99 物项一般不再需许可",
+      "summary": "美国商务部最终规则 12 月 8 日生效，将叙利亚移出 EAR 的 E:1 与 D:5 组并纳入 B 组，使 EAR99 物项一般不再需要出口或再出口许可，也扩大可用许可例外；规则同时把美国成分最低比例门槛从 10% 调整为 25%。受限最终用户、最终用途及其他控制仍可能触发许可，不能视为全面解除出口管制。",
+      "publishedAt": "2026-12-08",
+      "source": "美国商务部工业与安全局（BIS）",
+      "url": "https://www.federalregister.gov/d/2026-25027",
+      "subCategory": "出口管制"
     },
     {
       "id": "trade-20261208-china-goods-trade-first-11-months",

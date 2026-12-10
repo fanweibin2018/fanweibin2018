@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-10T05:36:00+08:00",
+  "updatedAt": "2026-12-11T05:39:00+08:00",
   "items": [
+    {
+      "id": "finance-20261210-us-november-cpi",
+      "title": "美国 11 月 CPI 环比下降 0.1%，核心通胀同比仍为 2.9%",
+      "summary": "美国劳工统计局数据显示，11 月 CPI 经季调环比下降 0.1%，未经季调同比上涨 3.7%；剔除食品和能源后的核心 CPI 环比上涨 0.2%、同比上涨 2.9%。能源价格环比下降 4.6%，其中汽油下降 8.6%，是总体指数月度下降的最大贡献项；食品和住房仍分别环比上涨 0.5% 与 0.4%。",
+      "publishedAt": "2026-12-10",
+      "source": "美国劳工统计局（BLS）",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "subCategory": "宏观经济"
+    },
     {
       "id": "finance-20261209-fed-rate-hike",
       "title": "美联储加息 25 个基点至 4.00%—4.25%",
