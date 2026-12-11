@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-11T05:39:00+08:00",
+  "updatedAt": "2026-12-12T05:37:07+08:00",
   "items": [
+    {
+      "id": "finance-20261210-us-bank-capital-final-rule",
+      "title": "美国三家监管机构敲定银行资本新规，2028 年起生效",
+      "summary": "美联储、FDIC 与 OCC 敲定适用于各规模银行的资本规则：大型国际银行改用一套风险资本计算，资产 1000 亿美元以上银行须把部分证券未实现损益计入监管资本。机构预计规则会使大型银行资本要求小幅下降、小型银行适度下降；新规 2028 年 1 月 1 日生效，部分条款设过渡期。",
+      "publishedAt": "2026-12-10",
+      "source": "美联储、FDIC 与 OCC",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "subCategory": "金融监管"
+    },
     {
       "id": "finance-20261210-us-november-cpi",
       "title": "美国 11 月 CPI 环比下降 0.1%，核心通胀同比仍为 2.9%",

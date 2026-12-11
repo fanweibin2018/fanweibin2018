@@ -3,8 +3,17 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-11T05:39:00+08:00",
+  "updatedAt": "2026-12-12T05:37:07+08:00",
   "items": [
+    {
+      "id": "tech-20261210-orjson-unpatched-vulnerabilities",
+      "title": "orjson 曝未修复关键漏洞：不可信数据可触发代码执行或权限篡改",
+      "summary": "Trail of Bits 与 OpenAI 分别发现 Python 高性能 JSON 库 orjson 的严重缺陷：序列化不可信对象可能触发任意代码执行，反序列化缓存碰撞可篡改应用读到的键值。最新 3.13.0、3.12.x、3.11.x 以及至少 3.10.6 起的版本受影响，上游尚无修复版，公告建议迁移至标准库 json 或 jiter。",
+      "publishedAt": "2026-12-10",
+      "source": "Trail of Bits / OpenAI",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261210-iis-cve-2026-105519-oob-update",
       "title": "微软带外修补遭利用 IIS 漏洞，暴露服务器需优先更新",

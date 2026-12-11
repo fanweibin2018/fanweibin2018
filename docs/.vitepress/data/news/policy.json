@@ -3,8 +3,26 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-11T05:39:00+08:00",
+  "updatedAt": "2026-12-12T05:37:07+08:00",
   "items": [
+    {
+      "id": "policy-20261211-us-h1b-prevailing-wage-final-rule",
+      "title": "美国上调 H-1B 等签证现行工资分位，2027 年 2 月生效",
+      "summary": "美国劳工部将 H-1B、H-1B1、E-3 及部分 PERM 岗位四档 OEWS 现行工资基准，从第 17、34、50、67 分位上调至第 34、52、70、88 分位。终稿 2027 年 2 月 9 日生效，仅前瞻适用于符合条件的新 PWD 与 LCA，不重算既有获批申请。",
+      "publishedAt": "2026-12-11",
+      "source": "美国劳工部",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25225.pdf",
+      "subCategory": "海外政策"
+    },
+    {
+      "id": "policy-20261210-china-central-economic-work-conference",
+      "title": "中央经济工作会议定调 2027：财政更加积极有效，货币保持适度宽松",
+      "summary": "中央经济工作会议部署 2027 年实施更加积极有效的财政政策和适度宽松的货币政策，提出综合运用降准降息工具、优化消费品以旧换新，并推进“人工智能+”和全国统一大市场规则。会议未公布赤字率、降准降息幅度等量化参数。",
+      "publishedAt": "2026-12-10",
+      "source": "中国政府网",
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+      "subCategory": "宏观政策"
+    },
     {
       "id": "policy-20261210-eu-european-product-act-proposal",
       "title": "欧盟提出《欧洲产品法》，拟统一产品合规并强化电商平台责任",

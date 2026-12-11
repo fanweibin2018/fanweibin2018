@@ -3,8 +3,17 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-11T05:39:00+08:00",
+  "updatedAt": "2026-12-12T05:37:07+08:00",
   "items": [
+    {
+      "id": "industry-20261210-ercot-data-center-demand-report",
+      "title": "德州数据中心申请接入 177.4 GW，三分之二项目尚无终端客户",
+      "summary": "ERCOT 对 429 个拟接网设施的调查显示，其申请电力合计 177.4 GW，67% 尚无终端客户合同。该数值是非同时最大申请负荷而非正式预测；数据由开发商自报、未经独立核验，ERCOT 也明确总量会高估最终实际接入，但报告为电网规划和项目兑现风险提供了系统性证据。",
+      "publishedAt": "2026-12-10",
+      "source": "ERCOT",
+      "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+      "subCategory": "AI 基础设施"
+    },
     {
       "id": "industry-20261210-nscale-monarch-financing-pause",
       "title": "Nscale 因融资未落实分阶段暂停 Monarch AI 数据中心施工",

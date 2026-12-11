@@ -3,8 +3,17 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-11T05:39:00+08:00",
+  "updatedAt": "2026-12-12T05:37:07+08:00",
   "items": [
+    {
+      "id": "trade-20261211-singapore-atiga-e-form-d",
+      "title": "新加坡 2027 年起停发纸质 Form D，东盟优惠关税申报转为电子",
+      "summary": "新加坡海关将从 2027 年 1 月 1 日停止两个指定中心的常规纸质 ATIGA Form D 打印，优惠关税申报改用 ASEAN Single Window 的 e-Form D。只有 ASW 突发停机满 48 小时后才临时恢复纸本，出口商无需另行申请打印。",
+      "publishedAt": "2026-12-11",
+      "source": "新加坡海关",
+      "url": "https://isomer-user-content.by.gov.sg/174/883a2252-4807-40e7-b8f8-c4f3a0b68129/Circular%2016_2026_Cessation%20of%20Form%20D%20printing.pdf",
+      "subCategory": "贸易便利化"
+    },
     {
       "id": "trade-20261209-eu-india-fta-signing-authorized",
       "title": "欧盟理事会批准签署欧印自贸协定，协议尚未签署生效",
