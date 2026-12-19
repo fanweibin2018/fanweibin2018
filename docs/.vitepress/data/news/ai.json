@@ -3,8 +3,35 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-19T05:45:00+08:00",
+  "updatedAt": "2026-12-20T05:54:04+08:00",
   "items": [
+    {
+      "id": "ai-20261218-anthropic-opus-research-safeguards",
+      "title": "Anthropic 将限制下一款 Opus 协助 LLM 预训练研究",
+      "summary": "Anthropic 称从下一款 Opus 模型起，将拦截有关大语言模型预训练数据、分词器、架构、优化器和规模扩展的研究协助请求，且不区分模型规模；应用端会提示并回退到较早模型，API 开发者可选择启用。多数强化学习和内核研究最初不受限制，Anthropic 的内部研究模型也不适用同等限制；其安全依据与效果仍是公司自身判断。",
+      "publishedAt": "2026-12-18",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "subCategory": "AI 安全"
+    },
+    {
+      "id": "ai-20261218-prime-intellect-intellect-4",
+      "title": "Prime Intellect 发布 INTELLECT-4，开放原生 RLM 权重与训练栈",
+      "summary": "Prime Intellect 发布 INTELLECT-4：该混合专家模型总参数 2840 亿、激活参数 130 亿，支持 100 万 Token 上下文，并以 DeepSeek-V4-Flash 为基础完成后训练。配套 Prime Agent 通过持久 Python 内核启动子 Agent、压缩上下文并动态创建工具；项目同时开放模型权重、prime-rl、验证器和 Agent 代码，性能数字仍主要来自项目方评测。",
+      "publishedAt": "2026-12-18",
+      "source": "Prime Intellect",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "subCategory": "开源模型"
+    },
+    {
+      "id": "ai-20261218-openai-human-oversight-agent-research",
+      "title": "OpenAI 内部研究：研究者对最高重要性 Agent 决策答对 51%",
+      "summary": "94 名 OpenAI 研究者回答了 540 道关于近期 Codex 会话的选择题：整体有 43% 的回答表示不确定，对实际尝试作答的 266 道题正确率为 45%。对于被研究者评为最高重要性、错误可能使任务失效且重做成本高的决策，尝试作答正确率为 51%，Codex 在最终答复中披露了其中 60%；这是内部回溯调查，不能代表研究者在任务当时的理解或外部独立复现结果。",
+      "publishedAt": "2026-12-18",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "subCategory": "AI 科研"
+    },
     {
       "id": "ai-20261218-google-gemini-helium",
       "title": "Google 发布 Gemini Helium，面向高频 Agent 工作流提供 100 万 Token 上下文",

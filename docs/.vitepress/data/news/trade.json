@@ -3,8 +3,44 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-19T05:45:00+08:00",
+  "updatedAt": "2026-12-20T05:54:04+08:00",
   "items": [
+    {
+      "id": "trade-20261219-cn-epdm-antidumping-extension",
+      "title": "中国延长对美韩欧三元乙丙橡胶反倾销税五年",
+      "summary": "商务部依据期终复审裁定，自 12 月 20 日起继续对原产于美国、韩国和欧盟的进口三元乙丙橡胶征收五年反倾销税。美国公司税率为 214.9%—222.0%，韩国公司为 12.5%—24.5%，欧盟公司为 14.7%—31.7%；涉及税号 40027010 和 40027090，相关进口商须继续按企业适用税率申报计税。",
+      "publishedAt": "2026-12-19",
+      "source": "商务部",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_b5970796634446bfae47dabca3c466dd.html",
+      "subCategory": "贸易救济"
+    },
+    {
+      "id": "trade-20261218-us-space-export-controls-public-inspection",
+      "title": "美国公开太空出口管制配套规则，部分项目将由 USML 转入 EAR",
+      "summary": "美国国务院与商务部 BIS 的配套临时最终规则 12 月 18 日进入《联邦公报》公开查阅，计划 12 月 21 日正式刊登、2027 年 6 月 1 日生效。国务院将部分火箭、航天器及部件移出军品清单，BIS 把对应项目纳入 EAR，并新增 Commercial Space Activities 许可例外、扩大 AVS 许可例外；意见期为正式刊登后 60 天。",
+      "publishedAt": "2026-12-18",
+      "source": "美国国务院 / 美国商务部 BIS",
+      "url": "https://public-inspection.federalregister.gov/2026-25903.pdf",
+      "subCategory": "出口管制"
+    },
+    {
+      "id": "trade-20261218-eu-steel-tariff-quota-allocation",
+      "title": "欧盟将钢铁关税配额国别分配长期化，2027 年起适用",
+      "summary": "欧盟委员会通过不设固定期限的钢铁关税配额国别分配规则，2027 年 1 月 1 日起适用：年度免税配额为 1830 万吨，超额部分税率为 50%。新规延续 6 月的临时分配，并改善三个已达成原则协议的自贸伙伴的配额准入；部分欧盟原产回运钢材不计入配额，但仍须报告熔炼与浇铸地。",
+      "publishedAt": "2026-12-18",
+      "source": "欧盟委员会",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+      "subCategory": "关税政策"
+    },
+    {
+      "id": "trade-20261218-wto-us-trade-policy-review",
+      "title": "WTO 审议报告：美国有效进口税率 2025 年 10 月曾升至 11.5%",
+      "summary": "WTO 秘书处为美国第 16 次贸易政策审议编写的独立报告显示，美国平均有效进口税率从 2022—2024 年的 2.6% 升至 2025 年 10 月的 11.5% 峰值，2026 年第二季度约为 7.2%；承受额外关税的进口占比在 2025 年 6 月达到 52%，2026 年上半年平均约 39%。审议于 12 月 18 日完成，这些数字描述的是报告期而非当前实时税率。",
+      "publishedAt": "2026-12-18",
+      "source": "WTO 秘书处",
+      "url": "https://www.wto.org/english/news_e/news_docs/summary_e.pdf",
+      "subCategory": "宏观贸易"
+    },
     {
       "id": "trade-20261218-us-bis-entity-list-47",
       "title": "美国 BIS 将 47 个实体列入实体清单，终版规则已生效",

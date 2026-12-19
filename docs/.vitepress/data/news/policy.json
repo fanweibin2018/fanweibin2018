@@ -3,8 +3,26 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-18T05:43:46+08:00",
+  "updatedAt": "2026-12-20T05:54:04+08:00",
   "items": [
+    {
+      "id": "policy-20261218-cn-meituan-maiyatian-conditional-approval",
+      "title": "市场监管总局附条件批准美团收购麦芽田，要求算法与数据隔离",
+      "summary": "市场监管总局附条件批准美团收购麦芽田。这笔 2025 年 2 月已完成、未达常规申报门槛的交易被事后要求申报；双方须保持管理、业务、定价、算法及模型独立并建立数据防火墙，美团还须删除已取得的竞争敏感信息且不得用于算法或 AI 模型训练。违反承诺时，监管部门可要求在 6 个月内剥离相关人员、数据、资产、系统、知识产权或模型。",
+      "publishedAt": "2026-12-18",
+      "source": "国家市场监督管理总局",
+      "url": "https://www.samr.gov.cn/fldys/tzgg/ftj/art/2026/art_fa9234cc5526497cb8bb079dee014107.html",
+      "subCategory": "反垄断"
+    },
+    {
+      "id": "policy-20261218-cn-humanoid-robot-standards-guide",
+      "title": "九部门发布人形机器人标准体系指南，拟于 2028 年完成至少 100 项标准",
+      "summary": "工业和信息化部等九部门发布人形机器人产业标准体系建设指南，目标到 2028 年完成至少 100 项关键标准，并在超过 200 家企事业单位推广。体系覆盖基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理六部分，具体包括数字身份、数据、基础模型、世界模型、操作系统、应用商店、互联互通、开源开放和模型算法安全。",
+      "publishedAt": "2026-12-18",
+      "source": "工业和信息化部等九部门",
+      "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html",
+      "subCategory": "产业政策"
+    },
     {
       "id": "policy-20261217-cn-nuclear-zero-carbon-certificates",
       "title": "核电零碳电力证书 2027 年起核发，现阶段暂不交易",

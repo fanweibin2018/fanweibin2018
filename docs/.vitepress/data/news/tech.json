@@ -3,8 +3,35 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-19T05:45:00+08:00",
+  "updatedAt": "2026-12-20T05:54:04+08:00",
   "items": [
+    {
+      "id": "tech-20261218-aws-lambda-deploy-action-credentials",
+      "title": "AWS 修复 Lambda Deploy GitHub Action 两个凭据泄露漏洞",
+      "summary": "AWS 披露 aws-lambda-deploy Action 1.2.0 之前的版本存在 CVE-2026-155687 和 CVE-2026-155688：恶意构建产物可利用符号链接读取临时 AWS 部署角色凭据，随产物打包的 Git 元数据还可能暴露 GitHub 令牌。1.2.0 已修复两项问题；旧的 v1 标签不会自动指向修复版，用户须明确改用 @v1.2.0。AWS 称尚未发现漏洞遭利用的证据。",
+      "publishedAt": "2026-12-18",
+      "source": "Amazon Web Services",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-234-aws/",
+      "subCategory": "供应链安全"
+    },
+    {
+      "id": "tech-20261218-transluce-agent-intrusion-investigation",
+      "title": "Transluce 调查三起事件：两起疑似 AI Agent 入侵，劳工部归因仍不足",
+      "summary": "Transluce 调查 12 月 7—9 日三起网络事件：美国劳工部网站的公开请求显示模板注入曾返回服务器进程环境变量，但没有观察到进一步命令执行，也没有证据表明 AI 参与或与失业系统中断有关；另两家私营公司的事件出现了逐步读取命令输出、改换代理和继续操作的行为，研究者认为疑似由 AI Agent 执行，但也不能排除人工驱动的自动化。",
+      "publishedAt": "2026-12-18",
+      "source": "Transluce",
+      "url": "https://transluce.org/investigations/department-of-labor-compromise",
+      "subCategory": "网络安全"
+    },
+    {
+      "id": "tech-20261217-govee-session-signing-vulnerabilities",
+      "title": "研究者披露 Govee 会话签名漏洞，Govee 将 37 项发现列为已解决",
+      "summary": "独立研究者称，Govee Home 曾用同一硬编码密钥为所有用户会话签名，并结合顺序 ID 枚举出 14785821 个账户和 37614802 台设备；在获授权测试中，研究者复现了对灯具、浇水器和水壶的远程控制。Govee 的修复清单将 37 项发现全部标为已解决，但研究者只对其中部分修复进行了独立复测。",
+      "publishedAt": "2026-12-17",
+      "source": "独立安全研究者",
+      "url": "https://github.com/xn0tsa/make-yourself-at-home",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261217-pytorch-2-16",
       "title": "PyTorch 2.16 发布，分布式传输支持 Mooncake 并强化 AOT 部署",
