@@ -3,8 +3,26 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-20T05:54:04+08:00",
+  "updatedAt": "2026-12-21T05:45:00+08:00",
   "items": [
+    {
+      "id": "policy-20261218-cn-live-commerce-ad-guidelines-draft",
+      "title": "直播电商广告监管三份指南征求意见，拟量化主播影响力并明确平台责任",
+      "summary": "市场监管总局就三份指南公开征求意见，草案拟把过去 12 个月单账号粉丝超过 50 万、单场观看超过 1 万、单场销量超过 1000 件或销售额超过 10 万元等任一条件纳入“有一定影响”的认定；平台以竞价、流量推送、算法或人工干预影响传播时可承担广告发布者责任，AI 生成广告须显著标识。意见征集截至 2027 年 1 月 17 日，规则尚未生效。",
+      "publishedAt": "2026-12-18",
+      "source": "国家市场监督管理总局",
+      "url": "https://www.samr.gov.cn/hd/zjdc/art/2026/art_73aa0b837b3f4461b7a56588d865c391.html",
+      "subCategory": "数字监管"
+    },
+    {
+      "id": "policy-20261217-us-reverse-acquihire-hsr-policy",
+      "title": "美国反垄断机构明确“反向人才收购”达到门槛时须申报",
+      "summary": "美国司法部与联邦贸易委员会联合声明称，以非独家技术许可、权利放弃并招聘掌握该技术的员工组合而成的“反向人才收购”，可能实质转移一个业务单元，因此属于资产收购；达到 HSR 法定门槛时须在交割前申报并等待审查。声明解释的是现行申报义务，并未另设新门槛。",
+      "publishedAt": "2026-12-17",
+      "source": "美国司法部 / 美国联邦贸易委员会",
+      "url": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+      "subCategory": "反垄断"
+    },
     {
       "id": "policy-20261218-cn-meituan-maiyatian-conditional-approval",
       "title": "市场监管总局附条件批准美团收购麦芽田，要求算法与数据隔离",

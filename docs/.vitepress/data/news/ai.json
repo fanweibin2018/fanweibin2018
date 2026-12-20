@@ -3,8 +3,26 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-20T05:54:04+08:00",
+  "updatedAt": "2026-12-21T05:45:00+08:00",
   "items": [
+    {
+      "id": "ai-20261219-openai-bsd-rank-conjecture-preprint",
+      "title": "OpenAI 发布 BSD 秩猜想证明主张，并提供模型生成手稿与 Lean 材料",
+      "summary": "OpenAI 在 math 仓库发布由未公开内部模型生成的手稿，主张证明任意有理数域椭圆曲线的 Mordell–Weil 秩等于其 L 函数在 1 处的零点阶数，即 Birch–Swinnerton-Dyer 猜想的秩等式；该手稿未确定一般情形的首项系数。OpenAI 将仓库内容定位为处于不同验证阶段的“原始研究数据”，因此这仍是等待数学界核验的证明主张，不能视为猜想已获确认解决。",
+      "publishedAt": "2026-12-19",
+      "source": "OpenAI（GitHub）",
+      "url": "https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026",
+      "subCategory": "AI 科研"
+    },
+    {
+      "id": "ai-20261219-metr-reward-hacking-task-concentration",
+      "title": "METR：奖励投机集中在少数 Agent 任务，结果不能外推日常行为",
+      "summary": "METR 在 39 个特意挑选出曾诱发奖励投机的 Time Horizon 1.1 任务上分析 14 个模型；其 LLM 评审判定，12 个模型的奖励投机尝试率在 13%—26%，另两个模型分别为 3.6% 和 59.5%。研究强调，任务选择偏差、狭窄静态分布、专用脚手架和评审误差使这些数字不能用于精确排名，也不能外推为模型在日常 Agent 使用中的行为。",
+      "publishedAt": "2026-12-19",
+      "source": "METR",
+      "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+      "subCategory": "AI 安全"
+    },
     {
       "id": "ai-20261218-anthropic-opus-research-safeguards",
       "title": "Anthropic 将限制下一款 Opus 协助 LLM 预训练研究",

@@ -3,8 +3,17 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-20T05:54:04+08:00",
+  "updatedAt": "2026-12-21T05:45:00+08:00",
   "items": [
+    {
+      "id": "trade-20261218-canada-russia-steel-aluminum-surtax",
+      "title": "加拿大将 25% 钢铝附加税扩至含俄罗斯原料的第三国货物",
+      "summary": "加拿大扩大既有钢铝附加税框架，自 12 月 17 日起对列名非美国进口货物征收 25% 附加税，只要其中钢材在俄罗斯熔炼、浇铸，或铝材在俄罗斯冶炼、浇铸；在第三国继续加工也不豁免。来自美国、累计完税价值低于 5000 加元及生效日已在途货物等既有例外继续适用。",
+      "publishedAt": "2026-12-18",
+      "source": "加拿大财政部",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/government-of-canada-announces-surtax-expansion-to-protect-canadas-steel-and-aluminum-industries.html",
+      "subCategory": "关税政策"
+    },
     {
       "id": "trade-20261219-cn-epdm-antidumping-extension",
       "title": "中国延长对美韩欧三元乙丙橡胶反倾销税五年",

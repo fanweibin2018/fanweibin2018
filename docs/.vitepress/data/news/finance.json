@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-20T05:54:04+08:00",
+  "updatedAt": "2026-12-21T05:45:00+08:00",
   "items": [
+    {
+      "id": "finance-20261218-bis-central-bank-tokenisation-survey",
+      "title": "BIS 调查：79% 受访央行研究代币化批发央行货币或零售 CBDC",
+      "summary": "国际清算银行与支付及市场基础设施委员会发布对 104 家央行的 2025 年调查：82 家正研究代币化批发央行货币、零售央行数字货币或两者，工作重心已从只关注零售 CBDC 转向批发央行货币代币化。调查还显示，稳定币在加密生态之外的支付使用仍有限；数据反映截至 2025 年底的受访情况，不代表 2026 年实时采用率。",
+      "publishedAt": "2026-12-18",
+      "source": "国际清算银行（BIS）/ 支付及市场基础设施委员会（CPMI）",
+      "url": "https://www.bis.org/publications/cpmi-brief-14-setting-foundation-results-2025-bis-survey-tokenisation-retail-central-bank-digital.pdf",
+      "subCategory": "银行业"
+    },
     {
       "id": "finance-20261218-sec-reg-nms-rules-rescinded",
       "title": "美国 SEC 撤销股票跨价成交与锁定、交叉报价限制",

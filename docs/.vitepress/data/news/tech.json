@@ -3,12 +3,30 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-20T05:54:04+08:00",
+  "updatedAt": "2026-12-21T05:45:00+08:00",
   "items": [
+    {
+      "id": "tech-20261218-bun-1-5-aot-toolchain",
+      "title": "Bun 1.5 可将 JavaScript 与 TypeScript AOT 编译为原生可执行文件",
+      "summary": "Bun 1.5 新增 bun compile，可把 JavaScript、TypeScript 及 npm 依赖提前编译为原生可执行文件，并把类型检查、Lint 与格式化纳入内置工具链；bun test 增加 Vitest 兼容，Bun.serve() 支持 HTTP/2。升级并非无差异替换：Bun.serve() 与 bun build 默认改为 production，bun test 的异步断言必须显式 await。",
+      "publishedAt": "2026-12-18",
+      "source": "Bun",
+      "url": "https://bun.com/blog/bun-v1.5",
+      "subCategory": "开发者工具"
+    },
+    {
+      "id": "tech-20261218-crates-io-versions-api-pagination",
+      "title": "crates.io 将调整版本 API，旧客户端可能静默漏掉版本",
+      "summary": "crates.io 将从 2027 年 2 月 1 日起，不再让 GET /api/v1/crates/{name} 默认返回 versions、keywords 和 categories；版本端点也将默认每页只返回 10 条。忽略 meta.next_page 的客户端会静默漏掉版本；Cargo 本身不受影响，依赖这些 API 的工具可改用稀疏索引或正确遍历分页。",
+      "publishedAt": "2026-12-18",
+      "source": "crates.io 团队",
+      "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+      "subCategory": "开发者平台"
+    },
     {
       "id": "tech-20261218-aws-lambda-deploy-action-credentials",
       "title": "AWS 修复 Lambda Deploy GitHub Action 两个凭据泄露漏洞",
-      "summary": "AWS 披露 aws-lambda-deploy Action 1.2.0 之前的版本存在 CVE-2026-155687 和 CVE-2026-155688：恶意构建产物可利用符号链接读取临时 AWS 部署角色凭据，随产物打包的 Git 元数据还可能暴露 GitHub 令牌。1.2.0 已修复两项问题；旧的 v1 标签不会自动指向修复版，用户须明确改用 @v1.2.0。AWS 称尚未发现漏洞遭利用的证据。",
+      "summary": "AWS 披露 aws-lambda-deploy Action 1.2.0 之前的版本存在 CVE-2026-155687 和 CVE-2026-155688：恶意构建产物可利用符号链接读取临时 AWS 部署角色凭据，随产物打包的 Git 元数据还可能暴露 GitHub 令牌。1.2.0 已修复两项问题；旧的 v1 标签不会自动指向修复版，用户须明确改用 @v1.2.0。",
       "publishedAt": "2026-12-18",
       "source": "Amazon Web Services",
       "url": "https://aws.amazon.com/security/security-bulletins/2026-234-aws/",

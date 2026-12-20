@@ -3,8 +3,17 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-20T05:54:04+08:00",
+  "updatedAt": "2026-12-21T05:45:00+08:00",
   "items": [
+    {
+      "id": "industry-20261218-iea-renewable-capacity-pledge-update",
+      "title": "IEA：2030 年全球可再生能源容量主情景约 9700 GW，三倍目标或到 2032 年实现",
+      "summary": "国际能源署汇总 191 个国家的目标、计划和截至 12 月 11 日提交的气候承诺后称，各国现有 2030 年可再生能源容量目标合计约 8300 GW；IEA 主情景预测届时全球容量接近 9700 GW，比各国目标高约 17%，但按该路径仍要到约 2032 年才达到 COP28 三倍目标。上述数值均为目标或预测，并非已建成容量。",
+      "publishedAt": "2026-12-18",
+      "source": "国际能源署（IEA）",
+      "url": "https://www.iea.org/reports/cop28-tripling-renewable-capacity-pledge-2026-update",
+      "subCategory": "行业研报"
+    },
     {
       "id": "industry-20261219-cn-electricity-consumption-november",
       "title": "11 月全社会用电量增长 4.3%，互联网数据服务用电增 36.3%",
