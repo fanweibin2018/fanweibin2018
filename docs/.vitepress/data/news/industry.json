@@ -3,8 +3,26 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-21T05:45:00+08:00",
+  "updatedAt": "2026-12-22T05:49:08+08:00",
   "items": [
+    {
+      "id": "industry-20261221-vistra-amazon-xenergy-nuclear",
+      "title": "Vistra、Amazon 与 X-energy 启动 960 MW 小型模块堆项目可行性评估",
+      "summary": "Vistra 向美国 SEC 披露，已与 Amazon 签订 20 年协议，自 2027 年起由 Beaver Valley 核电站供应合计 1,872 MW 的无碳电力、容量及相关权益，并在 2029 年全面爬坡；三方另行评估在同址建设 960 MW Xe-100 项目。后者目前仅处开发和可行性阶段，尚未作出最终投资决定。",
+      "publishedAt": "2026-12-21",
+      "source": "Vistra / 美国 SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+      "subCategory": "核能产业"
+    },
+    {
+      "id": "industry-20261221-trane-bac-acquisition",
+      "title": "Trane Technologies 拟以 67.5 亿美元收购 Baltimore Aircoil",
+      "summary": "Trane Technologies 与 Amsted Industries 签署最终协议，以 67.5 亿美元总价（计入税收利益后净购买价 62.3 亿美元）收购 Baltimore Aircoil Company。BAC 的产品覆盖冷却塔、干式与绝热冷却器、工业冷凝器等，交易拟于 2027 年第二季度末完成，仍取决于惯常交割条件和监管批准。",
+      "publishedAt": "2026-12-21",
+      "source": "Trane Technologies",
+      "url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/default.aspx",
+      "subCategory": "企业并购"
+    },
     {
       "id": "industry-20261218-iea-renewable-capacity-pledge-update",
       "title": "IEA：2030 年全球可再生能源容量主情景约 9700 GW，三倍目标或到 2032 年实现",

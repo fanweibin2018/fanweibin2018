@@ -3,8 +3,26 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-21T05:45:00+08:00",
+  "updatedAt": "2026-12-22T05:49:08+08:00",
   "items": [
+    {
+      "id": "tech-20261221-cloudflare-global-rate-limiting",
+      "title": "Cloudflare 全球限流进入早期访问，跨数据中心计数仍存在同步窗口",
+      "summary": "Cloudflare 推出 Global Rate Limiting，可将同一规则在 340 多个数据中心的计数合并，解决 API 密钥、会话 ID 等非 IP 特征被分散计数的问题。计数通过后台异步同步，流量尖峰时可能短暂放过额外请求，协调延迟或不可用时则回退到本地数据中心限流；目前仅向 Advanced Rate Limiting 客户提供早期访问。",
+      "publishedAt": "2026-12-21",
+      "source": "Cloudflare",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "subCategory": "网络基础设施"
+    },
+    {
+      "id": "tech-20261221-git-2-98-release",
+      "title": "Git 2.98 发布，实验性 git history 新增 squash",
+      "summary": "Git 2.98 的实验性 git history 新增 squash，可将一段提交折叠为一个提交并把后代提交重放到其上；receive-pack 新增 report hook，可在引用更新后过滤或修改返回客户端的状态报告。项目把该版本定位为为 Git 3.0 做准备的倒数第三个版本。",
+      "publishedAt": "2026-12-21",
+      "source": "Git 项目",
+      "url": "https://code.googlesource.com/git/%2B/6948b044581f0f1e397c5b95580c01974c7c77e2/Documentation/RelNotes/2.98.0.adoc",
+      "subCategory": "开发者工具"
+    },
     {
       "id": "tech-20261218-bun-1-5-aot-toolchain",
       "title": "Bun 1.5 可将 JavaScript 与 TypeScript AOT 编译为原生可执行文件",
@@ -749,7 +767,7 @@
       "summary": "PHP 项目发布 8.5.12、8.4.27、8.3.36 和 8.2.35，修复 CVE-2026-109618 与 CVE-2026-109619；两项缺陷均可导致无需认证的远程代码执行。官方称没有完整缓解措施，升级才是安全方案；8.1 及更早版本已停止项目级更新，需确认发行版或 LTS 厂商是否提供回补。",
       "publishedAt": "2026-10-21",
       "source": "PHP",
-      "url": "https://www.php.net/archive/2026.php",
+      "url": "https://www.php.net/news/2026-10-21-5/security-advisory-critical-remote-code-execution-vulnerabilities-update-now",
       "subCategory": "安全漏洞"
     },
     {

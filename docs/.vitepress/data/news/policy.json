@@ -3,8 +3,26 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-21T05:45:00+08:00",
+  "updatedAt": "2026-12-22T05:49:08+08:00",
   "items": [
+    {
+      "id": "policy-20261221-uk-ev-iso15118-battery-data",
+      "title": "英国拟强制新电动车与充电桩采用 ISO 15118-20，并开放电池数据",
+      "summary": "英国政府就大不列颠地区的新规征求意见：拟要求新建公共和私人充电桩支持 ISO 15118-20，公共充电桩同时支持 ISO 15118-2，并在欧盟作出同类要求的前提下将 ISO 15118-20 覆盖新电动车；车主授权的第三方可免费、实时、非歧视地获取电池数据。政府拟在二级立法出台后至少留出 18 个月实施期，相关要求尚未生效。",
+      "publishedAt": "2026-12-21",
+      "source": "英国能源安全与净零部",
+      "url": "https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document",
+      "subCategory": "新能源政策"
+    },
+    {
+      "id": "policy-20261220-cn-data-infrastructure-action-plan-draft",
+      "title": "国家数据基础设施行动计划征求意见，提出 2028—2030 年两阶段目标",
+      "summary": "国家数据局就行动计划公开征求意见，期限为 12 月 20—26 日。草案提出到 2028 年先在重点行业实现覆盖、完善技术标准并形成可复制场景；到 2030 年推动更广覆盖和按需互联，初步形成全国体系。当前仍是征求意见稿，目标和安排尚未定稿。",
+      "publishedAt": "2026-12-20",
+      "source": "国家数据局",
+      "url": "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a22a1167-01a2-91ce04d0-5e1f",
+      "subCategory": "数字经济"
+    },
     {
       "id": "policy-20261218-cn-live-commerce-ad-guidelines-draft",
       "title": "直播电商广告监管三份指南征求意见，拟量化主播影响力并明确平台责任",
