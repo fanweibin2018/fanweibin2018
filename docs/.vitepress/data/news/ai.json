@@ -3,8 +3,26 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-22T05:49:08+08:00",
+  "updatedAt": "2026-12-23T05:36:22+08:00",
   "items": [
+    {
+      "id": "ai-20261222-zyphra-zonos3-small",
+      "title": "Zyphra 开放 ZONOS3-Small 权重，一个模型覆盖语音生成、识别与音频理解",
+      "summary": "Zyphra 发布采用 Apache 2.0 许可的 ZONOS3-Small：MoE 总参数 610 亿、每 Token 激活 39 亿，可统一处理 TTS、ASR、语音翻译、音频问答与声音生成。模型卡显示默认 q8 约需 73 GiB 显存和一张 H100 80GB；公开性能与延迟数字主要来自发布方测试。",
+      "publishedAt": "2026-12-22",
+      "source": "Zyphra",
+      "url": "https://www.zyphra.com/our-work/zonos3-small",
+      "subCategory": "开源模型"
+    },
+    {
+      "id": "ai-20261222-anthropic-oss-scanner-results",
+      "title": "Anthropic 公布 OSS Scanner 两个月结果：跟踪到 2.1 万余个问题获修补",
+      "summary": "Anthropic 称 OSS Scanner 已向维护者发送 85,077 份模型生成报告，并跟踪到 21,337 个问题获修补；这些数字来自自愿加入项目和 Anthropic 自有统计，不能代表所有报告都经独立验证。报告同时新增 GitHub Security Advisory 输出与依赖提醒，维护者仍需自行复核严重度和补丁。",
+      "publishedAt": "2026-12-22",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "subCategory": "AI 安全"
+    },
     {
       "id": "ai-20261221-anthropic-claude-opus-sonnet-5-6",
       "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，思考模式始终开启",
@@ -1753,3 +1771,4 @@
     }
   ]
 }
+

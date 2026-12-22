@@ -3,8 +3,17 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-22T05:49:08+08:00",
+  "updatedAt": "2026-12-23T05:36:22+08:00",
   "items": [
+    {
+      "id": "industry-20261222-israel-nebius-ai-compute",
+      "title": "以色列与 Nebius 签订六年 AI 算力协议，预计 2027 年 11 月起供应",
+      "summary": "以色列财政部与国家 AI 总部批准约 25.9 亿新谢克尔协议，由 Nebius 在 2027—2032 年向学术、公共部门和产业提供 Nvidia GPU 算力，预计 2027 年 11 月起可用。主要基础设施位于未披露的外国；公告未给出 GPU 型号、数量、分配方式与用户价格。",
+      "publishedAt": "2026-12-22",
+      "source": "以色列财政部",
+      "url": "https://www.gov.il/he/pages/press_221226a",
+      "subCategory": "AI 基础设施"
+    },
     {
       "id": "industry-20261221-vistra-amazon-xenergy-nuclear",
       "title": "Vistra、Amazon 与 X-energy 启动 960 MW 小型模块堆项目可行性评估",
@@ -1474,3 +1483,4 @@
     }
   ]
 }
+

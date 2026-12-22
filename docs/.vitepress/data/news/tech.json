@@ -3,8 +3,17 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-22T05:49:08+08:00",
+  "updatedAt": "2026-12-23T05:36:22+08:00",
   "items": [
+    {
+      "id": "tech-20261221-apple-ios-27-3-1-mobilebackup",
+      "title": "Apple 修补 MobileBackup 代码执行漏洞，称旧版可能遭定向利用",
+      "summary": "Apple 12 月 21 日发布 iOS 与 iPadOS 27.3.1，修复 CVE-2026-145459：处理恶意 SQLite 数据库可导致任意代码执行。Apple 称收到报告，iOS 27.3 之前版本可能已在针对特定个人的复杂攻击中被利用；该表述不代表存在大规模利用。",
+      "publishedAt": "2026-12-21",
+      "source": "Apple",
+      "url": "https://support.apple.com/en-us/150281",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261221-cloudflare-global-rate-limiting",
       "title": "Cloudflare 全球限流进入早期访问，跨数据中心计数仍存在同步窗口",
@@ -1717,3 +1726,4 @@
     }
   ]
 }
+

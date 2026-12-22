@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-21T05:45:00+08:00",
+  "updatedAt": "2026-12-23T05:36:22+08:00",
   "items": [
+    {
+      "id": "finance-20261221-fed-large-bank-capital-2027",
+      "title": "美联储将大型复杂银行附加资本要求维持在 2026 年水平至 2027 年底",
+      "summary": "美联储 12 月 21 日宣布，在本月敲定的修订规则于 2028 年 1 月 1 日生效前，最大、最复杂银行的附加资本要求将维持在 2026 年水平至 2027 年 12 月 31 日，以避免过渡期资本要求出现不必要波动。",
+      "publishedAt": "2026-12-21",
+      "source": "美国联邦储备委员会",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "subCategory": "金融监管"
+    },
     {
       "id": "finance-20261218-bis-central-bank-tokenisation-survey",
       "title": "BIS 调查：79% 受访央行研究代币化批发央行货币或零售 CBDC",
@@ -1447,3 +1456,4 @@
     }
   ]
 }
+

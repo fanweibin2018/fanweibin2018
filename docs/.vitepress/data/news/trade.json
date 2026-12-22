@@ -3,8 +3,17 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-22T05:49:08+08:00",
+  "updatedAt": "2026-12-23T05:36:22+08:00",
   "items": [
+    {
+      "id": "trade-20261222-uk-vat-overseas-services-update",
+      "title": "英国明确境外服务 VAT 新规：未登记客户改由境外供应商计税",
+      "summary": "英国税务海关总署 12 月 22 日更新说明：拟自 2027 年 4 月 1 日起，仅已登记英国 VAT 的客户继续适用反向计税，向未登记企业供应英国应税服务的境外供应商需计收并申报 VAT；无英国机构者没有普通登记门槛。此次更新还确认完全免税企业保留相关登记与自行计税安排，改革仍待财政法案完成议会程序。",
+      "publishedAt": "2026-12-22",
+      "source": "英国税务海关总署（HMRC）",
+      "url": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad/vat-reverse-charge-on-services-received-from-abroad",
+      "subCategory": "贸易合规"
+    },
     {
       "id": "trade-20261221-uk-eu-ev-origin-flexibilities",
       "title": "英欧放宽电动车与电池原产地核验，过渡安排延至 2028—2029 年",
@@ -1537,3 +1546,4 @@
     }
   ]
 }
+
