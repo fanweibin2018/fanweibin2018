@@ -3,8 +3,26 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-23T05:36:22+08:00",
+  "updatedAt": "2026-12-24T05:38:57+08:00",
   "items": [
+    {
+      "id": "tech-20261222-linux-7-3-longterm",
+      "title": "Linux 7.3 被列为长期维护分支，预计维护至 2028 年 10 月",
+      "summary": "Linux 内核官网把 10 月已发布的 7.3 分支列入长期维护清单。这是上游维护安排，不是新版本发布；使用发行版内核的团队仍需核对各发行版自己的支持周期。",
+      "publishedAt": "2026-12-22",
+      "source": "Linux Kernel Archives",
+      "url": "https://git.kernel.org/pub/scm/docs/kernel/website.git/patch/?id=5e27fae6ccecb8d85221c87e600e028eec755dcb",
+      "subCategory": "操作系统"
+    },
+    {
+      "id": "tech-20261222-pgpool-4-8-adaptive-routing",
+      "title": "Pgpool-II 4.8.0 可跨会话追踪最近写入，并支持 TLS 证书热重载",
+      "summary": "启用新模式后，Pgpool-II 会跨会话追踪哪些表近期有写入，并按复制延迟将这些表的读请求暂时发往主库，减少读到旧数据的机会。TLS 证书可免重启更新，已有连接沿用原会话。",
+      "publishedAt": "2026-12-22",
+      "source": "Pgpool-II 项目",
+      "url": "https://www.pgpool.net/docs/4.8/en/html/release-4-8-0.html",
+      "subCategory": "开源生态"
+    },
     {
       "id": "tech-20261221-apple-ios-27-3-1-mobilebackup",
       "title": "Apple 修补 MobileBackup 代码执行漏洞，称旧版可能遭定向利用",

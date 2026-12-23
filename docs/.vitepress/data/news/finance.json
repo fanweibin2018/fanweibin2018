@@ -3,8 +3,26 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-23T05:36:22+08:00",
+  "updatedAt": "2026-12-24T05:37:51+08:00",
   "items": [
+    {
+      "id": "finance-20261223-us-november-pce",
+      "title": "美国 11 月 PCE 价格同比涨 3.8%，核心涨幅升至 3.4%",
+      "summary": "美国经济分析局公布，11 月总体 PCE 价格同比涨幅由 3.9% 降至 3.8%，剔除食品和能源后由 3.3% 升至 3.4%。扣除价格影响的个人消费支出环比由下降 0.1% 转为增长 0.3%。",
+      "publishedAt": "2026-12-23T08:30:00-05:00",
+      "source": "美国经济分析局",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "subCategory": "宏观经济"
+    },
+    {
+      "id": "finance-20261223-fincen-whistleblower-final-rule",
+      "title": "美国发布反洗钱与制裁违规举报奖励终规，合资格举报人一般可获实收罚金的 10%—30%",
+      "summary": "美国金融犯罪执法网络的最终规则于 12 月 23 日刊登，2027 年 1 月 22 日生效。合资格的洗钱、违反制裁等举报，奖励通常按美国政府实际收取的罚金计算，而非按裁定金额发放。",
+      "publishedAt": "2026-12-23",
+      "source": "美国联邦公报",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26205.pdf",
+      "subCategory": "金融监管"
+    },
     {
       "id": "finance-20261221-fed-large-bank-capital-2027",
       "title": "美联储将大型复杂银行附加资本要求维持在 2026 年水平至 2027 年底",

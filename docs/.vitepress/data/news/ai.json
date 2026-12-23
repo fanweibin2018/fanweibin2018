@@ -3,8 +3,26 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-23T05:36:22+08:00",
+  "updatedAt": "2026-12-24T05:37:51+08:00",
   "items": [
+    {
+      "id": "ai-20261223-zai-glm-5-4-weights",
+      "title": "智谱开放 GLM-5.4 权重，采用循环 Transformer 架构",
+      "summary": "智谱开放其首个采用循环 Transformer 架构的旗舰模型权重，模型卡列出约 7540 亿参数，并提供 vLLM、SGLang 等部署入口。权重采用自定义许可，符合特定营收门槛的模型服务商商用前须通过智谱审查。",
+      "publishedAt": "2026-12-23",
+      "source": "智谱 Z.ai",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "subCategory": "开源模型"
+    },
+    {
+      "id": "ai-20261222-metr-anthropic-agent-control-assessment",
+      "title": "METR 发布 Anthropic 内部智能体监控独立评估",
+      "summary": "继获准进驻评估后，METR 公布对 Anthropic 内部智能体生产监控的测试结果：首轮注入的 861 次模拟记录中，735 次未被阻断。数字反映特定测试设置下的控制缺口，不代表真实事故数或日常失控概率。",
+      "publishedAt": "2026-12-22",
+      "source": "METR",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "subCategory": "AI 安全"
+    },
     {
       "id": "ai-20261222-zyphra-zonos3-small",
       "title": "Zyphra 开放 ZONOS3-Small 权重，一个模型覆盖语音生成、识别与音频理解",

@@ -3,8 +3,17 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-23T05:36:22+08:00",
+  "updatedAt": "2026-12-24T05:38:57+08:00",
   "items": [
+    {
+      "id": "industry-20261222-dukovany-two-unit-state-aid",
+      "title": "欧盟核准捷克杜科瓦尼两座新核电机组的国家援助",
+      "summary": "捷克工贸部宣布，欧盟委员会的新决定替代此前只覆盖一座机组的批准。两座机组获准采用优惠国家贷款及为期 40 年的双向差价合约，分别支持建设融资和稳定投运后的收入。",
+      "publishedAt": "2026-12-22",
+      "source": "捷克工业和贸易部",
+      "url": "https://mpo.gov.cz/en/guidepost/for-the-media/press-releases/czechia-succeeds-in-brussels-european-commission-approves-support-for-construction-of-two-new-nuclear-units-at-dukovany--295739/",
+      "subCategory": "核能产业"
+    },
     {
       "id": "industry-20261222-israel-nebius-ai-compute",
       "title": "以色列与 Nebius 签订六年 AI 算力协议，预计 2027 年 11 月起供应",

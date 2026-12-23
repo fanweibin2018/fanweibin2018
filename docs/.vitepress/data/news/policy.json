@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-23T05:36:22+08:00",
+  "updatedAt": "2026-12-24T05:37:51+08:00",
   "items": [
+    {
+      "id": "policy-20261223-cn-services-data-action",
+      "title": "两部门部署服务业数据应用，支持部分示范区试行数据出境负面清单",
+      "summary": "国家发展改革委、国家数据局公开通知，支持符合条件的服务贸易和数字贸易示范区在出境负面清单、数据分类分级监管方面先行先试，并在相关试点地区探索来数加工。通知并未放开全国数据出境限制。",
+      "publishedAt": "2026-12-23",
+      "source": "国家发展改革委",
+      "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261223_1410784.html",
+      "subCategory": "数字经济"
+    },
     {
       "id": "policy-20261222-cn-private-major-projects-mechanism",
       "title": "八部门完善民营企业参与国家重大项目长效机制，要求定期发布项目清单",

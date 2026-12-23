@@ -3,8 +3,35 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-23T05:36:22+08:00",
+  "updatedAt": "2026-12-24T05:37:51+08:00",
   "items": [
+    {
+      "id": "trade-20261223-us-china-busan-extension-july",
+      "title": "美方称中美同意将经贸休战延至 2027 年 7 月 10 日",
+      "summary": "据路透社报道，美国财长贝森特和贸易代表格里尔在联合声明中称，中美同意将釜山经贸安排再延长六个月。中国商务部此前已表示将落实进一步延期；此次新增的是美方公布的具体期限。",
+      "publishedAt": "2026-12-23",
+      "source": "路透社",
+      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+      "subCategory": "贸易政策"
+    },
+    {
+      "id": "trade-20261223-cn-gallium-export-enforcement",
+      "title": "商务部披露两起金属镓违规出口处罚，分别罚约 4.45 亿元和 7355.18 万元",
+      "summary": "商务部称，信越（长汀）科技有限公司与赣州三德稀土产业有限公司未经许可大量出口受管制金属镓，已被责令停止违法行为，并被没收违法所得及处以罚款。这是具体执法结果，并非扩大管制范围。",
+      "publishedAt": "2026-12-23",
+      "source": "商务部",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ee50c59727b443b3baf722ca3b37a98d.html",
+      "subCategory": "出口管制"
+    },
+    {
+      "id": "trade-20261221-us-export-controls-modernization-passage",
+      "title": "美国国会两院通过出口管制法案，拟加强先进芯片许可审查",
+      "summary": "继参议院一致通过后，美国众议院以 331 票赞成、0 票反对通过 S.6088。法案拟加强国会对部分先进芯片出口许可的审查，收紧境外远程访问限制，并推动盟友协调芯片制造设备管制。两院通过不等于已生效。",
+      "publishedAt": "2026-12-21",
+      "source": "美国众议院外交事务委员会",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+      "subCategory": "出口管制"
+    },
     {
       "id": "trade-20261222-uk-vat-overseas-services-update",
       "title": "英国明确境外服务 VAT 新规：未登记客户改由境外供应商计税",
