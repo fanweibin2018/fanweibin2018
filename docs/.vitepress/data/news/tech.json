@@ -3,8 +3,35 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-24T05:38:57+08:00",
+  "updatedAt": "2026-12-25T05:32:36+08:00",
   "items": [
+    {
+      "id": "tech-20261223-gnu-coreutils-913-acl",
+      "title": "GNU Coreutils 9.13 修复复制和移动时的 ACL 保留问题，停发 gzip 源码包",
+      "summary": "保留权限的复制或跨文件系统移动中，若源文件没有相应的 POSIX ACL，新版会清除目标残留或继承的 ACL。直接下载源码的构建脚本若依赖 .tar.gz，需改用官方提供的 .tar.xz 或 .tar.zst。",
+      "publishedAt": "2026-12-23T21:39:04Z",
+      "source": "GNU Coreutils",
+      "url": "https://lists.gnu.org/archive/html/info-gnu/2026-12/msg00009.html",
+      "subCategory": "开发工具"
+    },
+    {
+      "id": "tech-20261223-prisma-orm-8",
+      "title": "Prisma ORM 8 正式发布，数据库迁移改用迁移图与 TypeScript",
+      "summary": "Prisma 用迁移图记录数据库结构的版本和迁移路径，生成的迁移步骤可用 TypeScript 编辑，也能加入数据更新。此次正式支持 PostgreSQL 生产使用，MySQL、MariaDB、SQLite 和 MongoDB 仍处于早期访问阶段。",
+      "publishedAt": "2026-12-23",
+      "source": "Prisma",
+      "url": "https://www.prisma.io/blog/prisma-orm-8",
+      "subCategory": "开发者工具"
+    },
+    {
+      "id": "tech-20261223-cloudflare-workers-native-grpc",
+      "title": "Cloudflare Workers 可直接提供原生 gRPC 服务，支持双向流",
+      "summary": "Cloudflare 在原生 gRPC 和 Worker 侧的 gRPC-Web 之间转换，Workers 也可调用外部原生 gRPC 服务。使用原生客户端访问时仍需在站点启用 gRPC，但不再需要为这条路径单独部署容器或配置 Spectrum。",
+      "publishedAt": "2026-12-23",
+      "source": "Cloudflare Changelog",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-23-grpc-on-workers/",
+      "subCategory": "开发者平台"
+    },
     {
       "id": "tech-20261222-linux-7-3-longterm",
       "title": "Linux 7.3 被列为长期维护分支，预计维护至 2028 年 10 月",

@@ -3,8 +3,26 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-24T05:38:57+08:00",
+  "updatedAt": "2026-12-25T05:32:04+08:00",
   "items": [
+    {
+      "id": "industry-20261224-sk-hynix-external-ai-fund",
+      "title": "SK 海力士拟在 2027 年向外部 AI 与半导体基金出资 100 亿美元",
+      "summary": "SK 海力士披露，董事会批准在基金设立后按季度以现金出资，规模折合约 13.4 万亿韩元，金额和时间可能调整。这是通过外部基金进行的间接投资，不是新建晶圆厂的资本开支。",
+      "publishedAt": "2026-12-24",
+      "source": "SK 海力士（韩国 DART 披露）",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+      "subCategory": "半导体产业"
+    },
+    {
+      "id": "industry-20261224-calb-xiaomi-battery-subscription",
+      "title": "小米全资子公司拟认购中创新航约 7.79 亿港元新股",
+      "summary": "中创新航公告披露有条件的认购协议，拟将约 85% 的净筹资用于厦门电池项目建设。该阶段规划年产能为 20 GWh；公告是融资安排，不代表认购已完成或产线已投产。",
+      "publishedAt": "2026-12-24",
+      "source": "中创新航（港交所公告）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400013.pdf",
+      "subCategory": "新能源汽车"
+    },
     {
       "id": "industry-20261222-dukovany-two-unit-state-aid",
       "title": "欧盟核准捷克杜科瓦尼两座新核电机组的国家援助",

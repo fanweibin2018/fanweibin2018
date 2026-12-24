@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-24T05:37:51+08:00",
+  "updatedAt": "2026-12-25T05:32:36+08:00",
   "items": [
+    {
+      "id": "policy-20261223-mof-accounting-digital-ai-guidance",
+      "title": "财政部部署会计数智化，提出建立会计 AI 应用清单和风险分级机制",
+      "summary": "指导意见提出推进电子凭证标准应用和电子会计档案单套管理，并为会计 AI 应用明确人机分工与追溯、问责要求。这是会计系统改造和风险管理方向，不是新技术标准已发布，也不要求普遍采用 AI。",
+      "publishedAt": "2026-12-23",
+      "source": "财政部",
+      "url": "https://kjs.mof.gov.cn/zhengcefabu/202612/t20261222_4007096.htm",
+      "subCategory": "数字经济"
+    },
     {
       "id": "policy-20261223-cn-services-data-action",
       "title": "两部门部署服务业数据应用，支持部分示范区试行数据出境负面清单",

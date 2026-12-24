@@ -3,16 +3,25 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-24T05:37:51+08:00",
+  "updatedAt": "2026-12-25T05:32:36+08:00",
   "items": [
     {
       "id": "trade-20261223-us-china-busan-extension-july",
-      "title": "美方称中美同意将经贸休战延至 2027 年 7 月 10 日",
-      "summary": "据路透社报道，美国财长贝森特和贸易代表格里尔在联合声明中称，中美同意将釜山经贸安排再延长六个月。中国商务部此前已表示将落实进一步延期；此次新增的是美方公布的具体期限。",
-      "publishedAt": "2026-12-23",
-      "source": "路透社",
-      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+      "title": "商务部确认中美相关经贸安排延至 2027 年 7 月 10 日",
+      "summary": "继美方公布延期后，中国商务部确认，双方同意将釜山会晤确认的中美吉隆坡经贸磋商联合安排中的相关安排，从原定的 2027 年 1 月 10 日延至 7 月 10 日。双方仍将按各自程序公布实施公告。",
+      "publishedAt": "2026-12-24",
+      "source": "商务部",
+      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a795f9f1.html",
       "subCategory": "贸易政策"
+    },
+    {
+      "id": "trade-20261223-safe-current-account-payments",
+      "title": "外汇局拓宽支付机构跨境外汇服务，纳入市场采购贸易和外贸综合服务",
+      "summary": "支付机构的经常项下电子支付服务从电商扩展至市场采购贸易、外贸综合服务等，仍须核验客户身份和交易真实性。通知自 2027 年 2 月 1 日实施，贸易信贷报告条款另定时间。",
+      "publishedAt": "2026-12-23",
+      "source": "国家外汇管理局",
+      "url": "https://www.safe.gov.cn/safe/2026/1223/28292.html",
+      "subCategory": "贸易合规"
     },
     {
       "id": "trade-20261223-cn-gallium-export-enforcement",

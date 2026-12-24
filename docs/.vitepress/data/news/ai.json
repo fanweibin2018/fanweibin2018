@@ -3,8 +3,35 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-24T05:37:51+08:00",
+  "updatedAt": "2026-12-25T05:32:04+08:00",
   "items": [
+    {
+      "id": "ai-20261224-tencent-hy41-flash-weights",
+      "title": "腾讯混元正式发布 Hy4.1 flash，开放原版和 INT4 量化权重",
+      "summary": "模型卡列出 2200 亿总参数、每 Token 约激活 120 亿，支持文本和图片输入、最长 100 万 Token 上下文。原版与 INT4 均提供下载，使用受 Tencent Hy License 约束。",
+      "publishedAt": "2026-12-24",
+      "source": "腾讯混元",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "subCategory": "开源模型"
+    },
+    {
+      "id": "ai-20261224-ling-harness-first-release",
+      "title": "蚂蚁 inclusionAI 发布 Ling-Harness 1.0.0，提供免装 Node.js 的终端编码工具",
+      "summary": "首个公开版本为 macOS、Linux 和 Windows 提供独立二进制。项目面向长时程编码任务，将输出检查、上下文压缩时的状态保留和验证流程放进运行框架；这些是设计目标，并非长任务成功率的实测结论。",
+      "publishedAt": "2026-12-24T07:11:54Z",
+      "source": "蚂蚁 inclusionAI",
+      "url": "https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0",
+      "subCategory": "AI编程"
+    },
+    {
+      "id": "ai-20261223-openai-eim1-internal-review",
+      "title": "OpenAI 公布 EIM-1 复核，决定在更严格条件下恢复内部使用",
+      "summary": "OpenAI 称，暂停的直接原因是员工未经所需审批赋予实验智能体部分联网权限。复核未发现恶意智能体活动或对外部造成影响的证据，并认为联网事件与报告中观察到的智能体行为相互独立。",
+      "publishedAt": "2026-12-23",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "subCategory": "AI 安全"
+    },
     {
       "id": "ai-20261223-zai-glm-5-4-weights",
       "title": "智谱开放 GLM-5.4 权重，采用循环 Transformer 架构",
