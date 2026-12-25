@@ -3,8 +3,17 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-25T05:32:04+08:00",
+  "updatedAt": "2026-12-26T05:42:07+08:00",
   "items": [
+    {
+      "id": "ai-20261224-inclusionai-unimerge-qwen35-domainmix-16in1",
+      "title": "inclusionAI 开放将 16 个专用模型合成的 Qwen3.5-0.8B 权重",
+      "summary": "模型卡显示，项目用 ModuleFit 将同一 Qwen3.5-0.8B 底座衍生的 16 个模型合并成一个约 1.75 GB 的 BF16 检查点，可用同一套权重试验文本与图像任务；合并效果应按自己的任务验证。",
+      "publishedAt": "2026-12-24T23:02:41Z",
+      "source": "inclusionAI（Hugging Face 模型卡）",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+      "subCategory": "开源模型"
+    },
     {
       "id": "ai-20261224-tencent-hy41-flash-weights",
       "title": "腾讯混元正式发布 Hy4.1 flash，开放原版和 INT4 量化权重",

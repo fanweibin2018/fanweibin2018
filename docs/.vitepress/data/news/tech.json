@@ -3,8 +3,35 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-25T05:32:36+08:00",
+  "updatedAt": "2026-12-26T05:42:07+08:00",
   "items": [
+    {
+      "id": "tech-20261225-ubuntu-anacron-usn-9926-1",
+      "title": "Ubuntu 26.10 发布 Anacron 安全修复",
+      "summary": "Canonical 确认部分 Anacron 软件包包含未经授权的代码，已为 Ubuntu 26.10 发布修复包 2.3-50ubuntu1.1（CVE-2026-159651）。使用该系统版本的用户可通过常规系统更新安装补丁。",
+      "publishedAt": "2026-12-25",
+      "source": "Canonical",
+      "url": "https://ubuntu.com/security/notices/USN-9926-1",
+      "subCategory": "供应链安全"
+    },
+    {
+      "id": "tech-20261225-ruby-4-1-0",
+      "title": "Ruby 4.1.0 让 Ractor 默认独立回收内存，Windows 版支持 YJIT",
+      "summary": "每个 Ractor 默认回收自己的堆，仍可在必要时触发全局回收；不再打印实验性警告，但 Ractor 仍是实验特性。使用 MSVC 构建的 Windows 版本支持 YJIT，项目提供 x64 和 arm64 官方二进制包。",
+      "publishedAt": "2026-12-25",
+      "source": "Ruby",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "subCategory": "开源生态"
+    },
+    {
+      "id": "tech-20261224-rust-1-101-0",
+      "title": "Rust 1.101.0 发布，Cargo 优先用系统 Git 获取 Git 依赖",
+      "summary": "新版 Cargo 默认调用已安装的 Git 命令行，不可用时才回退到内置实现。项目若在 CI 中从 Git 仓库拉取依赖，升级时可检查系统 Git 的凭据和 SSH 配置是否符合预期。",
+      "publishedAt": "2026-12-24",
+      "source": "Rust Blog",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "subCategory": "开发工具"
+    },
     {
       "id": "tech-20261223-gnu-coreutils-913-acl",
       "title": "GNU Coreutils 9.13 修复复制和移动时的 ACL 保留问题，停发 gzip 源码包",

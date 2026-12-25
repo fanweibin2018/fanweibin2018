@@ -3,8 +3,17 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-25T05:32:04+08:00",
+  "updatedAt": "2026-12-26T05:42:07+08:00",
   "items": [
+    {
+      "id": "industry-20261226-eswin-wuhan-silicon-wafer-expansion",
+      "title": "西安奕材董事会通过武汉 12 英寸硅材料扩产，拟追加约 60 亿元",
+      "summary": "公司 12 月 26 日披露，董事会已于 25 日通过扩产议案，产品包括 12 英寸硅单晶抛光片和外延片。按公司规划，扩产项目实施后将与原武汉项目合计达到每月 100 万片以上，这不是当前产量。",
+      "publishedAt": "2026-12-26",
+      "source": "西安奕材（公司公告）",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202612251833148669_1.pdf",
+      "subCategory": "半导体产业"
+    },
     {
       "id": "industry-20261224-sk-hynix-external-ai-fund",
       "title": "SK 海力士拟在 2027 年向外部 AI 与半导体基金出资 100 亿美元",

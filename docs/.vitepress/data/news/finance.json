@@ -3,8 +3,26 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-25T05:32:04+08:00",
+  "updatedAt": "2026-12-26T05:42:07+08:00",
   "items": [
+    {
+      "id": "finance-20261225-china-mof-hidden-debt-swap-issuance",
+      "title": "财政部：6 万亿元地方隐性债务置换债券额度已基本发行完毕",
+      "summary": "财政部在全国财政工作会议通报，置换债券额度已基本发行完毕，并披露相关平均利率下降超过 2.5 个百分点。这是对既有置换安排执行进度和利率变化的披露，并非新增额度。",
+      "publishedAt": "2026-12-25",
+      "source": "财政部",
+      "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm",
+      "subCategory": "宏观经济"
+    },
+    {
+      "id": "finance-20261225-japan-cabinet-fy2027-draft-budget",
+      "title": "日本内阁通过 2027 财年预算案，一般会计支出约 151.7 万亿日元",
+      "summary": "日本财务省公布的预算案列出约 151.7 万亿日元的一般会计支出与约 39.5 万亿日元的新发国债。该案已获内阁通过，尚非国会核准的最终预算。",
+      "publishedAt": "2026-12-25",
+      "source": "日本财务省",
+      "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/index.html",
+      "subCategory": "宏观经济"
+    },
     {
       "id": "finance-20261224-boj-november-services-producer-prices",
       "title": "日本 11 月服务业生产者价格同比涨 3.7%，剔除国际运输后仍涨 3.2%",

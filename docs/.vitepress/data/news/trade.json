@@ -3,8 +3,17 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-25T05:32:36+08:00",
+  "updatedAt": "2026-12-26T05:42:07+08:00",
   "items": [
+    {
+      "id": "trade-20261222-cbp-foreign-importer-ctpat-application-deadline",
+      "title": "美国海关公布境外进口商验证豁免的拟议申请期限",
+      "summary": "继公布过渡期后，CBP 明确拟适用豁免的境外登记进口商和持牌报关行须在 2027 年 1 月 31 日或之前提交 CTPAT 申请，获认证后才可适用截至 2028 年 7 月 5 日的限期豁免。规则尚待发布，2027 年 1 月 5 日起的进口商身份申报要求不变。",
+      "publishedAt": "2026-12-22T14:17:00-05:00",
+      "source": "美国海关与边境保护局（CBP）",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376163",
+      "subCategory": "贸易合规"
+    },
     {
       "id": "trade-20261223-us-china-busan-extension-july",
       "title": "商务部确认中美相关经贸安排延至 2027 年 7 月 10 日",
