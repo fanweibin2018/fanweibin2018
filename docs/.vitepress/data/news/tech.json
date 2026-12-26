@@ -3,8 +3,35 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-26T05:42:07+08:00",
+  "updatedAt": "2026-12-27T05:39:26+08:00",
   "items": [
+    {
+      "id": "tech-20261226-gin-1-13-go-126-query",
+      "title": "Gin 1.13.0 提高 Go 版本要求，并为内置启动方式设置请求头超时",
+      "summary": "最低支持 Go 1.26，内置启动方法默认在 10 秒内读取请求头。Any 现在也注册 HTTP QUERY，升级前应检查同一路径是否另行注册了 QUERY，否则会在注册时发生路由冲突。",
+      "publishedAt": "2026-12-26T05:08:18Z",
+      "source": "Gin",
+      "url": "https://github.com/gin-gonic/gin/releases/tag/v1.13.0",
+      "subCategory": "开源生态"
+    },
+    {
+      "id": "tech-20261226-quicktype-27-discriminated-unions",
+      "title": "quicktype 27.0.0 保留带判别字段的对象联合类型",
+      "summary": "处理 JSON Schema、OpenAPI 或 TypeScript 输入时，多数目标语言不再把不同分支合并成一个含多项可选字段的对象；Objective-C 和 Smithy 除外。已有代码生成流程升级后宜重新生成并检查差异。",
+      "publishedAt": "2026-12-26T02:03:37Z",
+      "source": "quicktype",
+      "url": "https://github.com/glideapps/quicktype/releases/tag/v27.0.0",
+      "subCategory": "开发工具"
+    },
+    {
+      "id": "tech-20261225-pnpm-12-31-lockfile-filtered-fetch",
+      "title": "pnpm 12.31.0 支持只凭共享锁文件筛选预取依赖",
+      "summary": "使用共享锁文件的工作区运行 pnpm fetch --filter 时无需先复制各项目的 package.json，方便拆分容器构建层。新增的 pnpm permissions check 可在有依赖权限待批准时让 CI 检查失败。",
+      "publishedAt": "2026-12-25T01:17:48Z",
+      "source": "pnpm",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.31.0",
+      "subCategory": "开发工具"
+    },
     {
       "id": "tech-20261225-ubuntu-anacron-usn-9926-1",
       "title": "Ubuntu 26.10 发布 Anacron 安全修复",

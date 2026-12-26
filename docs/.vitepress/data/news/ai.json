@@ -3,8 +3,26 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-26T05:42:07+08:00",
+  "updatedAt": "2026-12-27T05:38:34+08:00",
   "items": [
+    {
+      "id": "ai-20261226-ant-ling-3-3-flash-weights",
+      "title": "蚂蚁百灵开放 Ling-3.3-flash 权重，支持图像与视频输入",
+      "summary": "模型卡标注 MIT 许可，支持文本、图像和视频输入，上下文窗口为 100 万 Token。总参数约 5600 亿，每 Token 激活约 250 亿，与上一代规模相同。",
+      "publishedAt": "2026-12-26",
+      "source": "蚂蚁百灵",
+      "url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash",
+      "subCategory": "开源模型"
+    },
+    {
+      "id": "ai-20261225-vllm-0-36-direct-weight-sharing",
+      "title": "vLLM 0.36.0 支持推理实例之间直接共享模型权重",
+      "summary": "扩容时，新实例可直接从运行中的实例获取已处理的模型权重，不必为此另跑预加载守护进程；连不上对端时可回退到磁盘加载。这里复用的是模型权重，不是请求的 KV 缓存。",
+      "publishedAt": "2026-12-25T10:21:27Z",
+      "source": "vLLM",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "subCategory": "推理框架"
+    },
     {
       "id": "ai-20261224-inclusionai-unimerge-qwen35-domainmix-16in1",
       "title": "inclusionAI 开放将 16 个专用模型合成的 Qwen3.5-0.8B 权重",

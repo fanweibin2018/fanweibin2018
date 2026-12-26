@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-26T05:42:07+08:00",
+  "updatedAt": "2026-12-27T05:39:26+08:00",
   "items": [
+    {
+      "id": "finance-20261225-china-fdi-jan-nov",
+      "title": "中国前 11 个月实际使用外资同比降 4.6%，高技术产业增 26.5%",
+      "summary": "商务部公布，前 11 个月实际使用外资 6616.3 亿元，同比降幅从前 10 个月的 2.4% 扩至 4.6%。其中高技术产业实际使用外资 2799.3 亿元，占同期全国总额的 42.3%。",
+      "publishedAt": "2026-12-25",
+      "source": "商务部",
+      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_64130bd2bf5f42b3bab25ef7629462b6.html",
+      "subCategory": "宏观经济"
+    },
     {
       "id": "finance-20261225-china-mof-hidden-debt-swap-issuance",
       "title": "财政部：6 万亿元地方隐性债务置换债券额度已基本发行完毕",

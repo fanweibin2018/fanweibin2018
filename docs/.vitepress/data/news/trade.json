@@ -3,8 +3,17 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-26T05:42:07+08:00",
+  "updatedAt": "2026-12-27T05:38:34+08:00",
   "items": [
+    {
+      "id": "trade-20261225-eec-ecommerce-declaration-corrections",
+      "title": "欧亚经济委员会通过跨境电商商品报关信息更正程序",
+      "summary": "程序明确海关放行前后可以修改或补充申报信息的情形与步骤，相关当事方或海关均可发起。这是跨境电商新制度的配套程序，不代表新制度已经生效。",
+      "publishedAt": "2026-12-25",
+      "source": "欧亚经济委员会（Alta-Soft 转载）",
+      "url": "https://www.alta.ru/ts_news/133906/",
+      "subCategory": "贸易合规"
+    },
     {
       "id": "trade-20261222-cbp-foreign-importer-ctpat-application-deadline",
       "title": "美国海关公布境外进口商验证豁免的拟议申请期限",

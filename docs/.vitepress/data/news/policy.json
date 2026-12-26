@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-25T05:32:36+08:00",
+  "updatedAt": "2026-12-27T05:38:34+08:00",
   "items": [
+    {
+      "id": "policy-20261225-pboc-multipurpose-prepaid-cards",
+      "title": "央行公布多用途预付卡新规，明确公共交通小额卡线上发行条件",
+      "summary": "办法自 2027 年 6 月 1 日施行，不适用于单用途预付卡。非银行支付机构原则上应在线下网点发行销售；公共交通小额场景确需线上办理的，须通过机构自营平台，单卡限额不超过 200 元。",
+      "publishedAt": "2026-12-25",
+      "source": "中国人民银行",
+      "url": "https://www.pbc.gov.cn/tiaofasi/144941/3581332/2026122515150399328/index.html",
+      "subCategory": "金融监管"
+    },
     {
       "id": "policy-20261223-mof-accounting-digital-ai-guidance",
       "title": "财政部部署会计数智化，提出建立会计 AI 应用清单和风险分级机制",
