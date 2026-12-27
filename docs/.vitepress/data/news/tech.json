@@ -3,8 +3,26 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-27T05:39:26+08:00",
+  "updatedAt": "2026-12-28T05:33:09+08:00",
   "items": [
+    {
+      "id": "tech-20261227-react-native-graph-v2-multiple-series",
+      "title": "React Native Graph 2.0 支持多条曲线共用坐标轴",
+      "summary": "新版加入共享坐标轴、网格线和时间刻度。原包仍使用 Skia，可另选 TGFX 渲染包，并新增 NitroUI 支持；对现有动态图，点数变化时改用淡入淡出，升级后宜核对交互表现。",
+      "publishedAt": "2026-12-27T18:40:06Z",
+      "source": "Margelo",
+      "url": "https://github.com/margelo/react-native-graph/releases/tag/v2.0.0",
+      "subCategory": "开源生态"
+    },
+    {
+      "id": "tech-20261226-pgx-5-14-1-simple-protocol-fix",
+      "title": "pgx 5.14.1 修复 PostgreSQL 驱动简单查询模式的 SQL 注入风险",
+      "summary": "公告说明风险涉及非默认的简单查询协议，5.14.1 已包含修复。使用该查询模式的应用应更新依赖并重新部署。",
+      "publishedAt": "2026-12-26",
+      "source": "pgx 项目安全公告",
+      "url": "https://github.com/jackc/pgx/security/advisories/GHSA-m6r9-8553-h4xj",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261226-gin-1-13-go-126-query",
       "title": "Gin 1.13.0 提高 Go 版本要求，并为内置启动方式设置请求头超时",

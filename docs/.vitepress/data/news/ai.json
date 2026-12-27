@@ -3,8 +3,26 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-27T05:38:34+08:00",
+  "updatedAt": "2026-12-28T05:33:09+08:00",
   "items": [
+    {
+      "id": "ai-20261226-qwen-code-v032-installed-skills",
+      "title": "Qwen Code 0.32.0 改为从安装路径执行 Serve 技能",
+      "summary": "Serve 不再每轮复制技能文件，技能中的相对导入可以沿用安装目录。发布说明还明确，来自外部 fork 的 PR 审查不再向不可信容器注入真实 API 密钥。",
+      "publishedAt": "2026-12-26T07:10:05Z",
+      "source": "Qwen Code",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "subCategory": "AI 编程"
+    },
+    {
+      "id": "ai-20261226-openmoss-eta-rl-27b-weights",
+      "title": "OpenMOSS 开放机器人操作模型 ETA-RL-27B 权重",
+      "summary": "发布方称，模型在仿真环境中利用可验证奖励做强化学习，未用人工示范。此次公开的是未量化的 BF16 权重；团队报告的实机试验范围有限，不能据此判断大规模部署表现。",
+      "publishedAt": "2026-12-26T05:42:55Z",
+      "source": "OpenMOSS（Hugging Face 模型卡）",
+      "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+      "subCategory": "具身智能"
+    },
     {
       "id": "ai-20261226-ant-ling-3-3-flash-weights",
       "title": "蚂蚁百灵开放 Ling-3.3-flash 权重，支持图像与视频输入",

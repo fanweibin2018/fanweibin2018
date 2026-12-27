@@ -3,8 +3,26 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-27T05:38:34+08:00",
+  "updatedAt": "2026-12-28T05:33:09+08:00",
   "items": [
+    {
+      "id": "industry-20261227-sk-hynix-hbm4e-8-high-production",
+      "title": "SK 海力士宣布开始量产 8 层、32 GB 的 HBM4E",
+      "summary": "此次量产的是 8 层版本，不同于此前送样的 12 层、48 GB 版本。公司称已可用量产品支持客户验证，尚未公布规模供货时间。",
+      "publishedAt": "2026-12-27",
+      "source": "SK 海力士",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "subCategory": "半导体产业"
+    },
+    {
+      "id": "industry-20261227-cn-industrial-profits-jan-nov",
+      "title": "中国前 11 个月规上工业企业利润同比增长 14.8%，11 月单月增长 4.9%",
+      "summary": "国家统计局公布，前 11 个月规上工业企业利润总额为 74548.5 亿元，累计同比增幅低于前 10 个月的 16.0%。同期汽车制造业利润降幅由 26.0% 扩至 28.5%。",
+      "publishedAt": "2026-12-27",
+      "source": "国家统计局",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+      "subCategory": "工业经济"
+    },
     {
       "id": "industry-20261226-enflame-tencent-accelerator-supply",
       "title": "燧原科技拟与腾讯系客户补签 AI 加速卡及模组供货协议",

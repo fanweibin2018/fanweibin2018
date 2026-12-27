@@ -3,8 +3,26 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-27T05:38:34+08:00",
+  "updatedAt": "2026-12-28T05:33:09+08:00",
   "items": [
+    {
+      "id": "trade-20261226-uniuni-canada-disruption",
+      "title": "据 FreightWaves 报道，UniUni 加拿大配送出现停运迹象",
+      "summary": "Easyship 确认自 12 月 25 日暂停加拿大始发的 UniUni 服务，建议未扫描的包裹改用其他承运商，已揽收的包裹可能延误。FreightWaves 尚未得到 UniUni 对停运的正式确认。",
+      "publishedAt": "2026-12-26T18:37:53Z",
+      "source": "FreightWaves",
+      "url": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+      "subCategory": "物流仓储"
+    },
+    {
+      "id": "trade-20261222-vietnam-origin-decree-co-transition",
+      "title": "越南原产地第 449 号令设限期补证窗口，仅适用特定货物",
+      "summary": "主体规定自 2027 年 7 月 1 日施行。过渡范围内尚未获证、且受越南反倾销等贸易措施或配额限制的货物，可自 12 月 22 日起最长 30 天内向海关补交原产地证；并非所有货物均可补交。",
+      "publishedAt": "2026-12-22",
+      "source": "越南政府",
+      "url": "https://chinhphu.vn/?classid=1&docid=220819&pageid=27160",
+      "subCategory": "贸易合规"
+    },
     {
       "id": "trade-20261225-eec-ecommerce-declaration-corrections",
       "title": "欧亚经济委员会通过跨境电商商品报关信息更正程序",

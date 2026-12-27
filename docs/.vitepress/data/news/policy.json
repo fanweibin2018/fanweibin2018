@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-27T05:38:34+08:00",
+  "updatedAt": "2026-12-28T05:33:09+08:00",
   "items": [
+    {
+      "id": "policy-20261223-ny-a11560-data-center-permit-moratorium",
+      "title": "纽约州签署 A11560，部分大型数据中心新增环保许可暂停一年",
+      "summary": "已签署的法条适用于峰值用电需求至少 20 兆瓦的数据中心，已有许可续办和生效前已开工等情形除外。州长随后公布的 36 兆瓦门槛属于另行修法安排，不是现行条文。",
+      "publishedAt": "2026-12-23",
+      "source": "纽约州众议院",
+      "url": "https://nyassembly.gov/leg/?Actions=Y&Summary=Y&Text=Y&bn=A11560&default_fld=&leg_video=&term=2025",
+      "subCategory": "海外政策"
+    },
     {
       "id": "policy-20261225-pboc-multipurpose-prepaid-cards",
       "title": "央行公布多用途预付卡新规，明确公共交通小额卡线上发行条件",
