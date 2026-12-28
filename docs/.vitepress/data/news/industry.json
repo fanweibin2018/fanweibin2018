@@ -3,8 +3,17 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-28T05:33:09+08:00",
+  "updatedAt": "2026-12-29T05:33:06+08:00",
   "items": [
+    {
+      "id": "industry-20261227-star-key-suzhou-silicon-photonics-line",
+      "title": "星钥光子苏州 8 英寸硅光制造产线通线，首片晶圆亮相",
+      "summary": "据《苏州日报》，产线于 12 月 26 日通线并展示首片晶圆，面向光通信、光计算等应用。一期规划年产能为 6 万片晶圆，通线并不意味着已达到这一产能。",
+      "publishedAt": "2026-12-27",
+      "source": "苏州日报",
+      "url": "https://www.subaonet.com/2026/szsh/1227/Zymky9fdYx2.html",
+      "subCategory": "半导体产业"
+    },
     {
       "id": "industry-20261227-sk-hynix-hbm4e-8-high-production",
       "title": "SK 海力士宣布开始量产 8 层、32 GB 的 HBM4E",

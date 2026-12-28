@@ -3,8 +3,26 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-28T05:33:09+08:00",
+  "updatedAt": "2026-12-29T05:33:06+08:00",
   "items": [
+    {
+      "id": "tech-20261228-openssh-107-compatibility",
+      "title": "OpenSSH 10.7 调整连接复用与代理转发默认行为",
+      "summary": "使用 %C 或 %j 的旧版 ControlPath 复用套接字不再匹配；转发后的 ssh-agent 默认不再允许远端客户端添加 FIDO 密钥或移除 PKCS#11 提供程序。依赖这些行为的部署应在升级前核对配置。",
+      "publishedAt": "2026-12-28",
+      "source": "OpenSSH",
+      "url": "https://www.openssh.org/txt/release-10.7",
+      "subCategory": "开源生态"
+    },
+    {
+      "id": "tech-20261227-apitrace-150-d3d12",
+      "title": "apitrace 15.0 支持捕获和回放 Direct3D 12 调用",
+      "summary": "开发者现在可记录并回放 Direct3D 12 的调用。新版还按实际发生顺序记录多线程应用中的对象创建和销毁调用，并提供工具修复已有记录，便于排查回放失败。",
+      "publishedAt": "2026-12-27T12:16:41Z",
+      "source": "apitrace",
+      "url": "https://github.com/apitrace/apitrace/releases/tag/15.0",
+      "subCategory": "开发工具"
+    },
     {
       "id": "tech-20261227-react-native-graph-v2-multiple-series",
       "title": "React Native Graph 2.0 支持多条曲线共用坐标轴",

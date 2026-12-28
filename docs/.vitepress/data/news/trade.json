@@ -3,8 +3,35 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-28T05:33:09+08:00",
+  "updatedAt": "2026-12-29T05:33:06+08:00",
   "items": [
+    {
+      "id": "trade-20261228-china-2027-tariff-adjustments",
+      "title": "中国公布 2027 年关税调整方案，936 项商品适用进口暂定税率",
+      "summary": "方案自 2027 年 1 月 1 日实施。936 项非关税配额商品适用低于最惠国税率的进口暂定税率；液晶玻璃基板等恢复适用最惠国税率，钠离子蓄电池等增列本国子目。进口商可按附表核对商品编码及税率。",
+      "publishedAt": "2026-12-28",
+      "source": "国务院关税税则委员会",
+      "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm",
+      "subCategory": "关税政策"
+    },
+    {
+      "id": "trade-20261228-us-china-solar-cells-antidumping-final-review",
+      "title": "美国公布中国晶硅光伏电池反倾销复审终裁，调整部分出口商保证金",
+      "summary": "美国商务部将 VSUN 相关出口商的加权平均倾销幅度从初裁的 2.06% 调至 6.25%。自 12 月 28 日起，终裁表列出口商新进口的涉案货物按各自终裁幅度缴纳现金保证金。",
+      "publishedAt": "2026-12-28",
+      "source": "美国商务部",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/html/2026-26341.htm",
+      "subCategory": "贸易救济"
+    },
+    {
+      "id": "trade-20261228-us-november-advance-goods-trade",
+      "title": "美国 11 月货物贸易逆差初值扩大至 1,627 亿美元",
+      "summary": "美国人口普查局初值显示，经季节调整后，11 月货物进口额较上月增加 65 亿美元，出口额减少 66 亿美元。逆差从 10 月的 1,497 亿美元扩大至 1,627 亿美元；数据不含服务贸易。",
+      "publishedAt": "2026-12-28T08:30:00-05:00",
+      "source": "美国人口普查局",
+      "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf#page=1",
+      "subCategory": "贸易数据"
+    },
     {
       "id": "trade-20261226-uniuni-canada-disruption",
       "title": "据 FreightWaves 报道，UniUni 加拿大配送出现停运迹象",

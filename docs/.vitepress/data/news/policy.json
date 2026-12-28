@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-28T05:33:09+08:00",
+  "updatedAt": "2026-12-29T05:33:06+08:00",
   "items": [
+    {
+      "id": "policy-20261228-china-ai-law-first-reading",
+      "title": "中国人工智能法草案首次提请全国人大常委会审议",
+      "summary": "据新华社，草案拟建立人工智能分级分类治理机制，并对关键人工智能设置特别治理规则。此次是首次审议，草案中的安排尚不是现行义务。",
+      "publishedAt": "2026-12-28",
+      "source": "新华社",
+      "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "subCategory": "AI监管"
+    },
     {
       "id": "policy-20261223-ny-a11560-data-center-permit-moratorium",
       "title": "纽约州签署 A11560，部分大型数据中心新增环保许可暂停一年",

@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-27T05:39:26+08:00",
+  "updatedAt": "2026-12-29T05:33:06+08:00",
   "items": [
+    {
+      "id": "finance-20261228-china-financial-law-consumer-protection-third-reading",
+      "title": "金融法草案三审稿拟将金融产品推介纳入适当性管理",
+      "summary": "据新华社，三审稿明确推介金融产品和服务也要遵守客户适当性要求，并拟按金融消费者和投资者的经验、专业能力等实行分类保护。这是审议中的调整，尚未生效。",
+      "publishedAt": "2026-12-28",
+      "source": "新华社",
+      "url": "https://www.news.cn/politics/20261228/e711cd0894534233b12d448d2e2b0f5b/c.html",
+      "subCategory": "金融监管"
+    },
     {
       "id": "finance-20261225-china-fdi-jan-nov",
       "title": "中国前 11 个月实际使用外资同比降 4.6%，高技术产业增 26.5%",
