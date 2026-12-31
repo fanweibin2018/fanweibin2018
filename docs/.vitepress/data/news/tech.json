@@ -3,8 +3,17 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-29T05:33:06+08:00",
+  "updatedAt": "2026-12-31T11:11:18+08:00",
   "items": [
+    {
+      "id": "tech-20261229-diffusers-044-serve",
+      "title": "Diffusers 0.44.0 新增实验性 HTTP 推理服务命令",
+      "summary": "新版可通过 diffusers serve 暴露生成管线，客户端可查询参数、提交任务并获取进度和结果。服务默认监听本机且无内置鉴权，部署时应避免直接对公网开放。",
+      "publishedAt": "2026-12-29",
+      "source": "Hugging Face",
+      "url": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0",
+      "subCategory": "开发工具"
+    },
     {
       "id": "tech-20261228-openssh-107-compatibility",
       "title": "OpenSSH 10.7 调整连接复用与代理转发默认行为",
@@ -1861,4 +1870,3 @@
     }
   ]
 }
-

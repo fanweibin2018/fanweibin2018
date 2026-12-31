@@ -3,8 +3,26 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-29T05:33:06+08:00",
+  "updatedAt": "2026-12-31T11:11:18+08:00",
   "items": [
+    {
+      "id": "policy-20261229-ndrc-2027-two-new",
+      "title": "两部门公布2027年设备更新与以旧换新支持范围",
+      "summary": "通知支持工业、电子信息领域利用现有产线开展智能化、绿色化改造；消费端涵盖新能源乘用车、家庭清洁机器人及家庭安全适老改造等。各领域实施细则由有关部门制定，具体申报资格仍需核对。",
+      "publishedAt": "2026-12-29",
+      "source": "国家发展改革委",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
+      "subCategory": "产业政策"
+    },
+    {
+      "id": "policy-20261229-mof-extend-domestic-demand-credit",
+      "title": "六部门延长四类贷款贴息政策至2027年底",
+      "summary": "通知自2027年1月1日起施行，延续中小微企业、设备更新、服务业经营主体和个人消费贷款贴息，并扩大部分经办机构及服务业适用范围。符合条件的企业可按新规则核对贴息办理渠道。",
+      "publishedAt": "2026-12-29",
+      "source": "财政部",
+      "url": "https://jrs.mof.gov.cn/zhengcefabu/phjr/202612/t20261229_4007619.htm",
+      "subCategory": "产业政策"
+    },
     {
       "id": "policy-20261228-china-ai-law-first-reading",
       "title": "中国人工智能法草案首次提请全国人大常委会审议",
@@ -1357,4 +1375,3 @@
     }
   ]
 }
-

@@ -3,8 +3,17 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-29T05:33:06+08:00",
+  "updatedAt": "2026-12-31T11:11:18+08:00",
   "items": [
+    {
+      "id": "industry-20261230-sk-hynix-asml-duv",
+      "title": "SK 海力士拟采购 ASML 深紫外光刻设备，合同金额65.3亿欧元",
+      "summary": "公司在提交给 SEC 的文件中披露董事会于12月30日作出采购决定，以保障存储芯片生产。预计分两年采购并按设备到货分期付款，最终交付预计在2028年底，金额及时间仍可能调整。",
+      "publishedAt": "2026-12-30",
+      "source": "SK 海力士",
+      "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm",
+      "subCategory": "半导体产业"
+    },
     {
       "id": "industry-20261227-star-key-suzhou-silicon-photonics-line",
       "title": "星钥光子苏州 8 英寸硅光制造产线通线，首片晶圆亮相",
@@ -1555,4 +1564,3 @@
     }
   ]
 }
-

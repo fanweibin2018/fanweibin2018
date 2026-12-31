@@ -3,8 +3,17 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-29T05:33:06+08:00",
+  "updatedAt": "2026-12-31T11:11:18+08:00",
   "items": [
+    {
+      "id": "trade-20261230-china-vehicle-export-license-list-2027",
+      "title": "三部门公布2027年度汽车及摩托车产品出口许可证申领资格名单",
+      "summary": "商务部、工信部和市场监管总局公布三份企业名单，涵盖汽车、摩托车及非公路两轮摩托车和全地形车。相关出口经营主体可按公告附件核对下一年度申领资格。",
+      "publishedAt": "2026-12-30",
+      "source": "商务部",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_770758ee228b462e8f5ce58de6969f1c.html",
+      "subCategory": "外贸政策"
+    },
     {
       "id": "trade-20261228-china-2027-tariff-adjustments",
       "title": "中国公布 2027 年关税调整方案，936 项商品适用进口暂定税率",
@@ -1645,4 +1654,3 @@
     }
   ]
 }
-
